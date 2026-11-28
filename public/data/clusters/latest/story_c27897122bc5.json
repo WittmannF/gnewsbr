@@ -12,12 +12,12 @@
       "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 34,
-      "topic-5": 29
+      "topic-3": 35,
+      "topic-5": 30
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 34,
-    "bestSeedRank": 29,
+    "firstSeenRank": 35,
+    "bestSeedRank": 30,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -34,7 +34,7 @@
   ],
   "imageUrl": "https://s2-g1.glbimg.com/3__x8H_0tPRRE2ipSV1DxkHGyGY=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/E/VegIFaRQCkREyIn6oGTg/montagem-horizontal-1200px-18-.jpg",
   "publishedAt": "2026-11-24T14:53:47+00:00",
-  "updatedAt": "2026-11-28T19:18:02.195186+00:00",
+  "updatedAt": "2026-11-28T20:20:27.242245+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -61,7 +61,7 @@
       "sourceCanonical": "Folha de S.Paulo",
       "sourceDomain": "www1.folha.uol.com.br",
       "publishedAt": "2026-11-27T20:09:00+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": "https://f.i.uol.com.br/fotografia/2026/11/27/17958204086b0a0b7867dca_1795820408_3x2_lg.jpg",
       "spectrumScore": 4,
       "bucket": "centerLeft"
@@ -159,7 +159,7 @@
       "sourceCanonical": "Jornal Opção",
       "sourceDomain": "jornalopcao.com.br",
       "publishedAt": "2026-11-28T15:03:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -187,7 +187,7 @@
       "sourceCanonical": "Tribuna Hoje",
       "sourceDomain": "tribunahoje.com",
       "publishedAt": "2026-11-28T14:43:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -263,6 +263,20 @@
       "bucket": "unknown"
     },
     {
+      "id": "article_b6e19453956b",
+      "title": "Cantor Pedro Guimarães morre ao reagir a assalto em São Paulo",
+      "description": "O cantor Pedro Guimarães, da dupla Os Primos, morreu após reagir a um assalto na zona sul de São Paulo nesta sexta-feira (27).",
+      "url": "https://www.diariodocentrodomundo.com.br/essencial/pedro-guimaraes-morre-reagir-assalto-sao-paulo/",
+      "source": "Diário do Centro do Mundo",
+      "sourceCanonical": "Diário do Centro do Mundo",
+      "sourceDomain": "diariodocentrodomundo.com.br",
+      "publishedAt": "2026-11-28T16:41:28+00:00",
+      "postedLabel": "3 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 2,
+      "bucket": "left"
+    },
+    {
       "id": "article_d36fc6a9ff61",
       "title": "Cantor de Samba morre baleado durante assalto na zona sul de São Paulo",
       "description": "De acordo com informações divulgadas, ele foi abordado dentro do carro e atingido no tórax quando tentava fugir. O suspeito escapou de moto.",
@@ -299,49 +313,36 @@
       "sourceCanonical": "Diário do Pará",
       "sourceDomain": "diariodopara.com.br",
       "publishedAt": "2026-11-28T16:23:13+00:00",
-      "postedLabel": "2 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_7d9eac86432c",
-      "title": "Cantor Pedro Guimarães, da dupla Os Primos, morre após reagir a assalto",
-      "description": "Integrante da dupla Os Primos sofreu um disparo no tórax após reagir a um assalto. Equipes de emergência tentaram reanimar o músico.",
-      "url": "https://folhadoes.com/cantor-pedro-guimaraes-morre-apos-reagir-a-assalto-em-sp/",
-      "source": "Folha do ES",
-      "sourceCanonical": "Folha do ES",
-      "sourceDomain": "folhadoes.com",
-      "publishedAt": "2026-11-28T02:13:50+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
     }
   ],
   "spectrum": {
-    "min": 4,
+    "min": 2,
     "max": 7,
-    "average": 5.33,
-    "knownCount": 9,
-    "unknownCount": 11,
+    "average": 5,
+    "knownCount": 10,
+    "unknownCount": 10,
     "buckets": {
-      "left": 0,
+      "left": 1,
       "centerLeft": 1,
       "center": 6,
       "centerRight": 2,
       "right": 0,
-      "unknown": 11
+      "unknown": 10
     }
   },
   "scores": {
-    "coverageDiversity": 60,
-    "spectrumBalance": 57,
-    "headlineDivergence": 79,
+    "coverageDiversity": 80,
+    "spectrumBalance": 88,
+    "headlineDivergence": 85,
     "confidence": 95
   },
   "flags": [
     "Alta cobertura",
+    "Ampla diversidade editorial",
     "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ]
