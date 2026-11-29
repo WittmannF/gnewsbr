@@ -3,20 +3,26 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lXajVEQUVoR3pFTnFheUVhTWNTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lXajVEQUVoR3pFTnFheUVhTWNTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "home",
+    "topic-3",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3"
     ],
     "seedRanks": {
-      "topic-3": 3
+      "home": 2,
+      "topstories": 2,
+      "topic-3": 2
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 3,
-    "bestSeedRank": 3,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 2,
+    "bestSeedRank": 2,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Às vésperas de encontro de Lula com Valdemar, presidente do PT diz que anistia a articuladores de golpe é 'inegociável'",
   "summary": "Edinho Silva afirmou que o governo está disposto a diálogos com outros partidos em busca de apoio parlamentar; presidente do PL pretende...",
@@ -26,12 +32,12 @@
     "valdemar",
     "anistia",
     "presidente",
-    "reunião",
-    "bolsonaro"
+    "bolsonaro",
+    "reunião"
   ],
   "imageUrl": "https://s2-oglobo.glbimg.com/14TqDpv9XpOLP6kJbN2-h6j3Va4=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/T/b/T9xLvBRcurAaAd3xhGBA/whatsapp-image-2026-05-26-at-12.01.41-1-.jpeg",
   "publishedAt": "2026-11-28T19:06:54+00:00",
-  "updatedAt": "2026-11-29T20:19:42.447124+00:00",
+  "updatedAt": "2026-11-29T21:16:45.211835+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -86,7 +92,7 @@
       "sourceCanonical": "CNN Brasil",
       "sourceDomain": "cnnbrasil.com.br",
       "publishedAt": "2026-11-29T19:05:34+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/07/53150698483_4e0c1bbc4a_k.jpg?w=1200&h=630&crop=1",
       "spectrumScore": 5,
       "bucket": "center"
@@ -100,24 +106,10 @@
       "sourceCanonical": "InfoMoney",
       "sourceDomain": "infomoney.com.br",
       "publishedAt": "2026-11-29T14:37:35+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
-    },
-    {
-      "id": "article_767da430941d",
-      "title": "‘Não aceitamos anistia’, diz presidente do PT em meio à debate sobre pena de Bolsonaro",
-      "description": "O presidente nacional do PT, Edinho Silva, se manifestou neste domingo, 29, contra a anistia a Jair Bolsonaro, tema que volta ao debate esta...",
-      "url": "https://veja.abril.com.br/politica/nao-aceitamos-anistia-diz-presidente-do-pt-em-meio-a-debate-sobre-pena-de-bolsonaro/",
-      "source": "VEJA",
-      "sourceCanonical": "VEJA",
-      "sourceDomain": "veja.abril.com.br",
-      "publishedAt": "2026-11-29T14:27:40+00:00",
-      "postedLabel": "5 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
     },
     {
       "id": "article_3520a5f81740",
@@ -128,6 +120,20 @@
       "sourceCanonical": "Estadão",
       "sourceDomain": "estadao.com.br",
       "publishedAt": "2026-11-28T21:07:00+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
+      "id": "article_767da430941d",
+      "title": "‘Não aceitamos anistia’, diz presidente do PT em meio à debate sobre pena de Bolsonaro",
+      "description": "O presidente nacional do PT, Edinho Silva, se manifestou neste domingo, 29, contra a anistia a Jair Bolsonaro, tema que volta ao debate esta...",
+      "url": "https://veja.abril.com.br/politica/nao-aceitamos-anistia-diz-presidente-do-pt-em-meio-a-debate-sobre-pena-de-bolsonaro/",
+      "source": "VEJA",
+      "sourceCanonical": "VEJA",
+      "sourceDomain": "veja.abril.com.br",
+      "publishedAt": "2026-11-29T14:27:40+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 7,
@@ -142,21 +148,7 @@
       "sourceCanonical": "Poder360",
       "sourceDomain": "poder360.com.br",
       "publishedAt": "2026-11-29T17:42:22+00:00",
-      "postedLabel": "2 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_c662f8a88003",
-      "title": "Encontro entre Lula e Valdemar reacende embate entre PT e PL",
-      "description": "Dirigente do PL pretende negociar indulto a condenados pelo 8 de Janeiro, enquanto PT busca ampliar base no Congresso e isolar ala...",
-      "url": "https://www.em.com.br/politica/2026/11/7546255-encontro-entre-lula-e-valdemar-reacende-embate-entre-pt-e-pl.html",
-      "source": "Estado de Minas",
-      "sourceCanonical": "Estado de Minas",
-      "sourceDomain": "em.com.br",
-      "publishedAt": "2026-11-29T18:26:00+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -176,6 +168,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_c662f8a88003",
+      "title": "Encontro entre Lula e Valdemar reacende embate entre PT e PL",
+      "description": "Dirigente do PL pretende negociar indulto a condenados pelo 8 de Janeiro, enquanto PT busca ampliar base no Congresso e isolar ala...",
+      "url": "https://www.em.com.br/politica/2026/11/7546255-encontro-entre-lula-e-valdemar-reacende-embate-entre-pt-e-pl.html",
+      "source": "Estado de Minas",
+      "sourceCanonical": "Estado de Minas",
+      "sourceDomain": "em.com.br",
+      "publishedAt": "2026-11-29T18:26:00+00:00",
+      "postedLabel": "2 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_3b8cf9741060",
       "title": "‘Não aceitamos anistia’, afirma presidente do PT",
       "description": "Edinho Silva foi às redes sociais em meio a especulações sobre encontro entre Lula e Valdemar da Costa Neto na próxima semana.",
@@ -184,7 +190,7 @@
       "sourceCanonical": "CartaCapital",
       "sourceDomain": "cartacapital.com.br",
       "publishedAt": "2026-11-29T15:56:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
@@ -226,24 +232,10 @@
       "sourceCanonical": "Gazeta do Povo",
       "sourceDomain": "gazetadopovo.com.br",
       "publishedAt": "2026-11-29T18:20:00+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 8,
       "bucket": "centerRight"
-    },
-    {
-      "id": "article_20c6685f1825",
-      "title": "Valdemar Costa Neto diz que terá reunião com Lula na próxima semana",
-      "description": "Presidente do PL contou que tratará com o chefe do Executivo a situação dos presos pelo 8 de Janeiro.",
-      "url": "https://jovempan.com.br/politica/valdemar-costa-neto-diz-que-tera-reuniao-com-lula-na-proxima-semana/",
-      "source": "Jovem Pan",
-      "sourceCanonical": "Jovem Pan",
-      "sourceDomain": "jovempan.com.br",
-      "publishedAt": "2026-11-28T22:55:24+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 9,
-      "bucket": "right"
     },
     {
       "id": "article_9c32285eef0b",
@@ -260,6 +252,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_e64031a890b3",
+      "title": "Bolsonaro deu aval para reunião com Lula, diz Valdemar Costa Neto",
+      "description": "Presidente do PL contou que políticos do entorno do capitão da reserva também concordaram com o encontro. Júlia Mano e Matheus Alleoni.",
+      "url": "https://jovempan.com.br/politica/bolsonaro-deu-aval-para-reuniao-com-lula-diz-valdemar-costa-neto/",
+      "source": "Jovem Pan",
+      "sourceCanonical": "Jovem Pan",
+      "sourceDomain": "jovempan.com.br",
+      "publishedAt": "2026-11-28T22:55:12+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 9,
+      "bucket": "right"
+    },
+    {
       "id": "article_5bb3f039dfea",
       "title": "Bolsonaristas negam indulto e apontam guinada de Valdemar ao Centrão",
       "description": "A aproximação do presidente nacional do PL, Valdemar Costa Neto, com o presidente Luiz Inácio Lula da Silva (PT), prevista para terça-feira,...",
@@ -268,7 +274,7 @@
       "sourceCanonical": "Blog do Esmael",
       "sourceDomain": "esmaelmorais.com.br",
       "publishedAt": "2026-11-29T14:25:42+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
@@ -288,20 +294,6 @@
       "bucket": "right"
     },
     {
-      "id": "article_1fdbd4b26f97",
-      "title": "Ciro Bezerra convida leitores para lançamento de livro de Moreira Franco no Recife",
-      "description": "O jornalista e radialista Ciro Bezerra faz um convite especial aos leitores do blog para o lançamento do livro “Moreira Franco — Política...",
-      "url": "https://blogdomagno.com.br/ciro-bezerra-convida-leitores-para-lancamento-de-livro-de-moreira-franco-no-recife/",
-      "source": "Blog do Magno",
-      "sourceCanonical": "Blog do Magno",
-      "sourceDomain": "blogdomagno.com.br",
-      "publishedAt": "2026-11-29T14:20:00+00:00",
-      "postedLabel": "5 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_f93f862568e9",
       "title": "Presidente do PT diz que partido não aceitará anistia para quem planejou golpe de Estado",
       "description": "Em uma publicação nas mídias sociais, na manhã deste domingo (29), o presidente nacional do PT (Partido dos Trabalhadores), Edinho Silva,...",
@@ -310,25 +302,39 @@
       "sourceCanonical": "Rádio Guaíba",
       "sourceDomain": "guaiba.com.br",
       "publishedAt": "2026-11-29T17:32:00+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_87aecd4f3b13",
+      "title": "Valdemar vai se reunir com Lula para discutir indulto a condenados pelo 8 de Janeiro",
+      "description": "O presidente nacional do PL, Valdemar Costa Neto, deve se reunir com o presidente Luiz Inácio Lula da Silva (PT) na próxima semana.",
+      "url": "https://diariodopoder.com.br/brasil-e-regioes/e01-brasil/valdemar-vai-se-reunir-com-lula-para-discutir-indulto-a-condenados-pelo-8-de-janeiro",
+      "source": "Diário do Poder",
+      "sourceCanonical": "Diário do Poder",
+      "sourceDomain": "diariodopoder.com.br",
+      "publishedAt": "2026-11-29T15:16:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 9,
+      "bucket": "right"
     }
   ],
   "spectrum": {
     "min": 2,
     "max": 10,
-    "average": 5.67,
-    "knownCount": 18,
-    "unknownCount": 2,
+    "average": 5.84,
+    "knownCount": 19,
+    "unknownCount": 1,
     "buckets": {
       "left": 3,
       "centerLeft": 0,
       "center": 9,
       "centerRight": 4,
-      "right": 2,
-      "unknown": 2
+      "right": 3,
+      "unknown": 1
     }
   },
   "scores": {
