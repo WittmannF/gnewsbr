@@ -3,18 +3,21 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lDdHBqQUVoR2h5TnNuYTBaNDd5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lDdHBqQUVoR2h5TnNuYTBaNDd5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "topic-3",
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "topic-3",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 58
+      "topic-3": 46,
+      "topic-5": 65
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 58,
-    "bestSeedRank": 58,
+    "firstSeenRank": 46,
+    "bestSeedRank": 46,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -24,16 +27,16 @@
   "topicKeywords": [
     "renan",
     "santos",
+    "bolsonaristas",
     "mbl",
-    "festival",
-    "sabatina",
-    "debate"
+    "compara",
+    "bárbaros"
   ],
   "imageUrl": "https://static.poder360.com.br/uploads/2026/10/renan-santos-1200x675.jpg",
   "publishedAt": "2026-11-23T22:21:00+00:00",
-  "updatedAt": "2026-11-29T03:26:22.840835+00:00",
-  "sourceCount": 3,
-  "articleCount": 4,
+  "updatedAt": "2026-11-29T04:25:14.694935+00:00",
+  "sourceCount": 5,
+  "articleCount": 6,
   "articles": [
     {
       "id": "article_46d64724c52a",
@@ -64,6 +67,20 @@
       "bucket": "centerLeft"
     },
     {
+      "id": "article_1429dfa70441",
+      "title": "Renan Santos critica bolsonaristas e reafirma rejeição a alianças",
+      "description": "Notícias de Alagoas, do Brasil e do mundo, sobre política, economia, emprego, educação, saúde, meio ambiente, celebridades, ciência.",
+      "url": "https://www.tribunadoagreste.com.br/geral/2026/11/29/1032554-renan-santos-critica-bolsonaristas-e-reafirma-rejeicao-a-aliancas",
+      "source": "Tribuna do Agreste",
+      "sourceCanonical": "Tribuna do Agreste",
+      "sourceDomain": "tribunadoagreste.com.br",
+      "publishedAt": "2026-11-29T03:09:00+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
       "id": "article_2d06688e1e77",
       "title": "Festival do MBL terá sabatina de Renan Santos e debate sobre regulamentação de psicoativos",
       "description": "O Movimento Brasil Livre (MBL) retomará as atividades com a militância neste sábado (28), durante a segunda edição do Festival MBL, em São...",
@@ -73,7 +90,7 @@
       "sourceDomain": "veronoticias.com",
       "publishedAt": "2026-11-25T12:00:00+00:00",
       "postedLabel": "3 dias atrás",
-      "imageUrl": "https://veronoticias.com/wp-content/uploads/2026/06/4-8-1200x630-1.jpg",
+      "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
     },
@@ -90,28 +107,42 @@
       "imageUrl": "https://f.i.uol.com.br/fotografia/2026/10/04/17911239696ac2620150fa3_1791123969_3x2_rt.jpg",
       "spectrumScore": 4,
       "bucket": "centerLeft"
+    },
+    {
+      "id": "article_bdb25a964834",
+      "title": "Renan Santos compara bolsonaristas a 'bárbaros' e rejeita aliança",
+      "description": "Notícias de Alagoas, do Brasil e do mundo, sobre política, economia, emprego, educação, saúde, meio ambiente, celebridades, ciência.",
+      "url": "https://www.tribunadosertao.com.br/geral/2026/11/29/1032553-renan-santos-compara-bolsonaristas-a-barbaros-e-rejeita-alianca",
+      "source": "Tribuna do Sertão",
+      "sourceCanonical": "Tribuna do Sertão",
+      "sourceDomain": "tribunadosertao.com.br",
+      "publishedAt": "2026-11-29T03:09:01+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://img.dhost.cloud/P7jiWaXFMMN4eVGyQs-lYBJmH_k=/1280x720/smart/https://tdan.nyc3.digitaloceanspaces.com/images/b5e88/fc4a886fff7520bf575090ada7ef45b422a.jpg",
+      "spectrumScore": 5,
+      "bucket": "center"
     }
   ],
   "spectrum": {
     "min": 4,
     "max": 5,
-    "average": 4.33,
-    "knownCount": 3,
-    "unknownCount": 1,
+    "average": 4.5,
+    "knownCount": 4,
+    "unknownCount": 2,
     "buckets": {
       "left": 0,
       "centerLeft": 2,
-      "center": 1,
+      "center": 2,
       "centerRight": 0,
       "right": 0,
-      "unknown": 1
+      "unknown": 2
     }
   },
   "scores": {
     "coverageDiversity": 40,
     "spectrumBalance": 27,
     "headlineDivergence": 73,
-    "confidence": 62
+    "confidence": 69
   },
   "flags": [
     "Manchetes divergentes"
