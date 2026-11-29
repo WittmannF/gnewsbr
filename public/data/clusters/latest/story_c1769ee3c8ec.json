@@ -3,23 +3,26 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pNb2QtekVoR2JlaHBySmtDSkhTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pNb2QtekVoR2JlaHBySmtDSkhTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3",
-    "topic-5"
+    "home",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3",
+      "home",
+      "topstories",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 2,
+      "home": 2,
+      "topstories": 2,
       "topic-5": 1
     },
-    "firstSeenSeedPage": "topic-3",
+    "firstSeenSeedPage": "home",
     "firstSeenRank": 2,
     "bestSeedRank": 1,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Alcolumbre vê Salomão como meio-termo para Lula indicar ao STF",
   "summary": "Avaliação é que presidente do STJ seria meio-termo entre Pacheco e Messias; petista cogita indicar AGU novamente. Leia no Poder360.",
@@ -27,14 +30,14 @@
   "topicKeywords": [
     "stf",
     "lula",
-    "alcolumbre",
     "indicação",
-    "indicar",
-    "nomes"
+    "alcolumbre",
+    "mulher",
+    "fachin"
   ],
   "imageUrl": "https://static.poder360.com.br/uploads/2026/11/luis-salomao-davi-alcolumbre-stj-1200x675.jpg",
   "publishedAt": "2026-11-25T11:00:59+00:00",
-  "updatedAt": "2026-11-29T17:17:11.226330+00:00",
+  "updatedAt": "2026-11-29T18:20:03.326282+00:00",
   "sourceCount": 19,
   "articleCount": 20,
   "articles": [
@@ -53,6 +56,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_b8997dacba44",
+      "title": "Fachin diz que considera inadequado indicar nomes para STF a Lula e que Senado deve analisar escolhas",
+      "description": "Declaração ocorre em meio a reuniões do presidente da República com ministros do Supremo.",
+      "url": "https://oglobo.globo.com/politica/noticia/2026/11/29/fachin-diz-que-considera-inadequado-indicar-nomes-para-stf-a-lula-e-que-senado-deve-analisar-escolhas.ghtml",
+      "source": "O GLOBO",
+      "sourceCanonical": "O Globo",
+      "sourceDomain": "oglobo.globo.com",
+      "publishedAt": "2026-11-29T16:39:02+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://s2-oglobo.glbimg.com/hIlWdnczzNCfJY4ROwD4fDJyu_g=/4581x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/n/H/1ohBy2S3WwksUWK600uA/bre-0055.jpg",
+      "spectrumScore": 6,
+      "bucket": "center"
+    },
+    {
       "id": "article_90ccbcaed31c",
       "title": "Mônica Bergamo: Lula vai se reunir com ministros do STF e Alcolumbre, que indica Salomão para a corte",
       "description": "Presidente tenta superar impasse em torno de escolha de novo ministro para a Corte; Gonet, Ney Bello e Rodrigo Mudrovitsch também estão em...",
@@ -65,20 +82,6 @@
       "imageUrl": "https://f.i.uol.com.br/fotografia/2026/11/12/17944855026af5acfe434b8_1794485502_3x2_rt.jpg",
       "spectrumScore": 4,
       "bucket": "centerLeft"
-    },
-    {
-      "id": "article_b8997dacba44",
-      "title": "Fachin diz que considera inadequado indicar nomes para STF a Lula e que Senado deve analisar escolhas",
-      "description": "Declaração ocorre em meio a reuniões do presidente da República com ministros do Supremo.",
-      "url": "https://oglobo.globo.com/politica/noticia/2026/11/29/fachin-diz-que-considera-inadequado-indicar-nomes-para-stf-a-lula-e-que-senado-deve-analisar-escolhas.ghtml",
-      "source": "O GLOBO",
-      "sourceCanonical": "O Globo",
-      "sourceDomain": "oglobo.globo.com",
-      "publishedAt": "2026-11-29T16:39:02+00:00",
-      "postedLabel": "38 minutos atrás",
-      "imageUrl": "https://s2-oglobo.glbimg.com/hIlWdnczzNCfJY4ROwD4fDJyu_g=/4581x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/n/H/1ohBy2S3WwksUWK600uA/bre-0055.jpg",
-      "spectrumScore": 6,
-      "bucket": "center"
     },
     {
       "id": "article_2364c071f441",
@@ -95,18 +98,18 @@
       "bucket": "centerRight"
     },
     {
-      "id": "article_41952a7670d6",
-      "title": "O Supremo precisa olhar para o Brasil",
-      "description": "Trajetória de Edilene Lôbo evidencia a importância histórica de uma mulher negra ocupar uma cadeira no STF. Humberto Ribeiro.",
-      "url": "https://midianinja.org/opiniao/o-supremo-precisa-olhar-para-o-brasil/",
-      "source": "Mídia NINJA",
-      "sourceCanonical": "Mídia NINJA",
-      "sourceDomain": "midianinja.org",
-      "publishedAt": "2026-11-27T20:33:29+00:00",
-      "postedLabel": "ontem",
+      "id": "article_5e22f8cd25f6",
+      "title": "Bastidores: ‘Empoderado’, Lula prepara xeque-mate em Alcolumbre com indicação de mulher para o STF",
+      "description": "Cresce expectativa pela escolha de Edilene Lôbo para a vaga; estratégia bloqueia uma eventual rejeição no Senado e impede Alcolumbre de...",
+      "url": "https://www.estadao.com.br/politica/coluna-do-estadao/bastidores-empoderado-lula-prepara-xeque-mate-em-alcolumbre-com-indicacao-de-mulher-para-o-stf/",
+      "source": "Estadão",
+      "sourceCanonical": "Estadão",
+      "sourceDomain": "estadao.com.br",
+      "publishedAt": "2026-11-26T19:25:03+00:00",
+      "postedLabel": "2 dias atrás",
       "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
+      "spectrumScore": 7,
+      "bucket": "centerRight"
     },
     {
       "id": "article_9aabd41d9ba4",
@@ -137,20 +140,6 @@
       "bucket": "centerLeft"
     },
     {
-      "id": "article_957071cedf56",
-      "title": "Lula deveria insistir em Jorge Messias para o STF, avalia Pedro Serrano",
-      "description": "Permitir a rejeição de uma indicação por politicagem seria trágico para a democracia, afirmou o jurista a CartaCapital.",
-      "url": "https://www.cartacapital.com.br/politica/lula-deveria-insistir-em-jorge-messias-para-o-stf-avalia-pedro-serrano/",
-      "source": "CartaCapital",
-      "sourceCanonical": "CartaCapital",
-      "sourceDomain": "cartacapital.com.br",
-      "publishedAt": "2026-11-28T14:15:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
-    },
-    {
       "id": "article_64700df50200",
       "title": "Na disputa pelo STF, Daniela Teixeira tem currículo, mas corre por fora",
       "description": "Ministra do STJ desponta como alternativa técnica em meio à disputa de influência entre medalhões do Supremo e do Congresso.",
@@ -163,6 +152,20 @@
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_957071cedf56",
+      "title": "Lula deveria insistir em Jorge Messias para o STF, avalia Pedro Serrano",
+      "description": "Permitir a rejeição de uma indicação por politicagem seria trágico para a democracia, afirmou o jurista a CartaCapital.",
+      "url": "https://www.cartacapital.com.br/politica/lula-deveria-insistir-em-jorge-messias-para-o-stf-avalia-pedro-serrano/",
+      "source": "CartaCapital",
+      "sourceCanonical": "CartaCapital",
+      "sourceDomain": "cartacapital.com.br",
+      "publishedAt": "2026-11-28T14:15:00+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": 2,
+      "bucket": "left"
     },
     {
       "id": "article_8112ee8b0d79",
@@ -179,20 +182,6 @@
       "bucket": "centerLeft"
     },
     {
-      "id": "article_5e22f8cd25f6",
-      "title": "Bastidores: ‘Empoderado’, Lula prepara xeque-mate em Alcolumbre com indicação de mulher para o STF",
-      "description": "Cresce expectativa pela escolha de Edilene Lôbo para a vaga; estratégia bloqueia uma eventual rejeição no Senado e impede Alcolumbre de...",
-      "url": "https://www.estadao.com.br/politica/coluna-do-estadao/bastidores-empoderado-lula-prepara-xeque-mate-em-alcolumbre-com-indicacao-de-mulher-para-o-stf/",
-      "source": "Estadão",
-      "sourceCanonical": "Estadão",
-      "sourceDomain": "estadao.com.br",
-      "publishedAt": "2026-11-26T19:25:03+00:00",
-      "postedLabel": "2 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
-    },
-    {
       "id": "article_54f433d7e7d8",
       "title": "O poder de Lula e o futuro do STF",
       "description": "Uma corte homogênea, sem diversidade, tende a julgar com um viés igualmente uniforme, deixando de lado perspectivas socialmente importantes.",
@@ -205,6 +194,20 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_bbe8b2bfe553",
+      "title": "Fachin critica pressão por indicação de Lula ao STF",
+      "description": "Em meio a pressões do Senado para que Lula decida um novo nome para o STF até segunda-feira (30), presidente da Corte defende princípio de...",
+      "url": "https://sbtnews.sbt.com.br/colunas/coluna-da-basilia/fachin-critica-pressao-por-indicacao-de-lula-ao-stf",
+      "source": "SBT News",
+      "sourceCanonical": "SBT",
+      "sourceDomain": "sbtnews.sbt.com.br",
+      "publishedAt": "2026-11-29T13:42:39+00:00",
+      "postedLabel": "4 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 6,
+      "bucket": "center"
     },
     {
       "id": "article_34378bee886a",
@@ -221,17 +224,17 @@
       "bucket": "centerRight"
     },
     {
-      "id": "article_a126a15c9cb0",
-      "title": "Lula é aconselhado a indicar ministro do STF na segunda (30)",
-      "description": "Presidente deve se reunir com Alcolumbre e ministros do STF neste fim de semana para avaliar nomes novamente.",
-      "url": "https://sbtnews.sbt.com.br/colunas/coluna-da-basilia/lula-aconselhado-indicar-ministro-stf-segunda",
-      "source": "SBT News",
-      "sourceCanonical": "SBT",
-      "sourceDomain": "sbtnews.sbt.com.br",
-      "publishedAt": "2026-11-28T18:41:28+00:00",
-      "postedLabel": "hoje",
+      "id": "article_1b56ea866861",
+      "title": "Lula consulta Cármen Lúcia sobre mulher no STF",
+      "description": "O presidente Luiz Inácio Lula da Silva (PT) consultou a ministra Cármen Lúcia, do STF (Supremo Tribunal Federal), sobre nomes de mulheres...",
+      "url": "https://www.cnnbrasil.com.br/politica/lula-consulta-carmen-lucia-sobre-mulher-no-stf/",
+      "source": "CNN Brasil",
+      "sourceCanonical": "CNN Brasil",
+      "sourceDomain": "cnnbrasil.com.br",
+      "publishedAt": "2026-11-27T15:35:11+00:00",
+      "postedLabel": "2 dias atrás",
       "imageUrl": null,
-      "spectrumScore": 6,
+      "spectrumScore": 5,
       "bucket": "center"
     },
     {
@@ -257,24 +260,24 @@
       "sourceCanonical": "R7",
       "sourceDomain": "r7.com",
       "publishedAt": "2026-11-29T15:52:49+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
     },
     {
-      "id": "article_c6d39fcbaa05",
-      "title": "A Lula, ministros minimizam questão de gênero no STF",
-      "description": "Ala da Corte sugere que preocupação seja garantir que vaga não fique com nome com risco de alinhamento a Mendonça.",
-      "url": "https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/a-lula-ministros-minimizam-questao-de-genero-no-stf/",
-      "source": "CNN Brasil",
-      "sourceCanonical": "CNN Brasil",
-      "sourceDomain": "cnnbrasil.com.br",
-      "publishedAt": "2026-11-27T20:25:57+00:00",
+      "id": "article_41952a7670d6",
+      "title": "O Supremo precisa olhar para o Brasil",
+      "description": "Trajetória de Edilene Lôbo evidencia a importância histórica de uma mulher negra ocupar uma cadeira no STF. Humberto Ribeiro.",
+      "url": "https://midianinja.org/opiniao/o-supremo-precisa-olhar-para-o-brasil/",
+      "source": "Mídia NINJA",
+      "sourceCanonical": "Mídia NINJA",
+      "sourceDomain": "midianinja.org",
+      "publishedAt": "2026-11-27T20:33:29+00:00",
       "postedLabel": "ontem",
       "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_dbfe79cb37d7",
@@ -291,20 +294,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_cf3de576e539",
-      "title": "Oposição no Senado articula barrar nomes sugeridos por Flávio Dino para o STF",
-      "description": "Senadores da oposição sinalizaram ao Palácio do Planalto que pretendem rejeitar eventuais indicações ao STF sugeridas pelo ministro Flávio...",
-      "url": "https://veronoticias.com/politica/oposicao-no-senado-articula-barrar-nomes-sugeridos-por-flavio-dino-para-o-stf/",
-      "source": "Vero Notícias",
-      "sourceCanonical": "Vero Notícias",
-      "sourceDomain": "veronoticias.com",
-      "publishedAt": "2026-11-28T10:45:13+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_06e7f4ac910c",
       "title": "Lula deve anunciar uma mulher para o STF na próxima semana",
       "description": "Por Daniela Lima no Uol. O presidente Lula comunicou o núcleo mais próximo de aliados que tomou uma decisão e já tem um nome para a vaga no...",
@@ -317,6 +306,20 @@
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_76f926d78719",
+      "title": "Uma luta de gerações: mulheres negras reivindicam lugar no Supremo",
+      "description": "Em 135 anos de história, nenhuma mulher negra ocupou uma cadeira no Supremo Tribunal Federal (STF). A ausência de um segmento que...",
+      "url": "https://sintrajud.org.br/conteudo/16456/uma-luta-de-geracoes-mulheres-negras-reivindicam-lugar-no-supremo",
+      "source": "Sintrajud",
+      "sourceCanonical": "Sintrajud",
+      "sourceDomain": "sintrajud.org.br",
+      "publishedAt": "2026-11-27T17:58:27+00:00",
+      "postedLabel": "2 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     }
   ],
   "spectrum": {
