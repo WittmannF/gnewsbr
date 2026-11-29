@@ -31,7 +31,7 @@
   ],
   "imageUrl": "https://imagens.ebc.com.br/n-vZQo5YEx44CZKgAD75M49WQug=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/exercito_israelense_mata_dois_trabalhadores_dos_medicos_sem_fronteiras.jpg?itok=aSGChZgT",
   "publishedAt": "2026-11-28T02:37:41+00:00",
-  "updatedAt": "2026-11-29T04:35:18.451026+00:00",
+  "updatedAt": "2026-11-29T05:28:13.912274+00:00",
   "sourceCount": 19,
   "articleCount": 20,
   "articles": [
@@ -86,7 +86,7 @@
       "sourceCanonical": "Poder360",
       "sourceDomain": "poder360.com.br",
       "publishedAt": "2026-11-28T23:49:31+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": "https://static.poder360.com.br/uploads/2025/06/medicos-sem-fronteiras.jpeg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -128,7 +128,7 @@
       "sourceCanonical": "Observador",
       "sourceDomain": "observador.pt",
       "publishedAt": "2026-11-28T23:04:03+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -142,7 +142,7 @@
       "sourceCanonical": "SBT",
       "sourceDomain": "sbtnews.sbt.com.br",
       "publishedAt": "2026-11-28T23:48:05+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
@@ -202,6 +202,20 @@
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_682908665a85",
+      "title": "Dois trabalhadores dos Médicos Sem Fronteiras foram mortos em Gaza pelo Exército de Israel",
+      "description": "Director-geral da Organização Mundial de Saúde diz que ataques a instalações e profissionais de saúde são “inaceitáveis e escandalosos”.",
+      "url": "https://www.publico.pt/2026/11/28/mundo/noticia/dois-trabalhadores-medicos-fronteiras-mortos-gaza-exercito-israel-2196654",
+      "source": "Público",
+      "sourceCanonical": "Público",
+      "sourceDomain": "publico.pt",
+      "publishedAt": "2026-11-28T12:55:34+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 3,
+      "bucket": "centerLeft"
     },
     {
       "id": "article_20fb9013fb7c",
@@ -288,20 +302,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_97cd0f43526e",
-      "title": "Médicos Sem Fronteiras condena ataque israelense que resultou na morte de dois vigias em Gaza, elevando total de colegas mortos para 17 na região.",
-      "description": "Médicos Sem Fronteiras condenou ataque israelense em Gaza que matou dois vigias. No Iémen, ataques aéreos feriram 15 pessoas em Sanaa e...",
-      "url": "https://reportermaceio.com.br/medicos-sem-fronteiras-condena-ataque-israelense-que-resultou-na-morte-de-dois-vigias-em-gaza-elevando-total-de-colegas-mortos-para-17-na-regiao/",
-      "source": "Repórter Maceió",
-      "sourceCanonical": "Repórter Maceió",
-      "sourceDomain": "reportermaceio.com.br",
-      "publishedAt": "2026-11-28T13:10:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_b426e969c17d",
       "title": "Médicos Sem Fronteiras denuncia morte de funcionários em Gaza",
       "description": "Organização afirma que os trabalhadores estavam desarmados e atuavam na segurança de uma clínica médica.",
@@ -319,26 +319,27 @@
   "spectrum": {
     "min": 2,
     "max": 7,
-    "average": 5.08,
-    "knownCount": 12,
-    "unknownCount": 8,
+    "average": 4.92,
+    "knownCount": 13,
+    "unknownCount": 7,
     "buckets": {
       "left": 1,
-      "centerLeft": 0,
+      "centerLeft": 1,
       "center": 10,
       "centerRight": 1,
       "right": 0,
-      "unknown": 8
+      "unknown": 7
     }
   },
   "scores": {
-    "coverageDiversity": 60,
-    "spectrumBalance": 80,
+    "coverageDiversity": 80,
+    "spectrumBalance": 88,
     "headlineDivergence": 85,
     "confidence": 95
   },
   "flags": [
     "Alta cobertura",
+    "Ampla diversidade editorial",
     "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ]
