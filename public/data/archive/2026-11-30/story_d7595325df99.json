@@ -3,20 +3,23 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2laMWJPNUVoRmN4cno4TEhuc0FpZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2laMWJPNUVoRmN4cno4TEhuc0FpZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-7"
+    "home",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
-      "topic-7"
+      "home",
+      "topstories"
     ],
     "seedRanks": {
-      "topic-7": 1
+      "home": 1,
+      "topstories": 1
     },
-    "firstSeenSeedPage": "topic-7",
+    "firstSeenSeedPage": "home",
     "firstSeenRank": 1,
     "bestSeedRank": 1,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "PP vence eleições na Espanha e, com o Vox, abre caminho para extrema direita no governo pela primeira vez desde Franco",
   "summary": "Depois de oito anos como bastião da esquerda na Europa, a Espanha vê a extrema direita chegar ao poder pela primeira vez no país desde o fim...",
@@ -31,7 +34,7 @@
   ],
   "imageUrl": "https://s2-oglobo.glbimg.com/0eGfku-RvtXOG0Aa52aXwApdtWY=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/l/p/jvBg09RJ2BiJiE3bQmfg/afp-20261129-d8ze8uh-v1-midres-spainelectionpoliticsvote.jpg",
   "publishedAt": "2026-11-27T09:56:34+00:00",
-  "updatedAt": "2026-11-30T03:36:54.519745+00:00",
+  "updatedAt": "2026-11-30T04:22:26.888458+00:00",
   "sourceCount": 17,
   "articleCount": 20,
   "articles": [
@@ -44,7 +47,7 @@
       "sourceCanonical": "O Globo",
       "sourceDomain": "oglobo.globo.com",
       "publishedAt": "2026-11-30T00:56:46+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": "https://s2-oglobo.glbimg.com/0eGfku-RvtXOG0Aa52aXwApdtWY=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/l/p/jvBg09RJ2BiJiE3bQmfg/afp-20261129-d8ze8uh-v1-midres-spainelectionpoliticsvote.jpg",
       "spectrumScore": 6,
       "bucket": "center"
@@ -86,7 +89,7 @@
       "sourceCanonical": "BBC News Brasil",
       "sourceDomain": "bbc.com",
       "publishedAt": "2026-11-30T01:40:05+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/920e/live/b248c860-ec4c-11f1-9d37-813188a1f0b2.jpg",
       "spectrumScore": 4,
       "bucket": "centerLeft"
@@ -100,7 +103,7 @@
       "sourceCanonical": "VEJA",
       "sourceDomain": "veja.abril.com.br",
       "publishedAt": "2026-11-29T21:37:58+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
@@ -162,20 +165,6 @@
       "bucket": "centerRight"
     },
     {
-      "id": "article_45606c9d7a1a",
-      "title": "Eleição na Espanha tem grande participação, com direita perto do poder",
-      "description": "País vai às urnas para uma eleição parlamentar antecipada que pode levar à formação de uma coalizão de direita para substituir o governo...",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/eleicao-na-espanha-tem-grande-participacao-com-direita-perto-do-poder",
-      "source": "Agência Brasil",
-      "sourceCanonical": "Agência Brasil",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "publishedAt": "2026-11-29T16:34:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_f9aaf6a9ab69",
       "title": "Trump celebra resultados na Espanha e critica Sánchez: \"Péssimo trabalho\"",
       "description": "Presidente americano chamou avanço do PP de ótima notícia e afirmou que o líder socialista espanhol fez um trabalho péssimo.",
@@ -190,6 +179,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_45606c9d7a1a",
+      "title": "Eleição na Espanha tem grande participação, com direita perto do poder",
+      "description": "País vai às urnas para uma eleição parlamentar antecipada que pode levar à formação de uma coalizão de direita para substituir o governo...",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/eleicao-na-espanha-tem-grande-participacao-com-direita-perto-do-poder",
+      "source": "Agência Brasil",
+      "sourceCanonical": "Agência Brasil",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "publishedAt": "2026-11-29T16:34:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_52bfee777811",
       "title": "Sánchez reconhece a derrota na Espanha: ‘É uma noite triste para o nosso país’",
       "description": "O Partido Socialista foi superado pela aliança entre direita e extrema-direita nas eleições deste domingo.",
@@ -198,52 +201,10 @@
       "sourceCanonical": "CartaCapital",
       "sourceDomain": "cartacapital.com.br",
       "publishedAt": "2026-11-29T22:47:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
-    },
-    {
-      "id": "article_34f7977119e8",
-      "title": "Partidos de direita vencem eleições para o Congresso na Espanha",
-      "description": "Os partidos de direita conquistaram a maioria nas recentes eleições para o Congresso da Espanha. Com este resultado, Alberto Feijó desponta...",
-      "url": "https://record.r7.com/domingo-espetacular/video/partidos-de-direita-vencem-eleicoes-para-o-congresso-na-espanha-30112026/",
-      "source": "R7",
-      "sourceCanonical": "R7",
-      "sourceDomain": "record.r7.com",
-      "publishedAt": "2026-11-30T01:44:49+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
-    },
-    {
-      "id": "article_ae4c3f3e58b6",
-      "title": "Direita garante maioria nas eleições espanholas e PP apresenta Feijóo como novo primeiro-ministro",
-      "description": "Este domingo foi dia de legislativas antecipadas em Espanha. A direita garantiu a maioria dos lugares no parlamento e Pedro Sánchez deixa a...",
-      "url": "https://www.rtp.pt/noticias/mundo/direita-garante-maioria-nas-eleicoes-espanholas-e-pp-apresenta-feijoo-como-novo-primeiro-ministro_e1782338",
-      "source": "RTP",
-      "sourceCanonical": "RTP",
-      "sourceDomain": "rtp.pt",
-      "publishedAt": "2026-11-30T00:19:48+00:00",
-      "postedLabel": "3 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_a92aaf215c2f",
-      "title": "Direita vence aliado de Lula e voltará a governar Espanha após oito anos",
-      "description": "O conservador Partido Popular (PP) venceu a eleição legislativa na Espanha e, junto do Vox, terá maioria para governar o país.",
-      "url": "https://www.gazetadopovo.com.br/mundo/resultado-eleicoes-legislativas-espanha-2026/",
-      "source": "Gazeta do Povo",
-      "sourceCanonical": "Gazeta do Povo",
-      "sourceDomain": "gazetadopovo.com.br",
-      "publishedAt": "2026-11-29T21:53:00+00:00",
-      "postedLabel": "5 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 8,
-      "bucket": "centerRight"
     },
     {
       "id": "article_03ef943e8927",
@@ -260,6 +221,48 @@
       "bucket": "center"
     },
     {
+      "id": "article_34f7977119e8",
+      "title": "Partidos de direita vencem eleições para o Congresso na Espanha",
+      "description": "Os partidos de direita conquistaram a maioria nas recentes eleições para o Congresso da Espanha. Com este resultado, Alberto Feijó desponta...",
+      "url": "https://record.r7.com/domingo-espetacular/video/partidos-de-direita-vencem-eleicoes-para-o-congresso-na-espanha-30112026/",
+      "source": "R7",
+      "sourceCanonical": "R7",
+      "sourceDomain": "record.r7.com",
+      "publishedAt": "2026-11-30T01:44:49+00:00",
+      "postedLabel": "2 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
+      "id": "article_ae4c3f3e58b6",
+      "title": "Direita garante maioria nas eleições espanholas e PP apresenta Feijóo como novo primeiro-ministro",
+      "description": "Este domingo foi dia de legislativas antecipadas em Espanha. A direita garantiu a maioria dos lugares no parlamento e Pedro Sánchez deixa a...",
+      "url": "https://www.rtp.pt/noticias/mundo/direita-garante-maioria-nas-eleicoes-espanholas-e-pp-apresenta-feijoo-como-novo-primeiro-ministro_e1782338",
+      "source": "RTP",
+      "sourceCanonical": "RTP",
+      "sourceDomain": "rtp.pt",
+      "publishedAt": "2026-11-30T00:19:48+00:00",
+      "postedLabel": "4 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_a92aaf215c2f",
+      "title": "Direita vence aliado de Lula e voltará a governar Espanha após oito anos",
+      "description": "O conservador Partido Popular (PP) venceu a eleição legislativa na Espanha e, junto do Vox, terá maioria para governar o país.",
+      "url": "https://www.gazetadopovo.com.br/mundo/resultado-eleicoes-legislativas-espanha-2026/",
+      "source": "Gazeta do Povo",
+      "sourceCanonical": "Gazeta do Povo",
+      "sourceDomain": "gazetadopovo.com.br",
+      "publishedAt": "2026-11-29T21:53:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 8,
+      "bucket": "centerRight"
+    },
+    {
       "id": "article_25e8f3cfea17",
       "title": "'Mereceu perder': Trump e Macron comentam derrota de Sánchez na Espanha",
       "description": "Com apoio do Vox, vitória do PP contra o PSOE abre caminho para avanço da extrema-direita na Europa.",
@@ -274,32 +277,32 @@
       "bucket": "center"
     },
     {
-      "id": "article_1d1ebade609e",
-      "title": "De ‘saco cheio’ do sistema, jovens espanhóis apostam no Vox, partido de extrema-direita",
-      "description": "Apesar de não ser cotado para ser vencedor na eleições deste domingo (29), partido poderia assumir um papel de arbitragem, uma vez que o PP...",
-      "url": "https://jovempan.com.br/mundo/de-saco-cheio-do-sistema-jovens-espanhois-apostam-no-vox-partido-de-extrema-direita/",
-      "source": "Jovem Pan",
-      "sourceCanonical": "Jovem Pan",
-      "sourceDomain": "jovempan.com.br",
-      "publishedAt": "2026-11-29T10:30:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 9,
-      "bucket": "right"
-    },
-    {
-      "id": "article_f5c2468ae143",
-      "title": "Espanha: comparecimento em eleição chega a 68% às 18h, acima de 2023, mostram dados",
-      "description": "A participação ⁠nas eleições parlamentares da Espanha ‌atingiu 68,1% às 18h (horário local) deste domingo, segundo ‌dados preliminares do...",
-      "url": "https://www.infomoney.com.br/mundo/espanha-comparecimento-em-eleicao-chega-a-68-as-18h-acima-de-2023-mostram-dados/",
+      "id": "article_e36613ea68c6",
+      "title": "Eleições na Espanha: avanço do Vox muda as contas da direita para governar",
+      "description": "Eleição definirá se Sánchez permanece no poder ou se a direita precisará formar uma coalizão nacional com a sigla de extrema-direita.",
+      "url": "https://www.infomoney.com.br/mundo/eleicoes-na-espanha-avanco-do-vox-muda-as-contas-da-direita-para-governar/",
       "source": "InfoMoney",
       "sourceCanonical": "InfoMoney",
       "sourceDomain": "infomoney.com.br",
-      "publishedAt": "2026-11-29T18:05:00+00:00",
+      "publishedAt": "2026-11-29T08:00:00+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
+    },
+    {
+      "id": "article_278fbacd15b6",
+      "title": "Com todas as urnas fechadas, projeção indica vitória do PP, de Feijóo, na Espanha",
+      "description": "Estimativa é de que a legenda de centro-direita conquiste de 129 a 134 cadeiras no Congresso espanhol.",
+      "url": "https://jovempan.com.br/mundo/com-todas-as-urnas-fechadas-projecao-indica-vitoria-do-pp-de-feijoo-na-espanha/",
+      "source": "Jovem Pan",
+      "sourceCanonical": "Jovem Pan",
+      "sourceDomain": "jovempan.com.br",
+      "publishedAt": "2026-11-29T20:25:36+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 9,
+      "bucket": "right"
     },
     {
       "id": "article_cdbdaaead42a",
