@@ -3,42 +3,48 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2k0NmVhX0VoSDBFdDVyNnBORnV5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2k0NmVhX0VoSDBFdDVyNnBORnV5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-5"
+    "home",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-5": 2
+      "home": 4,
+      "topstories": 4,
+      "topic-5": 3
     },
-    "firstSeenSeedPage": "topic-5",
-    "firstSeenRank": 2,
-    "bestSeedRank": 2,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
+    "bestSeedRank": 3,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
-  "title": "STF exige ações contra queimadas na Amazônia e no Pantanal",
-  "summary": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu prazo de 48h para o Governo do Pará apresentar relatórios sobre ações de...",
+  "title": "Flávio Dino determina reforço no combate a incêndios florestais",
+  "summary": "O ministro Flávio Dino determinou multa de R$ 100 mil e o envio da Força Nacional para conter as queimadas no Pará após identificar falta de...",
   "topic": "Pará · Incêndios",
   "topicKeywords": [
     "pará",
     "incêndios",
-    "queimadas",
     "combate",
+    "queimadas",
     "dino",
     "stf"
   ],
   "imageUrl": "https://s2-g1.glbimg.com/e9ZEeKCYVZtrN7yvCEiJS4TeHt4=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/m/o5Qa7oSXAWCCAIVpN7mw/geral-g1-87-.png",
   "publishedAt": "2026-11-29T08:00:00+00:00",
-  "updatedAt": "2026-11-30T22:31:13.993245+00:00",
-  "sourceCount": 20,
+  "updatedAt": "2026-11-30T23:18:16.235616+00:00",
+  "sourceCount": 19,
   "articleCount": 20,
   "articles": [
     {
       "id": "article_e6808b3230e8",
       "title": "STF aponta 'omissão grave' do governo do Pará no combate às queimadas e dá prazo de 48h para envio de relatórios",
-      "description": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu prazo de 48h para o Governo do Pará apresentar relatórios sobre ações de...",
+      "description": "O ministro Flávio Dino determinou multa de R$ 100 mil e o envio da Força Nacional para conter as queimadas no Pará após identificar falta de...",
       "url": "https://g1.globo.com/pa/para/noticia/2026/11/30/dino-aponta-omissao-grave-do-governo-do-para-no-combate-a-queimadas-e-da-prazo-de-48h-para-envio-de-relatorios.ghtml",
       "source": "G1",
       "sourceCanonical": "G1",
@@ -50,32 +56,46 @@
       "bucket": "center"
     },
     {
-      "id": "article_8e904fbe41a8",
-      "title": "Em ação contra estado do Pará e União por queimadas, MPF pede envio de brigadistas e ações contra grileiros",
-      "description": "Em reunião com Ibama, foi relatado que brigadas têm dificuldade de entrar em áreas com presença de organizações criminosas que provocam os...",
-      "url": "https://oglobo.globo.com/brasil/noticia/2026/11/30/em-acao-contra-estado-do-para-e-uniao-por-queimadas-mpf-pede-envio-de-brigadistas-e-acoes-contra-grileiros.ghtml",
-      "source": "O GLOBO",
-      "sourceCanonical": "O Globo",
-      "sourceDomain": "oglobo.globo.com",
-      "publishedAt": "2026-11-30T21:51:38+00:00",
-      "postedLabel": "39 minutos atrás",
-      "imageUrl": "https://s2-oglobo.glbimg.com/9oRpSpU0qVP35wlJXmiuNZ77DlQ=/4032x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/l/u/jo9G7MRmqghH5dvETjeQ/img-6634.jpg",
+      "id": "article_1afda2a6934d",
+      "title": "STF determina reforço no combate a incêndios florestais no Pará e no Maranhão",
+      "description": "Ministro Flávio Dino determinou medidas à União e a estados em ação que monitora a prevenção e o combate a incêndios na Amazônia e no...",
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-determina-reforco-no-combate-a-incendios-florestais-no-para-e-no-maranhao/",
+      "source": "stf noticias",
+      "sourceCanonical": "stf noticias",
+      "sourceDomain": "noticias.stf.jus.br",
+      "publishedAt": "2026-11-30T18:33:00+00:00",
+      "postedLabel": "4 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_e11fdcad2aa3",
+      "title": "MPF diz que maioria dos incêndios no Pará é criminosa e cobra ação integrada",
+      "description": "Segundo o órgão, a maioria dos focos de fogo no Estado tem origem criminosa e está ligada ao desmatamento ilegal e à grilagem de terras...",
+      "url": "https://valor.globo.com/brasil/noticia/2026/11/30/mpf-diz-que-maioria-dos-incendios-no-para-e-criminosa-e-cobra-acao-integrada.ghtml",
+      "source": "Valor Econômico",
+      "sourceCanonical": "Valor Econômico",
+      "sourceDomain": "valor.globo.com",
+      "publishedAt": "2026-11-30T22:42:54+00:00",
+      "postedLabel": "35 minutos atrás",
+      "imageUrl": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png",
       "spectrumScore": 6,
       "bucket": "center"
     },
     {
-      "id": "article_8a70fa791675",
-      "title": "Governo tem cinco dias para reforçar combate à incêndios no PA e MA",
-      "description": "O ministro Flávio Dino, do Supremo Tribunal Federal, determinou nesta segunda-feira (30) que o governo federal reforce, em até cinco dias,...",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-11/governo-tem-cinco-dias-para-reforcar-combate-incendios-no-pa-e-ma",
-      "source": "Agência Brasil",
-      "sourceCanonical": "Agência Brasil",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "publishedAt": "2026-11-30T21:46:00+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": "https://imagens.ebc.com.br/nBuBPjYycNzLPNrs4SSfREgoIgA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/11/terra-indigena-tenharimmarmelos-am-420x280-1.jpg?itok=t6lEN1pf",
-      "spectrumScore": 5,
-      "bucket": "center"
+      "id": "article_bb4c54ab2428",
+      "title": "Governo do Pará envia novas equipes para reforçar combate aos incêndios florestais em Santarém",
+      "description": "O Governo do Pará enviou nesta segunda-feira (30), mais efetivo para reforçar o combate aos incêndios florestais em Santarém e em outros...",
+      "url": "https://agenciapara.com.br/noticia/80853/governo-do-para-envia-novas-equipes-para-reforcar-combate-aos-incendios-florestais-em-santarem",
+      "source": "Agência Pará de Notícias",
+      "sourceCanonical": "Agência Pará de Notícias",
+      "sourceDomain": "agenciapara.com.br",
+      "publishedAt": "2026-11-30T14:29:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_bbde66607cb3",
@@ -92,18 +112,18 @@
       "bucket": "centerRight"
     },
     {
-      "id": "article_7e74161e81e7",
-      "title": "MPF aponta que quase todos os incêndios no Pará são criminosos e cobra na Justiça ação articulada contra o fogo",
-      "description": "Segundo a ação, governo estadual se esquiva de fiscalizar e reprimir queimadas ilegais, mesmo após receber R$ 45 milhões do Fundo Amazônia.",
-      "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/mpf-incendios-criminosos-grilagem-acao-queimadas-para",
-      "source": "Ministério Público Federal",
-      "sourceCanonical": "Ministério Público Federal",
-      "sourceDomain": "mpf.mp.br",
-      "publishedAt": "2026-11-30T18:37:00+00:00",
-      "postedLabel": "3 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
+      "id": "article_9a2e15a8fcba",
+      "title": "Bombeiros do Amazonas são enviados ao Pará para reforçar combate a incêndios florestais, diz governo",
+      "description": "Trinta bombeiros do Amazonas reforçam o combate aos incêndios florestais no Pará após o estado vizinho registrar 533 focos de calor e a...",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/30/bombeiros-do-amazonas-sao-enviados-ao-para-para-reforcar-combate-a-incendios-florestais-diz-governo.ghtml",
+      "source": "G1",
+      "sourceCanonical": "G1",
+      "sourceDomain": "g1.globo.com",
+      "publishedAt": "2026-11-30T22:12:11+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://s2-g1.glbimg.com/0I5Q7OQwsDkzDXtKFHjmBExtEpU=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/o/f/7RD0VUQQ6llTyZJOT4Vg/amazonas-registrou-mais-de-2-mil-incendios-entre-julho-e-novembro-deste-ano.png",
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_650d1a28552e",
@@ -121,31 +141,31 @@
     },
     {
       "id": "article_948db3ed8e37",
-      "title": "Dino cobra estados e União sobre queimadas na Amazônia e Pantanal",
+      "title": "Dino exige ações de estados e União para conter queimadas na Amazônia e Pantanal",
       "description": "O aumento de queimadas na Amazônia e no Pantanal levou o ministro Flávio Dino, do Supremo Tribunal Federal (STF), a determinar nesta...",
       "url": "https://www.jota.info/stf/do-supremo/dino-exige-acoes-de-estados-e-uniao-para-conter-queimadas-na-amazonia-e-pantanal",
       "source": "JOTA Info",
       "sourceCanonical": "JOTA Info",
       "sourceDomain": "jota.info",
       "publishedAt": "2026-11-30T16:42:31+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
     },
     {
-      "id": "article_73beda562d6d",
-      "title": "Dino manda governo Lula reforçar o combate a incêndios florestais",
-      "description": "O ministro Flávio Dino, do Supremo Tribunal Federal, determinou que a União reforce, em cinco dias, o combate aos incêndios florestais no...",
-      "url": "https://www.cartacapital.com.br/justica/dino-manda-governo-lula-reforcar-o-combate-a-incendios-florestais/",
-      "source": "CartaCapital",
-      "sourceCanonical": "CartaCapital",
-      "sourceDomain": "cartacapital.com.br",
-      "publishedAt": "2026-11-30T19:21:00+00:00",
-      "postedLabel": "3 horas atrás",
+      "id": "article_fb6ba9fb5097",
+      "title": "Dino dá cinco dias para governo reforçar combate a queimadas no Pará",
+      "description": "Ministro do STF citou dados do Inpe que mostram aumento de incêndios florestais em novembro - 13.234 focos no Pará e 7.029 no Maranhão.",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-da-cinco-dias-para-governo-reforcar-combate-queimadas-no-para",
+      "source": "Agência Brasil",
+      "sourceCanonical": "Agência Brasil",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "publishedAt": "2026-11-30T16:27:00+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_a4076fa73588",
@@ -156,7 +176,7 @@
       "sourceCanonical": "ICL Notícias",
       "sourceDomain": "iclnoticias.com.br",
       "publishedAt": "2026-11-30T17:05:33+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
@@ -170,7 +190,7 @@
       "sourceCanonical": "Brasil de Fato",
       "sourceDomain": "brasildefato.com.br",
       "publishedAt": "2026-11-30T22:00:00+00:00",
-      "postedLabel": "31 minutos atrás",
+      "postedLabel": "uma hora atrás",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
@@ -190,20 +210,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_45706d173802",
-      "title": "Dino dá 48 horas para Maranhão e Pará explicarem combate às queimadas na região",
-      "description": "O ministro Flávio Dino, do Supremo Tribunal Federal, deu 48 horas para os governos do Maranhão e do Pará informarem as medidas adotadas no...",
-      "url": "https://conjur.com.br/2026-nov-30/dino-da-48h-para-maranhao-e-para-explicar-combate-as-queimadas-na-regiao/",
-      "source": "Consultor Jurídico",
-      "sourceCanonical": "Consultor Jurídico",
-      "sourceDomain": "conjur.com.br",
-      "publishedAt": "2026-11-30T18:47:50+00:00",
-      "postedLabel": "3 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_45861f627235",
       "title": "STF determina que governo Lula reforce combate a incêndios no Pará e no Maranhão",
       "description": "Corte estabeleceu prazo de cinco dias para que o Executivo apresente medidas para intensificar as ações contra as queimadas nos dois...",
@@ -216,6 +222,20 @@
       "imageUrl": null,
       "spectrumScore": 9,
       "bucket": "right"
+    },
+    {
+      "id": "article_45706d173802",
+      "title": "Dino dá 48 horas para Maranhão e Pará explicarem combate às queimadas na região",
+      "description": "O ministro Flávio Dino, do Supremo Tribunal Federal, deu 48 horas para os governos do Maranhão e do Pará informarem as medidas adotadas no...",
+      "url": "https://conjur.com.br/2026-nov-30/dino-da-48h-para-maranhao-e-para-explicar-combate-as-queimadas-na-regiao/",
+      "source": "Consultor Jurídico",
+      "sourceCanonical": "Consultor Jurídico",
+      "sourceDomain": "conjur.com.br",
+      "publishedAt": "2026-11-30T18:47:50+00:00",
+      "postedLabel": "4 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_8f55f4837a87",
@@ -232,18 +252,18 @@
       "bucket": "center"
     },
     {
-      "id": "article_a0f5ede40286",
-      "title": "Defensorias acionam PGR e cobram ações urgentes contra fumaça no Amazonas e Pará",
-      "description": "As Defensorias Públicas cobram medidas para combater as queimadas e reduzir os impactos da fumaça no Amazonas e no Pará, com ações conjuntas...",
-      "url": "https://noticias.r7.com/amazonas/defensorias-acionam-pgr-e-cobram-acoes-urgentes-contra-fumaca-no-amazonas-e-para-30112026/",
-      "source": "R7",
-      "sourceCanonical": "R7",
-      "sourceDomain": "noticias.r7.com",
-      "publishedAt": "2026-11-30T15:15:03+00:00",
-      "postedLabel": "hoje",
+      "id": "article_7e74161e81e7",
+      "title": "MPF aponta que quase todos os incêndios no Pará são criminosos e cobra na Justiça ação articulada contra o fogo",
+      "description": "Segundo a ação, governo estadual se esquiva de fiscalizar e reprimir queimadas ilegais, mesmo após receber R$ 45 milhões do Fundo Amazônia.",
+      "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/mpf-incendios-criminosos-grilagem-acao-queimadas-para",
+      "source": "Ministério Público Federal",
+      "sourceCanonical": "Ministério Público Federal",
+      "sourceDomain": "mpf.mp.br",
+      "publishedAt": "2026-11-30T18:37:00+00:00",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_177ecfae5fa6",
@@ -254,7 +274,21 @@
       "sourceCanonical": "Rádio Metrópole",
       "sourceDomain": "metro1.com.br",
       "publishedAt": "2026-11-30T21:55:00+00:00",
-      "postedLabel": "36 minutos atrás",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_cd16151b658d",
+      "title": "STF atende pedido do Governo do AM e determina medidas emergenciais de combate aos incêndios florestais no Pará",
+      "description": "Após atuação da PGE-AM, ministro Flávio Dino estabelece prazo de 48 horas para manifestação do Pará e determina que a União reforce as...",
+      "url": "https://www.acritica.com/amazonia/stf-atende-pedido-do-governo-do-am-e-determina-medidas-emergenciais-de-combate-aos-incendios-florestais-no-para/",
+      "source": "A Crítica",
+      "sourceCanonical": "A Crítica",
+      "sourceDomain": "acritica.com",
+      "publishedAt": "2026-11-30T15:31:16+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -274,20 +308,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_cd16151b658d",
-      "title": "STF atende pedido do Governo do AM e determina medidas emergenciais de combate aos incêndios florestais no Pará",
-      "description": "Após atuação da PGE-AM, ministro Flávio Dino estabelece prazo de 48 horas para manifestação do Pará e determina que a União reforce as...",
-      "url": "https://www.acritica.com/amazonia/stf-atende-pedido-do-governo-do-am-e-determina-medidas-emergenciais-de-combate-aos-incendios-florestais-no-para/",
-      "source": "A Crítica",
-      "sourceCanonical": "A Crítica",
-      "sourceDomain": "acritica.com",
-      "publishedAt": "2026-11-30T15:31:16+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_c28bdb6e29fa",
       "title": "Flávio Dino manda governo reforçar combate a incêndios no Pará e no Maranhão em cinco dias",
       "description": "Decisão prevê mobilização da Força Nacional, bombeiros de outros estados e Forças Armadas; Pará terá 48 horas para explicar ações.",
@@ -300,35 +320,21 @@
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
-    },
-    {
-      "id": "article_f71ea9a47af5",
-      "title": "Estado abaixo do mínimo: a fumaça que sufoca Manaus, por Augusto Rocha",
-      "description": "É praticamente impossível fugir da fumaça, mesmo em uma metrópole com mais de 2 milhões de habitantes. Ela toma conta de todos os lugares.",
-      "url": "https://jornalggn.com.br/opiniao/a-fumaca-que-sufoca-manaus-por-augusto-rocha/",
-      "source": "Jornal GGN",
-      "sourceCanonical": "Jornal GGN",
-      "sourceDomain": "jornalggn.com.br",
-      "publishedAt": "2026-11-30T14:53:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 2,
     "max": 9,
-    "average": 5.14,
-    "knownCount": 14,
-    "unknownCount": 6,
+    "average": 5.23,
+    "knownCount": 13,
+    "unknownCount": 7,
     "buckets": {
-      "left": 3,
+      "left": 2,
       "centerLeft": 1,
-      "center": 6,
-      "centerRight": 3,
+      "center": 7,
+      "centerRight": 2,
       "right": 1,
-      "unknown": 6
+      "unknown": 7
     }
   },
   "scores": {
