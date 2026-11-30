@@ -3,22 +3,25 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2l1Z1pHX0VoRWNlc1pTQVdYcnZTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2l1Z1pHX0VoRWNlc1pTQVdYcnZTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "topic-3",
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "topic-3",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 54
+      "topic-3": 46,
+      "topic-5": 65
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 54,
-    "bestSeedRank": 54,
+    "firstSeenRank": 46,
+    "bestSeedRank": 46,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
-  "title": "Porteiro Paulo Alberto Costa é absolvido após sete anos",
+  "title": "Porteiro Paulo Alberto Costa é absolvido do último de 62 processos",
   "summary": "Paulo Alberto ficou três anos preso e esperou sete para saber que não deve mais nada à Justiça. Defensoria do Rio vai pedir indenização por...",
   "topic": "Porteiro · Processos",
   "topicKeywords": [
@@ -26,14 +29,14 @@
     "processos",
     "último",
     "foto",
-    "preso",
-    "delegacia"
+    "absolvido",
+    "preso"
   ],
   "imageUrl": "https://s2-g1.glbimg.com/nMt1U1_vBb7hqBgsFfx1HTSlU9I=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/19/22/15292219",
   "publishedAt": "2026-11-29T23:44:15+00:00",
-  "updatedAt": "2026-11-30T19:20:53.972463+00:00",
-  "sourceCount": 8,
-  "articleCount": 9,
+  "updatedAt": "2026-11-30T20:23:00.772506+00:00",
+  "sourceCount": 9,
+  "articleCount": 10,
   "articles": [
     {
       "id": "article_5dd616581106",
@@ -50,6 +53,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_f9be4f9c9ca5",
+      "title": "Porteiro é absolvido no último de 62 processos após erros em reconhecimentos fotográficos",
+      "description": "Paulo Alberto Costa chegou a ficar preso por três anos antes de ser absolvido em todos os 62 processos.",
+      "url": "https://www.estadao.com.br/brasil/porteiro-absolvido-ultimo-62-processos-erros-reconhecimentos-fotograficos-npr/",
+      "source": "Estadão",
+      "sourceCanonical": "Estadão",
+      "sourceDomain": "estadao.com.br",
+      "publishedAt": "2026-11-30T19:40:36+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://www.estadao.com.br/resizer/v2/ZBGMONGCRZCCTME7FMN6ANJY4I.jpg?quality=80&auth=6dc2fd47e818ffb6f8e98720c12b87868398736fefb839a20f2751f1a89e4103&width=1200&height=630&focal=685,465",
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
       "id": "article_ae20bfc74404",
       "title": "Porteiro preso injustamente é absolvido no último de 62 processos",
       "description": "Após passar três anos preso, Paulo Alberto da Silva Costa foi absolvido no último processo contra ele e busca reparação. Entenda o caso.",
@@ -58,7 +75,7 @@
       "sourceCanonical": "UOL Notícias",
       "sourceDomain": "noticias.uol.com.br",
       "publishedAt": "2026-11-30T13:54:04+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -129,7 +146,7 @@
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-11-30T13:13:19+00:00",
       "postedLabel": "hoje",
-      "imageUrl": "https://s2-g1.glbimg.com/nMt1U1_vBb7hqBgsFfx1HTSlU9I=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/19/22/15292219",
+      "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
     },
@@ -164,26 +181,27 @@
   ],
   "spectrum": {
     "min": 5,
-    "max": 5,
-    "average": 5,
-    "knownCount": 4,
+    "max": 7,
+    "average": 5.4,
+    "knownCount": 5,
     "unknownCount": 5,
     "buckets": {
       "left": 0,
       "centerLeft": 0,
       "center": 4,
-      "centerRight": 0,
+      "centerRight": 1,
       "right": 0,
       "unknown": 5
     }
   },
   "scores": {
-    "coverageDiversity": 20,
-    "spectrumBalance": 8,
-    "headlineDivergence": 70,
-    "confidence": 75
+    "coverageDiversity": 40,
+    "spectrumBalance": 38,
+    "headlineDivergence": 76,
+    "confidence": 80
   },
   "flags": [
+    "Alta cobertura",
     "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ]
