@@ -3,23 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lXajVEQUVoRVhyX2piWUVSSFdTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lXajVEQUVoRVhyX2piWUVSSFdTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-3",
-    "topic-5"
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
+      "home": 3,
+      "topstories": 3,
       "topic-3": 4,
       "topic-5": 5
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 4,
-    "bestSeedRank": 4,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 3,
+    "bestSeedRank": 3,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Valdemar Costa Neto cancela encontro que havia marcado com Lula",
   "summary": "Presidente do PL diz que integrantes do PT distorceram o propósito da reunião marcada para 1º de dezembro. Leia no Poder360.",
@@ -27,15 +33,15 @@
   "topicKeywords": [
     "lula",
     "valdemar",
-    "encontro",
     "anistia",
-    "cancela",
-    "presidente"
+    "encontro",
+    "reunião",
+    "cancela"
   ],
   "imageUrl": "https://static.poder360.com.br/uploads/2023/10/ValdemarCostaNeto-PartidoLiberal-PF-JairBolsonaro-PoderEntrevista-55-scaled.jpg",
   "publishedAt": "2026-11-28T21:21:59+00:00",
-  "updatedAt": "2026-11-30T14:22:39.048519+00:00",
-  "sourceCount": 20,
+  "updatedAt": "2026-11-30T15:19:39.125963+00:00",
+  "sourceCount": 19,
   "articleCount": 20,
   "articles": [
     {
@@ -67,30 +73,16 @@
       "bucket": "center"
     },
     {
-      "id": "article_ea1426fdf761",
-      "title": "Presidente do PT diz que conversa com PL não envolveu Lula nem anistia",
-      "description": "Edinho Silva afirma que diálogo com deputados do PL não tratou de anistia; Valdemar Costa Neto cancelou encontro com Lula. Entenda.",
-      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/30/presidente-do-pt-diz-que-conversa-com-pl-nao-envolveu-lula-nem-anistia.ghtm",
+      "id": "article_9d85cfbf6a4a",
+      "title": "Esposa de Valdemar diz que Bolsonaro 'concordou' com reunião com Lula",
+      "description": "Dana Vidal Costa, esposa do presidente do PL, Valdemar da Costa Neto, disse hoje que o ex-presidente Jair Bolsonaro (PL) \"sabia e concordou\"...",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/30/valdemar-reuniao-lula.ghtm",
       "source": "UOL Notícias",
       "sourceCanonical": "UOL Notícias",
       "sourceDomain": "noticias.uol.com.br",
-      "publishedAt": "2026-11-30T13:15:41+00:00",
-      "postedLabel": "uma hora atrás",
+      "publishedAt": "2026-11-30T14:40:12+00:00",
+      "postedLabel": "39 minutos atrás",
       "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_ef222f4b35c0",
-      "title": "Os bastidores da implosão do encontro entre Lula e Valdemar",
-      "description": "Petistas avaliam que encontro deveria ter sido preservado; integrantes do PL dizem que não havia como manter reunião em segredo.",
-      "url": "https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/os-bastidores-da-implosao-do-encontro-entre-lula-e-valdemar/",
-      "source": "CNN Brasil",
-      "sourceCanonical": "CNN Brasil",
-      "sourceDomain": "cnnbrasil.com.br",
-      "publishedAt": "2026-11-30T08:15:20+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/imagens-cn-11.png?w=1200&h=630&crop=1",
       "spectrumScore": 5,
       "bucket": "center"
     },
@@ -103,10 +95,24 @@
       "sourceCanonical": "VEJA",
       "sourceDomain": "veja.abril.com.br",
       "publishedAt": "2026-11-29T14:27:40+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
+      "postedLabel": "ontem",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/10/GettyImages-2288055637.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
       "spectrumScore": 7,
       "bucket": "centerRight"
+    },
+    {
+      "id": "article_ef222f4b35c0",
+      "title": "Os bastidores da implosão do encontro entre Lula e Valdemar",
+      "description": "Petistas avaliam que encontro deveria ter sido preservado; integrantes do PL dizem que não havia como manter reunião em segredo.",
+      "url": "https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/os-bastidores-da-implosao-do-encontro-entre-lula-e-valdemar/",
+      "source": "CNN Brasil",
+      "sourceCanonical": "CNN Brasil",
+      "sourceDomain": "cnnbrasil.com.br",
+      "publishedAt": "2026-11-30T08:15:20+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_2120e6cffce2",
@@ -117,24 +123,24 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-11-30T14:02:29+00:00",
-      "postedLabel": "20 minutos atrás",
+      "postedLabel": "uma hora atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
     },
     {
-      "id": "article_431d94a4e801",
-      "title": "Edinho rebate Valdemar e diz que PT nunca discutiu anistia a golpistas",
-      "description": "O presidente do PL afirmou que cancelou reunião com Lula após 'distorções' sobre objetivos do encontro.",
-      "url": "https://www.cartacapital.com.br/politica/edinho-rebate-valdemar-e-diz-que-pt-nunca-discutiu-anistia-a-golpistas/",
-      "source": "CartaCapital",
-      "sourceCanonical": "CartaCapital",
-      "sourceDomain": "cartacapital.com.br",
-      "publishedAt": "2026-11-30T12:56:00+00:00",
-      "postedLabel": "uma hora atrás",
+      "id": "article_ea1426fdf761",
+      "title": "Presidente do PT diz que conversa com PL não envolveu Lula nem anistia",
+      "description": "Edinho Silva afirma que diálogo com deputados do PL não tratou de anistia; Valdemar Costa Neto cancelou encontro com Lula. Entenda.",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/30/presidente-do-pt-diz-que-conversa-com-pl-nao-envolveu-lula-nem-anistia.ghtm",
+      "source": "UOL Notícias",
+      "sourceCanonical": "UOL Notícias",
+      "sourceDomain": "noticias.uol.com.br",
+      "publishedAt": "2026-11-30T13:15:41+00:00",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_284ee830d4bd",
@@ -145,7 +151,7 @@
       "sourceCanonical": "InfoMoney",
       "sourceDomain": "infomoney.com.br",
       "publishedAt": "2026-11-30T11:41:33+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
@@ -177,6 +183,20 @@
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_431d94a4e801",
+      "title": "Edinho rebate Valdemar e diz que PT nunca discutiu anistia a golpistas",
+      "description": "O presidente do PL afirmou que cancelou reunião com Lula após 'distorções' sobre objetivos do encontro.",
+      "url": "https://www.cartacapital.com.br/politica/edinho-rebate-valdemar-e-diz-que-pt-nunca-discutiu-anistia-a-golpistas/",
+      "source": "CartaCapital",
+      "sourceCanonical": "CartaCapital",
+      "sourceDomain": "cartacapital.com.br",
+      "publishedAt": "2026-11-30T12:56:00+00:00",
+      "postedLabel": "2 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 2,
+      "bucket": "left"
     },
     {
       "id": "article_e0be9098bddb",
@@ -229,35 +249,49 @@
       "sourceCanonical": "Brasil de Fato",
       "sourceDomain": "brasildefato.com.br",
       "publishedAt": "2026-11-30T11:13:00+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
     },
     {
-      "id": "article_954fd6ea1830",
-      "title": "Reunião de Valdemar com Lula terá indulto na pauta",
-      "description": "Reunião de Valdemar com Lula está prevista para terça (1º). O presidente do PL quer discutir indulto aos condenados pelo 8 de Janeiro.",
-      "url": "https://www.gazetadopovo.com.br/republica/reuniao-de-valdemar-com-lula/",
+      "id": "article_7b5907be87d1",
+      "title": "PT fecha a porta para anistia do 8 de Janeiro antes de reunião entre Lula e Valdemar",
+      "description": "Edinho Silva diz que benefício é inegociável. Encontro entre Lula e o chefe do PL deve discutir anistia e apoio político ao governo.",
+      "url": "https://www.gazetadopovo.com.br/republica/pt-fecha-a-porta-para-anistia-do-8-de-janeiro-antes-de-reuniao-entre-lula-e-valdemar/",
       "source": "Gazeta do Povo",
       "sourceCanonical": "Gazeta do Povo",
       "sourceDomain": "gazetadopovo.com.br",
-      "publishedAt": "2026-11-29T00:08:00+00:00",
-      "postedLabel": "ontem",
+      "publishedAt": "2026-11-29T15:39:00+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 8,
       "bucket": "centerRight"
     },
     {
-      "id": "article_b0eabd6ee1e4",
-      "title": "Valdemar vê \"distorção deliberada\" do PT sobre encontro com Lula",
-      "description": "Segundo o presidente do Partido Liberal, o encontro teria como objetivo questões relacionadas à anistia dos presos do 8 de janeiro.",
-      "url": "https://www.metropoles.com/brasil/valdemar-ve-distorcao-deliberada-do-pt-sobre-encontro-com-encontro",
+      "id": "article_653946931a31",
+      "title": "Em áudio vazado, Valdemar diz que se reunirá com Lula para negociar indulto a Bolsonaro; ouça",
+      "description": "Um áudio do presidente do PL, Valdemar Costa Neto, sobre a articulação para conseguir indulto aos condenados pelo 8 de Janeiro,...",
+      "url": "https://noticias.r7.com/brasilia/em-audio-vazado-valdemar-diz-que-se-reunira-com-lula-para-negociar-indulto-a-bolsonaro-ouca-29112026/",
+      "source": "R7",
+      "sourceCanonical": "R7",
+      "sourceDomain": "noticias.r7.com",
+      "publishedAt": "2026-11-29T00:41:00+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
+      "id": "article_6e6011402b46",
+      "title": "Valdemar cancela reunião com Lula após fala de Edinho sobre anistia",
+      "description": "Em nota, Valdemar afirma que conversa trataria apenas de anistia e crava que nenhum deputado da sigla será base do governo de Lula.",
+      "url": "https://www.metropoles.com/brasil/valdemar-cancela-reuniao-com-lula-e-diz-que-pt-distorceu-proposito-de-ato",
       "source": "Metrópoles",
       "sourceCanonical": "Metrópoles",
       "sourceDomain": "metropoles.com",
-      "publishedAt": "2026-11-30T09:57:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "publishedAt": "2026-11-29T22:58:00+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -277,67 +311,39 @@
       "bucket": "center"
     },
     {
-      "id": "article_8da203ae2b4b",
-      "title": "Cerca de 30 deputados do PL estão dispostos a apoiar o governo Lula na Câmara",
-      "description": "Articulação conduzida por Edinho Silva e Valdemar Costa Neto busca ampliar a base governista no Congresso a partir de 2027.",
-      "url": "https://www.brasil247.com/poder/cerca-de-30-deputados-do-pl-estao-dispostos-a-apoiar-o-governo-lula-na-camara/",
+      "id": "article_b10408c57cd5",
+      "title": "Sóstenes descarta aproximação do PL com Lula e reafirma posição de oposição",
+      "description": "As divergências ocorrem em meio às negociações para a formação da base parlamentar do quarto mandato de Lula.",
+      "url": "https://www.brasil247.com/brasil/sostenes-descarta-aproximacao-do-pl-com-lula-e-reafirma-posicao-de-oposicao/",
       "source": "Brasil 247",
       "sourceCanonical": "Brasil 247",
       "sourceDomain": "brasil247.com",
-      "publishedAt": "2026-11-30T13:24:19+00:00",
-      "postedLabel": "uma hora atrás",
+      "publishedAt": "2026-11-30T10:48:53+00:00",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": 1,
       "bucket": "left"
-    },
-    {
-      "id": "article_d72679f156c4",
-      "title": "Valdemar cancela reunião com Lula depois de exposição das articulações com o PT",
-      "description": "O presidente nacional do Partido Liberal (PL), Valdemar Costa Neto, anunciou na noite deste domingo, 29, o cancelamento da reunião que teria...",
-      "url": "https://revistaoeste.com/politica/valdemar-cancela-reuniao-com-lula-depois-de-exposicao-das-articulacoes-com-o-pt/",
-      "source": "Revista Oeste",
-      "sourceCanonical": "Revista Oeste",
-      "sourceDomain": "revistaoeste.com",
-      "publishedAt": "2026-11-29T22:40:31+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 10,
-      "bucket": "right"
-    },
-    {
-      "id": "article_83dcad3ac112",
-      "title": "Valdemar fala sobre possibilidade de participar do governo Lula",
-      "description": "Confira Também: ✓ Nexxus - Assistência à Saúde - Com Consultas e Exames. Sem Mensalidade; Sem Carência. Pergunte-me como... Notícias Indicadas. WhatsApp.",
-      "url": "https://www.clicksergipe.com.br/politica/15/112552/valdemar-fala-sobre-possibilidade-de-participar-do-governo-lula.html",
-      "source": "Click Sergipe",
-      "sourceCanonical": "Click Sergipe",
-      "sourceDomain": "clicksergipe.com.br",
-      "publishedAt": "2026-11-30T13:16:08+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 1,
-    "max": 10,
-    "average": 5.53,
-    "knownCount": 19,
-    "unknownCount": 1,
+    "max": 9,
+    "average": 5.35,
+    "knownCount": 20,
+    "unknownCount": 0,
     "buckets": {
       "left": 4,
       "centerLeft": 0,
-      "center": 9,
-      "centerRight": 3,
-      "right": 3,
-      "unknown": 1
+      "center": 10,
+      "centerRight": 4,
+      "right": 2,
+      "unknown": 0
     }
   },
   "scores": {
     "coverageDiversity": 80,
     "spectrumBalance": 100,
-    "headlineDivergence": 97,
+    "headlineDivergence": 94,
     "confidence": 95
   },
   "flags": [
