@@ -3,23 +3,26 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lXajVEQUVoRVhyX2piWUVSSFdTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lXajVEQUVoRVhyX2piWUVSSFdTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3",
-    "topic-5"
+    "home",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3",
+      "home",
+      "topstories",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 5,
+      "home": 4,
+      "topstories": 4,
       "topic-5": 5
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 5,
-    "bestSeedRank": 5,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
+    "bestSeedRank": 4,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Valdemar Costa Neto cancela encontro que havia marcado com Lula",
   "summary": "Presidente do PL diz que integrantes do PT distorceram o propósito da reunião marcada para 1º de dezembro. Leia no Poder360.",
@@ -27,15 +30,15 @@
   "topicKeywords": [
     "lula",
     "valdemar",
-    "presidente",
     "encontro",
     "anistia",
-    "reunião"
+    "cancela",
+    "presidente"
   ],
   "imageUrl": "https://static.poder360.com.br/uploads/2023/10/ValdemarCostaNeto-PartidoLiberal-PF-JairBolsonaro-PoderEntrevista-55-scaled.jpg",
-  "publishedAt": "2026-11-28T21:21:59+00:00",
-  "updatedAt": "2026-11-30T12:27:16.309201+00:00",
-  "sourceCount": 20,
+  "publishedAt": "2026-11-28T21:08:05+00:00",
+  "updatedAt": "2026-11-30T13:20:50.998223+00:00",
+  "sourceCount": 19,
   "articleCount": 20,
   "articles": [
     {
@@ -61,23 +64,37 @@
       "sourceCanonical": "O Globo",
       "sourceDomain": "oglobo.globo.com",
       "publishedAt": "2026-11-30T06:30:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": "https://s2-oglobo.glbimg.com/le2-1OUb0ir3asFkfHrclb_NgB4=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/B/l/EmvJi5RCCA4vmmcidMTg/lulae-vald.jpeg",
       "spectrumScore": 6,
       "bucket": "center"
     },
     {
-      "id": "article_284ee830d4bd",
-      "title": "Valdemar Costa Neto cancela encontro com Lula, citando distorção no tema da discussão",
-      "description": "O presidente do PL, Valdemar Costa Neto, cancelou o encontro com o presidente Luiz Inácio Lula da Silva, o qual havia proposto para a...",
-      "url": "https://www.infomoney.com.br/politica/valdemar-costa-neto-cancela-encontro-com-lula-citando-distorcao-no-tema-da-discussao/",
-      "source": "InfoMoney",
-      "sourceCanonical": "InfoMoney",
-      "sourceDomain": "infomoney.com.br",
-      "publishedAt": "2026-11-30T11:41:33+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/09/1_vcn-28-08-23-1-34201887-42001905-59005407.jpeg",
-      "spectrumScore": 6,
+      "id": "article_431d94a4e801",
+      "title": "Edinho rebate Valdemar e diz que PT nunca discutiu anistia a golpistas",
+      "description": "O presidente do PL afirmou que cancelou reunião com Lula após 'distorções' sobre objetivos do encontro.",
+      "url": "https://www.cartacapital.com.br/politica/edinho-rebate-valdemar-e-diz-que-pt-nunca-discutiu-anistia-a-golpistas/",
+      "source": "CartaCapital",
+      "sourceCanonical": "CartaCapital",
+      "sourceDomain": "cartacapital.com.br",
+      "publishedAt": "2026-11-30T12:56:00+00:00",
+      "postedLabel": "24 minutos atrás",
+      "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/11/valdemar-edinho.png",
+      "spectrumScore": 2,
+      "bucket": "left"
+    },
+    {
+      "id": "article_ef222f4b35c0",
+      "title": "Os bastidores da implosão do encontro entre Lula e Valdemar",
+      "description": "Petistas avaliam que encontro deveria ter sido preservado; integrantes do PL dizem que não havia como manter reunião em segredo.",
+      "url": "https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/os-bastidores-da-implosao-do-encontro-entre-lula-e-valdemar/",
+      "source": "CNN Brasil",
+      "sourceCanonical": "CNN Brasil",
+      "sourceDomain": "cnnbrasil.com.br",
+      "publishedAt": "2026-11-30T08:15:20+00:00",
+      "postedLabel": "5 horas atrás",
+      "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/imagens-cn-11.png?w=1200&h=630&crop=1",
+      "spectrumScore": 5,
       "bucket": "center"
     },
     {
@@ -95,34 +112,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_ef222f4b35c0",
-      "title": "Os bastidores da implosão do encontro entre Lula e Valdemar",
-      "description": "Petistas avaliam que encontro deveria ter sido preservado; integrantes do PL dizem que não havia como manter reunião em segredo.",
-      "url": "https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/os-bastidores-da-implosao-do-encontro-entre-lula-e-valdemar/",
-      "source": "CNN Brasil",
-      "sourceCanonical": "CNN Brasil",
-      "sourceDomain": "cnnbrasil.com.br",
-      "publishedAt": "2026-11-30T08:15:20+00:00",
-      "postedLabel": "4 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_35272fbf7d57",
-      "title": "Reação da base bolsonarista e pressão dos dois lados implodem, por ora, reunião entre Valdemar e Lula",
-      "description": "Cancelamento do encontro expõe movimento de uma ala do PL que quer integrar a base do governo Lula a partir de 2027 e se distanciar do...",
-      "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/relacao-pl-pt-governo-lula.ghtml",
-      "source": "G1",
-      "sourceCanonical": "G1",
-      "sourceDomain": "g1.globo.com",
-      "publishedAt": "2026-11-30T12:09:54+00:00",
-      "postedLabel": "17 minutos atrás",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_767da430941d",
       "title": "‘Não aceitamos anistia’, diz presidente do PT em meio à debate sobre pena de Bolsonaro",
       "description": "O presidente nacional do PT, Edinho Silva, se manifestou neste domingo, 29, contra a anistia a Jair Bolsonaro, tema que volta ao debate esta...",
@@ -135,6 +124,20 @@
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
+    },
+    {
+      "id": "article_284ee830d4bd",
+      "title": "Valdemar Costa Neto cancela encontro com Lula, citando distorção no tema da discussão",
+      "description": "O presidente do PL, Valdemar Costa Neto, cancelou o encontro com o presidente Luiz Inácio Lula da Silva, o qual havia proposto para a...",
+      "url": "https://www.infomoney.com.br/politica/valdemar-costa-neto-cancela-encontro-com-lula-citando-distorcao-no-tema-da-discussao/",
+      "source": "InfoMoney",
+      "sourceCanonical": "InfoMoney",
+      "sourceDomain": "infomoney.com.br",
+      "publishedAt": "2026-11-30T11:41:33+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": 6,
+      "bucket": "center"
     },
     {
       "id": "article_d36ce36e05ad",
@@ -165,20 +168,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_e0be9098bddb",
-      "title": "Não aceitamos anistia aos golpistas, diz presidente do PT antes de reunião de Lula com PL",
-      "description": "(Folhapress) - O presidente do PT, Edinho Silva, citou a anistia para a tentativa de golpe de Estado como exemplo de bandeira inegociável...",
-      "url": "https://iclnoticias.com.br/nao-aceitamos-anistia-diz-presidente-do-pt/",
-      "source": "ICL Notícias",
-      "sourceCanonical": "ICL Notícias",
-      "sourceDomain": "iclnoticias.com.br",
-      "publishedAt": "2026-11-29T20:10:15+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
-    },
-    {
       "id": "article_c32375d2f351",
       "title": "Presidente do PL cancela encontro com Lula alegando ‘distorção deliberada do próposito da reunião’",
       "description": "Valdemar Costa Neto diz que partido 'não abre mão da anistia' e reforça que será oposição.",
@@ -193,15 +182,29 @@
       "bucket": "centerRight"
     },
     {
-      "id": "article_47903c0a8b61",
-      "title": "Presidente do PT diz que diálogo com PL \"jamais envolveu Lula\"",
-      "description": "Edinho Silva (PT) afirmou que diálogo para ampliar apoio ao governo no Congresso não envolveu Lula e nem anistia.",
-      "url": "https://www.metropoles.com/brasil/presidente-do-pt-diz-que-dialogo-com-pl-jamais-envolveu-lula",
-      "source": "Metrópoles",
-      "sourceCanonical": "Metrópoles",
-      "sourceDomain": "metropoles.com",
-      "publishedAt": "2026-11-30T11:16:00+00:00",
-      "postedLabel": "uma hora atrás",
+      "id": "article_e0be9098bddb",
+      "title": "Não aceitamos anistia aos golpistas, diz presidente do PT antes de reunião de Lula com PL",
+      "description": "(Folhapress) - O presidente do PT, Edinho Silva, citou a anistia para a tentativa de golpe de Estado como exemplo de bandeira inegociável...",
+      "url": "https://iclnoticias.com.br/nao-aceitamos-anistia-diz-presidente-do-pt/",
+      "source": "ICL Notícias",
+      "sourceCanonical": "ICL Notícias",
+      "sourceDomain": "iclnoticias.com.br",
+      "publishedAt": "2026-11-29T20:10:15+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 2,
+      "bucket": "left"
+    },
+    {
+      "id": "article_ea47d6fa4c75",
+      "title": "\"Conversa com Lula será sobre anistia\", diz Valdemar",
+      "description": "Presidente do partido disse que teve aval de Bolsonaro para encontrar-se com o atual presidente. Leia no Poder360.",
+      "url": "https://www.poder360.com.br/poder-partidos-politicos/conversa-com-lula-sera-sobre-anistia-diz-valdemar/",
+      "source": "Poder360",
+      "sourceCanonical": "Poder360",
+      "sourceDomain": "poder360.com.br",
+      "publishedAt": "2026-11-28T21:08:05+00:00",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -221,15 +224,29 @@
       "bucket": "right"
     },
     {
-      "id": "article_3b8cf9741060",
-      "title": "‘Não aceitamos anistia’, afirma presidente do PT",
-      "description": "Edinho Silva foi às redes sociais em meio a especulações sobre encontro entre Lula e Valdemar da Costa Neto na próxima semana.",
-      "url": "https://www.cartacapital.com.br/politica/nao-aceitamos-anistia-afirma-presidente-do-pt/",
-      "source": "CartaCapital",
-      "sourceCanonical": "CartaCapital",
-      "sourceDomain": "cartacapital.com.br",
-      "publishedAt": "2026-11-29T15:56:00+00:00",
-      "postedLabel": "hoje",
+      "id": "article_14c5469a9568",
+      "title": "Edinho Silva: diálogo do PT com PL nunca envolveu anistia",
+      "description": "Presidente nacional da sigla de Lula emitiu nota após chefe do Partido Liberal, Valdemar Costa Neto, cancelar reunião com mandatário...",
+      "url": "https://sbtnews.sbt.com.br/noticia/politica/edinho-silva-dialogo-do-pt-com-pl-nunca-envolveu-anistia",
+      "source": "SBT News",
+      "sourceCanonical": "SBT",
+      "sourceDomain": "sbtnews.sbt.com.br",
+      "publishedAt": "2026-11-30T10:38:34+00:00",
+      "postedLabel": "2 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 6,
+      "bucket": "center"
+    },
+    {
+      "id": "article_e54ffbb8f93e",
+      "title": "‘Nunca envolveu a anistia aos golpistas’, afirma PT após Valdemar cancelar encontro com Lula",
+      "description": "O Partido dos Trabalhadores (PT) afirmou nesta segunda-feira (30) que as conversas com parlamentares do Partido Liberal (PL) não trataram de...",
+      "url": "https://www.brasildefato.com.br/2026/11/30/nunca-envolveu-a-anistia-aos-golpistas-diz-pt-apos-valdemar-cancelar-encontro-com-lula/",
+      "source": "Brasil de Fato",
+      "sourceCanonical": "Brasil de Fato",
+      "sourceDomain": "brasildefato.com.br",
+      "publishedAt": "2026-11-30T11:13:00+00:00",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
@@ -249,48 +266,6 @@
       "bucket": "centerRight"
     },
     {
-      "id": "article_e54ffbb8f93e",
-      "title": "‘Nunca envolveu a anistia aos golpistas’, afirma PT após Valdemar cancelar encontro com Lula",
-      "description": "O Partido dos Trabalhadores (PT) afirmou nesta segunda-feira (30) que as conversas com parlamentares do Partido Liberal (PL) não trataram de...",
-      "url": "https://www.brasildefato.com.br/2026/11/30/nunca-envolveu-a-anistia-aos-golpistas-diz-pt-apos-valdemar-cancelar-encontro-com-lula/",
-      "source": "Brasil de Fato",
-      "sourceCanonical": "Brasil de Fato",
-      "sourceDomain": "brasildefato.com.br",
-      "publishedAt": "2026-11-30T11:13:00+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
-    },
-    {
-      "id": "article_9c32285eef0b",
-      "title": "“Lula quer falar comigo e eu com ele”, afirma Valdemar",
-      "description": "O presidente do PL, Valdemar Costa Neto, vai se reunir na próxima terça-feira (1º) com o presidente Luiz Inácio Lula da Silva (PT). No...",
-      "url": "https://sbtnews.sbt.com.br/colunas/coluna-da-basilia/lula-quer-falar-comigo-e-eu-com-ele-afirma-valdemar",
-      "source": "SBT News",
-      "sourceCanonical": "SBT",
-      "sourceDomain": "sbtnews.sbt.com.br",
-      "publishedAt": "2026-11-28T21:21:59+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
-    },
-    {
-      "id": "article_2766831e583f",
-      "title": "Presidente do PT: vamos diálogar com partidos, mas anistia a golpistas é 'inegociável'",
-      "description": "O presidente nacional do PT, Edinho Silva, afirmou neste domingo, 29, que o partido e o presidente reeleito Luiz Inácio Lula da Silva vão...",
-      "url": "https://www.terra.com.br/noticias/brasil/politica/presidente-do-pt-vamos-dialogar-com-partidos-mas-anistia-a-golpistas-e-inegociavel,2cea06dcc93262162a91c34440e5fe6cjznr63kq.html",
-      "source": "Terra",
-      "sourceCanonical": "Terra",
-      "sourceDomain": "terra.com.br",
-      "publishedAt": "2026-11-29T14:08:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_653946931a31",
       "title": "Em áudio vazado, Valdemar diz que se reunirá com Lula para negociar indulto a Bolsonaro; ouça",
       "description": "Um áudio do presidente do PL, Valdemar Costa Neto, sobre a articulação para conseguir indulto aos condenados pelo 8 de Janeiro,...",
@@ -305,39 +280,67 @@
       "bucket": "centerRight"
     },
     {
-      "id": "article_544d477acde9",
-      "title": "Valdemar terá reunião com Lula e diz que PL não fará oposição radical se houver indulto por 8/1",
-      "description": "O presidente do PL, Valdemar Costa Neto, afirmou à Folha que se reunirá com o presidente Lula (PT) na próxima terça-feira (1) para defender...",
-      "url": "https://www.jornaldocomercio.com/politica/2026/11/1272120-valdemar-tera-reuniao-com-lula-e-diz-que-pl-nao-fara-oposicao-radical-se-houver-indulto-por-8-1.html",
-      "source": "Jornal do Comércio",
-      "sourceCanonical": "Jornal do Comércio",
-      "sourceDomain": "jornaldocomercio.com",
-      "publishedAt": "2026-11-29T15:46:44+00:00",
-      "postedLabel": "hoje",
+      "id": "article_b0eabd6ee1e4",
+      "title": "Valdemar vê \"distorção deliberada\" do PT sobre encontro com Lula",
+      "description": "Segundo o presidente do Partido Liberal, o encontro teria como objetivo questões relacionadas à anistia dos presos do 8 de janeiro.",
+      "url": "https://www.metropoles.com/brasil/valdemar-ve-distorcao-deliberada-do-pt-sobre-encontro-com-encontro",
+      "source": "Metrópoles",
+      "sourceCanonical": "Metrópoles",
+      "sourceDomain": "metropoles.com",
+      "publishedAt": "2026-11-30T09:57:00+00:00",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_d72679f156c4",
+      "title": "Valdemar cancela reunião com Lula depois de exposição das articulações com o PT",
+      "description": "O presidente nacional do Partido Liberal (PL), Valdemar Costa Neto, anunciou na noite deste domingo, 29, o cancelamento da reunião que teria...",
+      "url": "https://revistaoeste.com/politica/valdemar-cancela-reuniao-com-lula-depois-de-exposicao-das-articulacoes-com-o-pt/",
+      "source": "Revista Oeste",
+      "sourceCanonical": "Revista Oeste",
+      "sourceDomain": "revistaoeste.com",
+      "publishedAt": "2026-11-29T22:40:31+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 10,
+      "bucket": "right"
+    },
+    {
+      "id": "article_5d7301053798",
+      "title": "Valdemar Costa Neto, do PL, anuncia cancelamento de encontro que teria com Lula amanhã",
+      "description": "Presidente do PL sentiu-se incomodado com especulações de que um dos temas em discussão seria a possibilidade de apoio de parte da bancada...",
+      "url": "https://mais.opovo.com.br/jornal/politica/2026/11/29/valdemar-costa-neto-do-pl-anuncia-cancelamento-de-encontro-que-teria-com-lula-amanha.html",
+      "source": "O POVO+",
+      "sourceCanonical": "O POVO+",
+      "sourceDomain": "mais.opovo.com.br",
+      "publishedAt": "2026-11-30T02:04:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 2,
-    "max": 9,
-    "average": 5.55,
-    "knownCount": 20,
-    "unknownCount": 0,
+    "max": 10,
+    "average": 5.84,
+    "knownCount": 19,
+    "unknownCount": 1,
     "buckets": {
       "left": 3,
       "centerLeft": 0,
-      "center": 11,
+      "center": 9,
       "centerRight": 4,
-      "right": 2,
-      "unknown": 0
+      "right": 3,
+      "unknown": 1
     }
   },
   "scores": {
     "coverageDiversity": 80,
     "spectrumBalance": 100,
-    "headlineDivergence": 91,
+    "headlineDivergence": 94,
     "confidence": 95
   },
   "flags": [
