@@ -3,23 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lXajVEQUVoRVhyX2piWUVSSFdTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lXajVEQUVoRVhyX2piWUVSSFdTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-3",
-    "topic-5"
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 1,
+      "home": 3,
+      "topstories": 3,
+      "topic-3": 14,
       "topic-5": 2
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 1,
-    "bestSeedRank": 1,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 3,
+    "bestSeedRank": 2,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Valdemar Costa Neto cancela encontro que havia marcado com Lula",
   "summary": "Presidente do PL diz que integrantes do PT distorceram o propósito da reunião marcada para 1º de dezembro. Leia no Poder360.",
@@ -28,13 +34,13 @@
     "lula",
     "valdemar",
     "encontro",
-    "anistia",
-    "reunião",
-    "presidente"
+    "costa",
+    "neto",
+    "reunião"
   ],
   "imageUrl": "https://static.poder360.com.br/uploads/2023/10/ValdemarCostaNeto-PartidoLiberal-PF-JairBolsonaro-PoderEntrevista-55-scaled.jpg",
   "publishedAt": "2026-11-28T22:55:24+00:00",
-  "updatedAt": "2026-11-30T18:25:41.588520+00:00",
+  "updatedAt": "2026-11-30T19:16:46.931503+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -67,18 +73,32 @@
       "bucket": "center"
     },
     {
-      "id": "article_b1b73c18c497",
-      "title": "Presidente do PL elogia Trabuco na Fazenda e Alckmin na Segurança e diz querer conversar com Lula",
-      "description": "Presidente do BRB dá novo prazo até 30 de dezembro para resolução definitiva após crise do Master. Leia o resumo. presidente do brb da novo...",
-      "url": "https://www.estadao.com.br/em-alta/politica/presidente-do-pl-elogia-trabuco-na-fazenda-e-alckmin-na-seguranca-e-diz-querer-conversar-com-lula/",
-      "source": "Estadão",
-      "sourceCanonical": "Estadão",
-      "sourceDomain": "estadao.com.br",
-      "publishedAt": "2026-11-30T17:47:37+00:00",
-      "postedLabel": "38 minutos atrás",
-      "imageUrl": "https://www.estadao.com.br/resizer/v2/NK5NEIKU5RBGZEDA66MFY3T6LA.jpg?quality=80&auth=ea13944f27c8046d5c8229da141b82993b5b4117a13c89d576854ac34e6439ac&width=1200&height=630&smart=true",
+      "id": "article_1e6afa23ec6f",
+      "title": "O que estava por trás da reunião cancelada entre Lula e Valdemar Costa Neto",
+      "description": "Existe espaço para apoio informal de deputados do PL e conversas sobre redução de penas, sem adesão oficial do partido ao governo.",
+      "url": "https://veja.abril.com.br/politica/o-que-estava-por-tras-da-reuniao-cancelada-entre-lula-e-valdemar-costa-neto/",
+      "source": "VEJA",
+      "sourceCanonical": "VEJA",
+      "sourceDomain": "veja.abril.com.br",
+      "publishedAt": "2026-11-30T16:52:00+00:00",
+      "postedLabel": "2 horas atrás",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/11/55632680859_c31dc4ea13_o.jpg?quality=70&strip=info&resize=1200,630&crop=1",
       "spectrumScore": 7,
       "bucket": "centerRight"
+    },
+    {
+      "id": "article_b07144a5d51d",
+      "title": "Presidente do PL cancela reunião com Lula para tratar de anistia",
+      "description": "O presidente nacional do PL, Valdemar Costa Neto, afirmou ter cancelado a reunião que teria com o presidente Lula (PT) na terça-feira...",
+      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/29/presidente-do-pl-cancela-reuniao-com-lula-para-tratar-de-anistia.ghtm",
+      "source": "UOL Notícias",
+      "sourceCanonical": "UOL Notícias",
+      "sourceDomain": "noticias.uol.com.br",
+      "publishedAt": "2026-11-29T23:12:41+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_ef222f4b35c0",
@@ -90,23 +110,9 @@
       "sourceDomain": "cnnbrasil.com.br",
       "publishedAt": "2026-11-30T08:15:20+00:00",
       "postedLabel": "hoje",
-      "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/04/imagens-cn-11.png?w=1200&h=630&crop=1",
+      "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
-    },
-    {
-      "id": "article_767da430941d",
-      "title": "‘Não aceitamos anistia’, diz presidente do PT em meio à debate sobre pena de Bolsonaro",
-      "description": "O presidente nacional do PT, Edinho Silva, se manifestou neste domingo, 29, contra a anistia a Jair Bolsonaro, tema que volta ao debate esta...",
-      "url": "https://veja.abril.com.br/politica/nao-aceitamos-anistia-diz-presidente-do-pt-em-meio-a-debate-sobre-pena-de-bolsonaro/",
-      "source": "VEJA",
-      "sourceCanonical": "VEJA",
-      "sourceDomain": "veja.abril.com.br",
-      "publishedAt": "2026-11-29T14:27:40+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
     },
     {
       "id": "article_0d5a9d56c17d",
@@ -117,23 +123,51 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-11-30T17:13:56+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
     },
     {
-      "id": "article_ad5527e5f657",
-      "title": "Boletim UOL em 8: reunião cancelada de Lula e nova cesta da inflação",
-      "description": "Na edição desta tarde: Edinho Silva negou que conversas com deputados do PL tratassem de anistia ou envolvessem Lula.",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/redacao/2026/11/30/boletim-uol-em-8-reuniao-cancelada-de-lula-e-nova-cesta-da-inflacao.ghtm",
-      "source": "UOL Notícias",
-      "sourceCanonical": "UOL Notícias",
-      "sourceDomain": "noticias.uol.com.br",
-      "publishedAt": "2026-11-30T16:04:23+00:00",
-      "postedLabel": "2 horas atrás",
+      "id": "article_b1b73c18c497",
+      "title": "Presidente do PL elogia Trabuco na Fazenda e Alckmin na Segurança e diz querer conversar com Lula",
+      "description": "Presidente do BRB dá novo prazo até 30 de dezembro para resolução definitiva após crise do Master. Leia o resumo. presidente do brb da novo...",
+      "url": "https://www.estadao.com.br/em-alta/politica/presidente-do-pl-elogia-trabuco-na-fazenda-e-alckmin-na-seguranca-e-diz-querer-conversar-com-lula/",
+      "source": "Estadão",
+      "sourceCanonical": "Estadão",
+      "sourceDomain": "estadao.com.br",
+      "publishedAt": "2026-11-30T17:47:37+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
+      "id": "article_f7a064ae9b3d",
+      "title": "Carlos Bolsonaro ironiza presidente do PT após declaração sobre anistia",
+      "description": "Senador eleito reagiu à declaração de Edinho Silva, que descartou negociar anistia aos envolvidos no planejamento de um golpe de Estado.",
+      "url": "https://www.em.com.br/politica/2026/11/7546251-carlos-bolsonaro-ironiza-presidente-do-pt-apos-declaracao-sobre-anistia.html",
+      "source": "Estado de Minas",
+      "sourceCanonical": "Estado de Minas",
+      "sourceDomain": "em.com.br",
+      "publishedAt": "2026-11-29T17:35:00+00:00",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_5c41c2d37aec",
+      "title": "Valdemar elogia Trabuco na Fazenda e diz querer conversar com Lula",
+      "description": "O presidente nacional do Partido Liberal (PL), Valdemar Costa Neto, elogiou a escolha do presidente Luiz Inácio Lula da Silva (PT) pelo...",
+      "url": "https://www.infomoney.com.br/politica/valdemar-elogia-trabuco-na-fazenda-e-diz-querer-conversar-com-lula/",
+      "source": "InfoMoney",
+      "sourceCanonical": "InfoMoney",
+      "sourceDomain": "infomoney.com.br",
+      "publishedAt": "2026-11-30T17:24:00+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": 6,
       "bucket": "center"
     },
     {
@@ -151,34 +185,6 @@
       "bucket": "right"
     },
     {
-      "id": "article_5c41c2d37aec",
-      "title": "Valdemar elogia Trabuco na Fazenda e diz querer conversar com Lula",
-      "description": "O presidente nacional do Partido Liberal (PL), Valdemar Costa Neto, elogiou a escolha do presidente Luiz Inácio Lula da Silva (PT) pelo...",
-      "url": "https://www.infomoney.com.br/politica/valdemar-elogia-trabuco-na-fazenda-e-diz-querer-conversar-com-lula/",
-      "source": "InfoMoney",
-      "sourceCanonical": "InfoMoney",
-      "sourceDomain": "infomoney.com.br",
-      "publishedAt": "2026-11-30T17:24:00+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
-    },
-    {
-      "id": "article_f7a064ae9b3d",
-      "title": "Carlos Bolsonaro ironiza presidente do PT após declaração sobre anistia",
-      "description": "Senador eleito reagiu à declaração de Edinho Silva, que descartou negociar anistia aos envolvidos no planejamento de um golpe de Estado.",
-      "url": "https://www.em.com.br/politica/2026/11/7546251-carlos-bolsonaro-ironiza-presidente-do-pt-apos-declaracao-sobre-anistia.html",
-      "source": "Estado de Minas",
-      "sourceCanonical": "Estado de Minas",
-      "sourceDomain": "em.com.br",
-      "publishedAt": "2026-11-29T17:35:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_e0be9098bddb",
       "title": "Não aceitamos anistia aos golpistas, diz presidente do PT antes de reunião de Lula com PL",
       "description": "(Folhapress) - O presidente do PT, Edinho Silva, citou a anistia para a tentativa de golpe de Estado como exemplo de bandeira inegociável...",
@@ -193,15 +199,15 @@
       "bucket": "left"
     },
     {
-      "id": "article_431d94a4e801",
-      "title": "Edinho rebate Valdemar e diz que PT nunca discutiu anistia a golpistas",
-      "description": "O presidente do PL afirmou que cancelou reunião com Lula após 'distorções' sobre objetivos do encontro.",
-      "url": "https://www.cartacapital.com.br/politica/edinho-rebate-valdemar-e-diz-que-pt-nunca-discutiu-anistia-a-golpistas/",
+      "id": "article_4d6f34257fbb",
+      "title": "‘Não podia ser melhor’: os elogios de Valdemar Costa Neto a Trabuco na Fazenda",
+      "description": "O presidente do PL também defendeu remarcar uma conversa com Lula.",
+      "url": "https://www.cartacapital.com.br/cartaexpressa/nao-podia-ser-melhor-os-elogios-de-valdemar-costa-neto-a-trabuco-na-fazenda/",
       "source": "CartaCapital",
       "sourceCanonical": "CartaCapital",
       "sourceDomain": "cartacapital.com.br",
-      "publishedAt": "2026-11-30T12:56:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "publishedAt": "2026-11-30T18:09:00+00:00",
+      "postedLabel": "uma hora atrás",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
@@ -221,6 +227,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_dbf434fdca36",
+      "title": "Valdemar volta atrás e diz que pode remarcar encontro com Lula",
+      "description": "Presidente do PL diz que precisa conversar com o petista, mas reafirma que o partido continuará na oposição. Leia na Gazeta do Povo.",
+      "url": "https://www.gazetadopovo.com.br/republica/valdemar-volta-atras-pode-remarcar-encontro-lula/",
+      "source": "Gazeta do Povo",
+      "sourceCanonical": "Gazeta do Povo",
+      "sourceDomain": "gazetadopovo.com.br",
+      "publishedAt": "2026-11-30T18:36:00+00:00",
+      "postedLabel": "40 minutos atrás",
+      "imageUrl": null,
+      "spectrumScore": 8,
+      "bucket": "centerRight"
+    },
+    {
       "id": "article_751b0817edb8",
       "title": "Presidente do PL cancela encontro com Lula alegando 'distorção deliberada do propósito da reunião'",
       "description": "Valdemar Costa Neto diz que partido 'não abre mão da anistia' e reforça que será oposição.",
@@ -233,48 +253,6 @@
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
-    },
-    {
-      "id": "article_9a4be9f9947d",
-      "title": "Sóstenes defende Valdemar e diz que \"má-fé\" distorceu reunião com Lula",
-      "description": "O líder do PL na Câmara dos Deputados, Sóstenes Cavalcante (RJ), saiu em defesa do presidente do partido, Valdemar Costa Neto, e disse que...",
-      "url": "https://www.metropoles.com/brasil/sostenes-defende-valdemar-e-diz-que-ma-fe-distorceu-reuniao-com-lula",
-      "source": "Metrópoles",
-      "sourceCanonical": "Metrópoles",
-      "sourceDomain": "metropoles.com",
-      "publishedAt": "2026-11-30T16:25:00+00:00",
-      "postedLabel": "2 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_7b5907be87d1",
-      "title": "PT fecha a porta para anistia do 8 de Janeiro antes de reunião entre Lula e Valdemar",
-      "description": "Edinho Silva diz que benefício é inegociável. Encontro entre Lula e o chefe do PL deve discutir anistia e apoio político ao governo.",
-      "url": "https://www.gazetadopovo.com.br/republica/pt-fecha-a-porta-para-anistia-do-8-de-janeiro-antes-de-reuniao-entre-lula-e-valdemar/",
-      "source": "Gazeta do Povo",
-      "sourceCanonical": "Gazeta do Povo",
-      "sourceDomain": "gazetadopovo.com.br",
-      "publishedAt": "2026-11-29T15:39:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 8,
-      "bucket": "centerRight"
-    },
-    {
-      "id": "article_b870f3b92438",
-      "title": "Valdemar cancela encontro com Lula descartado apoio do PL ao governo",
-      "description": "O presidente do PL, Valdemar Costa Neto, cancelou a reunião que teria com o presidente Lula (PT) nesta terça-feira (1º) e afirmou que o...",
-      "url": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/valdemar-cancela-encontro-com-lula-descartado-apoio-do-pl-ao-governo",
-      "source": "Diário do Poder",
-      "sourceCanonical": "Diário do Poder",
-      "sourceDomain": "diariodopoder.com.br",
-      "publishedAt": "2026-11-30T01:05:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 9,
-      "bucket": "right"
     },
     {
       "id": "article_e54ffbb8f93e",
@@ -291,6 +269,20 @@
       "bucket": "left"
     },
     {
+      "id": "article_b870f3b92438",
+      "title": "Valdemar cancela encontro com Lula descartado apoio do PL ao governo",
+      "description": "O presidente do PL, Valdemar Costa Neto, cancelou a reunião que teria com o presidente Lula (PT) nesta terça-feira (1º) e afirmou que o...",
+      "url": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/valdemar-cancela-encontro-com-lula-descartado-apoio-do-pl-ao-governo",
+      "source": "Diário do Poder",
+      "sourceCanonical": "Diário do Poder",
+      "sourceDomain": "diariodopoder.com.br",
+      "publishedAt": "2026-11-30T01:05:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 9,
+      "bucket": "right"
+    },
+    {
       "id": "article_8da203ae2b4b",
       "title": "Cerca de 30 deputados do PL estão dispostos a apoiar o governo Lula na Câmara",
       "description": "Articulação conduzida por Edinho Silva e Valdemar Costa Neto busca ampliar a base governista no Congresso a partir de 2027.",
@@ -303,6 +295,20 @@
       "imageUrl": null,
       "spectrumScore": 1,
       "bucket": "left"
+    },
+    {
+      "id": "article_ad298edcfb71",
+      "title": "PL suspeita que Lula armou uma emboscada para Valdemar",
+      "description": "Lideranças da oposição acreditam que o Planalto fabricou uma crise em plena semana de julgamento que pode reduzir penas de envolvidos no 8...",
+      "url": "https://platobr.com.br/pl-suspeita-que-lula-armou-uma-emboscada-para-valdemar",
+      "source": "PlatôBR",
+      "sourceCanonical": "PlatôBR",
+      "sourceDomain": "platobr.com.br",
+      "publishedAt": "2026-11-30T15:10:00+00:00",
+      "postedLabel": "4 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_5d7301053798",
@@ -322,16 +328,16 @@
   "spectrum": {
     "min": 1,
     "max": 9,
-    "average": 5.26,
-    "knownCount": 19,
-    "unknownCount": 1,
+    "average": 5.28,
+    "knownCount": 18,
+    "unknownCount": 2,
     "buckets": {
       "left": 4,
       "centerLeft": 0,
-      "center": 10,
+      "center": 9,
       "centerRight": 3,
       "right": 2,
-      "unknown": 1
+      "unknown": 2
     }
   },
   "scores": {
