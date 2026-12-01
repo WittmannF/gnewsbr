@@ -3,36 +3,42 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lXajVEQUVoRnowbm9uOUxTb1R5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lXajVEQUVoRnowbm9uOUxTb1R5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-5"
+    "home",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-5": 3
+      "home": 3,
+      "topstories": 3,
+      "topic-5": 4
     },
-    "firstSeenSeedPage": "topic-5",
+    "firstSeenSeedPage": "home",
     "firstSeenRank": 3,
     "bestSeedRank": 3,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Parabéns aos gênios, diz Wajngarten sobre reunião Valdemar-Lula",
   "summary": "Sem citar nomes, ex-assessor de Bolsonaro criticou \"confusão enorme, brigas e desentendimentos na direita\". Leia no Poder360.",
-  "topic": "Lula · Valdemar",
+  "topic": "Valdemar · Lula",
   "topicKeywords": [
-    "lula",
     "valdemar",
+    "lula",
     "reunião",
+    "elogia",
     "anistia",
-    "costa",
-    "neto"
+    "bolsonaro"
   ],
   "imageUrl": "https://static.poder360.com.br/uploads/2023/07/fabio-wajngarten-senado-11-07-2023.jpg",
   "publishedAt": "2026-11-28T23:23:07+00:00",
-  "updatedAt": "2026-12-01T17:31:02.390323+00:00",
-  "sourceCount": 20,
+  "updatedAt": "2026-12-01T18:28:20.030979+00:00",
+  "sourceCount": 19,
   "articleCount": 20,
   "articles": [
     {
@@ -106,32 +112,32 @@
       "bucket": "center"
     },
     {
-      "id": "article_d38664c75ca3",
-      "title": "Valdemar elogia Lula, oferece trégua, mas ameaça travar Congresso por anistia a presos do 8/1",
-      "description": "Valdemar afirma ter aval de Bolsonaro e ameaça obstruir votações no Congresso se libertação de presos do 8 de janeiro não avançar.",
-      "url": "https://www.gazetadopovo.com.br/republica/valdemar-elogia-lula-e-oferece-oposicao-moderada-em-troca-de-anistia-a-presos-do-8-1/",
-      "source": "Gazeta do Povo",
-      "sourceCanonical": "Gazeta do Povo",
-      "sourceDomain": "gazetadopovo.com.br",
-      "publishedAt": "2026-12-01T03:22:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 8,
-      "bucket": "centerRight"
-    },
-    {
-      "id": "article_e4bd8ac652fa",
-      "title": "Valdemar diz que Lula é a única saída para indulto e insistirá em reunião",
-      "description": "À CNN, dirigente do PL afirma que presidente também tem interesse na conversa e diz que, sem indulto, Jair Bolsonaro \"morre preso”",
-      "url": "https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/valdemar-diz-que-lula-e-a-unica-saida-para-indulto-e-insistira-em-reuniao/",
-      "source": "CNN Brasil",
-      "sourceCanonical": "CNN Brasil",
-      "sourceDomain": "cnnbrasil.com.br",
-      "publishedAt": "2026-11-30T19:59:08+00:00",
+      "id": "article_228d065be15c",
+      "title": "Sem o peso de Flávio, Valdemar busca saída pragmática após derrota",
+      "description": "A essa altura, quanto vale Flávio Bolsonaro exatos 37 dias após a sua derrota para Lula no segundo turno das eleições passadas e 35 dias...",
+      "url": "https://www.metropoles.com/blog-do-noblat/ricardo-noblat/sem-o-peso-de-flavio-valdemar-busca-saida-pragmatica-apos-derrota",
+      "source": "Metrópoles",
+      "sourceCanonical": "Metrópoles",
+      "sourceDomain": "metropoles.com",
+      "publishedAt": "2026-12-01T10:52:00+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_98af3ec11827",
+      "title": "Uma condição para o indulto aos golpistas. Por Moisés Mendes",
+      "description": "Valdemar Costa Neto propôs a Lula o indulto aos golpistas, incluindo Bolsonaro, em troca de o PL não fazer oposição radical ao governo.",
+      "url": "https://www.diariodocentrodomundo.com.br/uma-condicao-para-o-indulto-aos-golpistas/",
+      "source": "Diário do Centro do Mundo",
+      "sourceCanonical": "Diário do Centro do Mundo",
+      "sourceDomain": "diariodocentrodomundo.com.br",
+      "publishedAt": "2026-11-30T09:21:00+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": 2,
+      "bucket": "left"
     },
     {
       "id": "article_da2fe38e394a",
@@ -148,18 +154,74 @@
       "bucket": "center"
     },
     {
-      "id": "article_0e5b429d6a6d",
-      "title": "Líder do PL na Câmara defende reunião entre Lula e Valdemar Costa Neto",
-      "description": "Sóstenes Cavalcante afirmou que o objetivo do presidente do partido era pedir indulto a Jair Bolsonaro.",
-      "url": "https://www.cartacapital.com.br/politica/lider-do-pl-na-camara-defende-reuniao-entre-lula-e-valdemar-costa-neto/",
+      "id": "article_73c03a0e82d4",
+      "title": "'Deram um baile na gente': a definição de Valdemar sobre virada de Lula contra Flávio Bolsonaro",
+      "description": "O presidente do PL, Valdemar Costa Neto, afirmou que o senador Flávio Bolsonaro (PL) levou “um baile” do presidente Lula (PT) no segundo...",
+      "url": "https://www.cartacapital.com.br/cartaexpressa/deram-um-baile-na-gente-a-definicao-de-valdemar-sobre-virada-de-lula-contra-flavio-bolsonaro/",
       "source": "CartaCapital",
       "sourceCanonical": "CartaCapital",
       "sourceDomain": "cartacapital.com.br",
-      "publishedAt": "2026-11-30T23:12:00+00:00",
-      "postedLabel": "hoje",
+      "publishedAt": "2026-12-01T14:20:00+00:00",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
+    },
+    {
+      "id": "article_ef222f4b35c0",
+      "title": "Os bastidores da implosão do encontro entre Lula e Valdemar",
+      "description": "Petistas avaliam que encontro deveria ter sido preservado; integrantes do PL dizem que não havia como manter reunião em segredo.",
+      "url": "https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/os-bastidores-da-implosao-do-encontro-entre-lula-e-valdemar/",
+      "source": "CNN Brasil",
+      "sourceCanonical": "CNN Brasil",
+      "sourceDomain": "cnnbrasil.com.br",
+      "publishedAt": "2026-11-30T08:15:20+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_d38664c75ca3",
+      "title": "Valdemar elogia Lula, oferece trégua, mas ameaça travar Congresso por anistia a presos do 8/1",
+      "description": "Valdemar afirma ter aval de Bolsonaro e ameaça obstruir votações no Congresso se libertação de presos do 8 de janeiro não avançar.",
+      "url": "https://www.gazetadopovo.com.br/republica/valdemar-elogia-lula-e-oferece-oposicao-moderada-em-troca-de-anistia-a-presos-do-8-1/",
+      "source": "Gazeta do Povo",
+      "sourceCanonical": "Gazeta do Povo",
+      "sourceDomain": "gazetadopovo.com.br",
+      "publishedAt": "2026-12-01T03:22:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 8,
+      "bucket": "centerRight"
+    },
+    {
+      "id": "article_938073bafabc",
+      "title": "Pessoas de má-fé distorceram reunião de Valdemar e Lula, diz Sóstenes",
+      "description": "Líder do PL na Câmara rejeitou suspeitas de negociação para a adesão de parte da bancada do partido à base de apoio do governo.",
+      "url": "https://www.congressoemfoco.com.br/noticia/132013/pessoas-de-ma-fe-distorceram-reuniao-de-valdemar-e-lula-diz-sostenes",
+      "source": "Congresso em Foco",
+      "sourceCanonical": "Congresso em Foco",
+      "sourceDomain": "congressoemfoco.com.br",
+      "publishedAt": "2026-11-30T17:51:51+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_54ff9aa7e985",
+      "title": "Valdemar Costa Neto ainda quer falar com Lula",
+      "description": "Ao oferecer menos oposição em troca de indulto aos presos do 8 de Janeiro, PL admite que sua principal bandeira depende da caneta do...",
+      "url": "https://gauchazh.clicrbs.com.br/colunistas/gabriel-wainer/noticia/2026/12/valdemar-costa-neto-ainda-quer-falar-com-lula-cmx4qmalg00gc0164wij5k60p.html",
+      "source": "GZH",
+      "sourceCanonical": "GZH",
+      "sourceDomain": "gauchazh.clicrbs.com.br",
+      "publishedAt": "2026-12-01T13:40:31+00:00",
+      "postedLabel": "4 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_b72294138376",
@@ -176,32 +238,32 @@
       "bucket": "left"
     },
     {
-      "id": "article_54ff9aa7e985",
-      "title": "Valdemar Costa Neto ainda quer falar com Lula",
-      "description": "Ao oferecer menos oposição em troca de indulto aos presos do 8 de Janeiro, PL admite que sua principal bandeira depende da caneta do...",
-      "url": "https://gauchazh.clicrbs.com.br/colunistas/gabriel-wainer/noticia/2026/12/valdemar-costa-neto-ainda-quer-falar-com-lula-cmx4qmalg00gc0164wij5k60p.html",
-      "source": "GZH",
-      "sourceCanonical": "GZH",
-      "sourceDomain": "gauchazh.clicrbs.com.br",
-      "publishedAt": "2026-12-01T13:40:31+00:00",
-      "postedLabel": "3 horas atrás",
+      "id": "article_15f15d13b786",
+      "title": "“Diálogo é fundamental”, diz Temer sobre conversa entre Lula e Valdemar",
+      "description": "Ao Metrópoles, Temer defendeu a aproximação entre Lula e Valdemar, mas o PT resiste à tentativa do PL de incluir a anistia na negociação.",
+      "url": "https://www.metropoles.com/colunas/milena-teixeira/dialogo-e-fundamental-diz-temer-sobre-conversa-entre-lula-e-valdemar",
+      "source": "Metrópoles",
+      "sourceCanonical": "Metrópoles",
+      "sourceDomain": "metropoles.com",
+      "publishedAt": "2026-12-01T16:07:00+00:00",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
     },
     {
-      "id": "article_228d065be15c",
-      "title": "Sem o peso de Flávio, Valdemar busca saída pragmática após derrota",
-      "description": "A essa altura, quanto vale Flávio Bolsonaro exatos 37 dias após a sua derrota para Lula no segundo turno das eleições passadas e 35 dias...",
-      "url": "https://www.metropoles.com/blog-do-noblat/ricardo-noblat/sem-o-peso-de-flavio-valdemar-busca-saida-pragmatica-apos-derrota",
-      "source": "Metrópoles",
-      "sourceCanonical": "Metrópoles",
-      "sourceDomain": "metropoles.com",
-      "publishedAt": "2026-12-01T10:52:00+00:00",
+      "id": "article_c834a07c6436",
+      "title": "Ao vivo: Reinaldo analisa fala de Valdemar sobre remarcar reunião com Lula",
+      "description": "O É da Coisa desta segunda-feira (30) analisa as declarações de Valdemar Costa Neto sobre a possibilidade de remarcar encontro com Lula e...",
+      "url": "https://www.band.com.br/politica/ao-vivo-reinaldo-analisa-fala-de-valdemar-sobre-remarcar-reuniao-com-lula",
+      "source": "Band",
+      "sourceCanonical": "Band",
+      "sourceDomain": "band.com.br",
+      "publishedAt": "2026-11-30T20:12:12+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_630b68bfb4a8",
@@ -246,34 +308,6 @@
       "bucket": "right"
     },
     {
-      "id": "article_f7a064ae9b3d",
-      "title": "Carlos Bolsonaro ironiza presidente do PT após declaração sobre anistia",
-      "description": "Senador eleito reagiu à declaração de Edinho Silva, que descartou negociar anistia aos envolvidos no planejamento de um golpe de Estado.",
-      "url": "https://www.em.com.br/politica/2026/11/7546251-carlos-bolsonaro-ironiza-presidente-do-pt-apos-declaracao-sobre-anistia.html",
-      "source": "Estado de Minas",
-      "sourceCanonical": "Estado de Minas",
-      "sourceDomain": "em.com.br",
-      "publishedAt": "2026-11-29T17:35:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_ffb73fb92963",
-      "title": "Valdemar cancela reunião com Lula e nega adesão do PL à base do governo",
-      "description": "O presidente nacional do PL, Valdemar Costa Neto, anunciou, na noite deste domingo (29), o cancelamento da reunião que teria com o...",
-      "url": "https://iclnoticias.com.br/valdemar-cancela-reuniao-com-lula/",
-      "source": "ICL Notícias",
-      "sourceCanonical": "ICL Notícias",
-      "sourceDomain": "iclnoticias.com.br",
-      "publishedAt": "2026-11-30T12:04:58+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
-    },
-    {
       "id": "article_b8c348e29e3a",
       "title": "Valdemar e PL agem por indulto natalino a Bolsonaro",
       "description": "A direção do PL trabalha para que seja concedido um indulto de natal ao ex-presidente Jair Bolsonaro (PL) e a condenados por investidas...",
@@ -286,55 +320,27 @@
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
-    },
-    {
-      "id": "article_8da203ae2b4b",
-      "title": "Cerca de 30 deputados do PL estão dispostos a apoiar o governo Lula na Câmara",
-      "description": "Articulação conduzida por Edinho Silva e Valdemar Costa Neto busca ampliar a base governista no Congresso a partir de 2027.",
-      "url": "https://www.brasil247.com/poder/cerca-de-30-deputados-do-pl-estao-dispostos-a-apoiar-o-governo-lula-na-camara/",
-      "source": "Brasil 247",
-      "sourceCanonical": "Brasil 247",
-      "sourceDomain": "brasil247.com",
-      "publishedAt": "2026-11-30T13:24:19+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 1,
-      "bucket": "left"
-    },
-    {
-      "id": "article_ad298edcfb71",
-      "title": "PL suspeita que Lula armou uma emboscada para Valdemar",
-      "description": "Lideranças da oposição acreditam que o Planalto fabricou uma crise em plena semana de julgamento que pode reduzir penas de envolvidos no 8...",
-      "url": "https://platobr.com.br/pl-suspeita-que-lula-armou-uma-emboscada-para-valdemar",
-      "source": "PlatôBR",
-      "sourceCanonical": "PlatôBR",
-      "sourceDomain": "platobr.com.br",
-      "publishedAt": "2026-11-30T15:10:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     }
   ],
   "spectrum": {
-    "min": 1,
+    "min": 2,
     "max": 9,
-    "average": 4.95,
-    "knownCount": 19,
-    "unknownCount": 1,
+    "average": 5.17,
+    "knownCount": 18,
+    "unknownCount": 2,
     "buckets": {
-      "left": 4,
+      "left": 3,
       "centerLeft": 1,
       "center": 10,
       "centerRight": 3,
       "right": 1,
-      "unknown": 1
+      "unknown": 2
     }
   },
   "scores": {
     "coverageDiversity": 100,
     "spectrumBalance": 100,
-    "headlineDivergence": 94,
+    "headlineDivergence": 91,
     "confidence": 95
   },
   "flags": [
