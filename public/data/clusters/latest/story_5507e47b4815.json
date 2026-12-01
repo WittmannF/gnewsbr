@@ -3,23 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2p3bzdhN0VoRXFiR3ZLZWs2TmNDZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2p3bzdhN0VoRXFiR3ZLZWs2TmNDZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-3",
-    "topic-5"
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
+      "home": 4,
+      "topstories": 4,
       "topic-3": 2,
-      "topic-5": 6
+      "topic-5": 7
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 2,
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
     "bestSeedRank": 2,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Alckmin assume Ministério da Segurança com peso simbólico, mas histórico em SP gera críticas",
   "summary": "Vice-presidente é escolhido pela capacidade de articulação com governadores. Nomeação, porém, traz questionamentos sobre o avanço do PCC e a...",
@@ -28,14 +34,14 @@
     "alckmin",
     "segurança",
     "pública",
-    "ministério",
     "lula",
+    "ministério",
     "escolha"
   ],
   "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/12/geraldo-alckmin-foto-Joao-Marcos-Teixeira-mdic.jpg",
   "publishedAt": "2026-11-30T22:02:00+00:00",
-  "updatedAt": "2026-12-01T22:25:39.429752+00:00",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-01T23:21:06.518609+00:00",
+  "sourceCount": 19,
   "articleCount": 20,
   "articles": [
     {
@@ -67,18 +73,18 @@
       "bucket": "center"
     },
     {
-      "id": "article_3e4a05147dca",
-      "title": "Tarcísio cobra ações do governo na segurança após escolha de Alckmin para nova pasta",
-      "description": "Entre as demandas, governador destacou que Alckmin deverá \"fechar as fronteiras\" por onde entram armas e insumos para o crime organizado.",
-      "url": "https://www.infomoney.com.br/politica/tarcisio-cobra-acoes-do-governo-na-seguranca-apos-escolha-de-alckmin-para-nova-pasta/",
-      "source": "InfoMoney",
-      "sourceCanonical": "InfoMoney",
-      "sourceDomain": "infomoney.com.br",
-      "publishedAt": "2026-12-01T21:23:32+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/06/tarcisio-freitas-sao-paulo-politica02.jpg",
-      "spectrumScore": 6,
-      "bucket": "center"
+      "id": "article_9f521d5b4a79",
+      "title": "As duas marcas opostas que associam Alckmin à Segurança Pública e à eleição de 2030",
+      "description": "Depois do fracasso vinculado aos crimes de maio de 2006, governador participou da criação da agência contra o PCC que flagrou telefonema que...",
+      "url": "https://www.estadao.com.br/politica/marcelo-godoy/as-duas-marcas-opostas-que-associam-alckmin-a-seguranca-publica-e-a-eleicao-de-2030/",
+      "source": "Estadão",
+      "sourceCanonical": "Estadão",
+      "sourceDomain": "estadao.com.br",
+      "publishedAt": "2026-12-01T23:00:00+00:00",
+      "postedLabel": "21 minutos atrás",
+      "imageUrl": "https://www.estadao.com.br/resizer/v2/PKYD4RDNNVEFDFVM3WRD7TMMCY.jpg?quality=80&auth=7c3fcd56da3231efadad1f6c8a496b53a1ef36e3d77c9132dbf31ae902dcbb8c&width=1200&height=630&smart=true",
+      "spectrumScore": 7,
+      "bucket": "centerRight"
     },
     {
       "id": "article_89225f49b772",
@@ -89,7 +95,7 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-12-01T16:35:09+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": "https://s2-g1.glbimg.com/xhdejJKI6mWMhfBJc-IT8l16X4Y=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/z/AUuP87TWKtgZsO0KTY9g/55677425445-dd79a96024-k.jpg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -109,32 +115,18 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_b0b5198df9f5",
-      "title": "Charleaux: Alckmin na Segurança pode funcionar, mas contradiz esquerda",
-      "description": "Geraldo Alckmin pode cumprir o papel político exigido no novo Ministério da Segurança Pública, mas a escolha também expõe contradições com...",
-      "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/01/charleaux-alckmin-na-seguranca-pode-funcionar-mas-contradiz-pautas-da-esquerda.ghtm",
-      "source": "UOL Notícias",
-      "sourceCanonical": "UOL Notícias",
-      "sourceDomain": "noticias.uol.com.br",
-      "publishedAt": "2026-12-01T21:51:02+00:00",
-      "postedLabel": "34 minutos atrás",
+      "id": "article_ab8cd0b84d2d",
+      "title": "Alckmin é a melhor escolha possível para a Segurança Pública, diz coordenador do Atlas da Violência",
+      "description": "O chefe da pasta deve ter estatura política e a habilidade de negociar, afirmou Daniel Cerqueira a CartaCapital.",
+      "url": "https://www.cartacapital.com.br/cartaexpressa/alckmin-e-a-melhor-escolha-possivel-para-a-seguranca-publica-diz-coordenador-do-atlas-da-violencia/",
+      "source": "CartaCapital",
+      "sourceCanonical": "CartaCapital",
+      "sourceDomain": "cartacapital.com.br",
+      "publishedAt": "2026-12-01T22:16:00+00:00",
+      "postedLabel": "uma hora atrás",
       "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_815dae31f974",
-      "title": "Motta elogia Alckmin na Segurança Pública e diz que prioridade é combate a facções criminosas",
-      "description": "A experiência de Alckmin como governador de São Paulo por quatro mandatos foi um dos principais motivos que o fortaleceram ao posto.",
-      "url": "https://valor.globo.com/politica/noticia/2026/12/01/motta-elogia-alckmin-na-segurana-pblica-e-diz-que-prioridade-combate-a-faces-criminosas.ghtml",
-      "source": "Valor Econômico",
-      "sourceCanonical": "Valor Econômico",
-      "sourceDomain": "valor.globo.com",
-      "publishedAt": "2026-12-01T21:54:48+00:00",
-      "postedLabel": "30 minutos atrás",
-      "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
+      "spectrumScore": 2,
+      "bucket": "left"
     },
     {
       "id": "article_d7815d88fbab",
@@ -151,20 +143,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_b455bfa5e854",
-      "title": "‘Bucha’ e ‘abacaxi’: como aliados de Alckmin no PSB veem o comando da Segurança Pública",
-      "description": "Se tiver espaço para trabalhar, avaliam aliados, vice-presidente fará 'golaço' e pode se cacifar para o pós-Lula.",
-      "url": "https://www.estadao.com.br/politica/coluna-do-estadao/bucha-e-abacaxi-como-aliados-de-alckmin-no-psb-veem-o-comando-da-seguranca-publica/",
-      "source": "Estadão",
-      "sourceCanonical": "Estadão",
-      "sourceDomain": "estadao.com.br",
-      "publishedAt": "2026-12-01T17:35:03+00:00",
-      "postedLabel": "4 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
-    },
-    {
       "id": "article_bb682f432fa2",
       "title": "Para petistas, Lula prova que segurança é prioridade ao colocar Alckmin em ministério",
       "description": "Dirigentes e parlamentares ressaltam a experiência do vice como governador, sua capacidade de diálogo, e a importância da integração entre...",
@@ -173,24 +151,10 @@
       "sourceCanonical": "Partido dos Trabalhadores",
       "sourceDomain": "pt.org.br",
       "publishedAt": "2026-12-01T20:34:00+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_032912a238df",
-      "title": "Davi celebra indicação de Geraldo Alckmin para Ministério da Segurança Pública",
-      "description": "O presidente do Senado e do Congresso Nacional, Davi Alcolumbre, cumprimentou o vice-presidente da República, Geraldo Alckmin,...",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/30/davi-celebra-indicacao-de-geraldo-alckmin-para-ministerio-da-seguranca-publica",
-      "source": "Senado Federal",
-      "sourceCanonical": "Senado Federal",
-      "sourceDomain": "www12.senado.leg.br",
-      "publishedAt": "2026-11-30T23:31:31+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
     },
     {
       "id": "article_553e717134d4",
@@ -207,20 +171,6 @@
       "bucket": "centerRight"
     },
     {
-      "id": "article_0a0d810441f6",
-      "title": "Ao vivo: Reinaldo analisa repercussão da escolha de Alckmin para a Segurança",
-      "description": "O É da Coisa desta terça-feira (1º) analisa a reação à escolha de Geraldo Alckmin para o Ministério da Segurança Pública.",
-      "url": "https://www.band.com.br/politica/ao-vivo-reinaldo-analisa-repercussao-da-escolha-de-alckmin-para-a-seguranca",
-      "source": "Band",
-      "sourceCanonical": "Band",
-      "sourceDomain": "band.com.br",
-      "publishedAt": "2026-12-01T20:48:17+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_fe16d2a6c4f8",
       "title": "Alckmin assumirá novo Ministério da Segurança Pública: como ex-rival de Lula virou aposta em área crítica do governo",
       "description": "Geraldo Alckmin (PSB) foi anunciado nesta segunda-feira (30/11) como o futuro ministro da Segurança Pública, uma nova pasta a ser criada a...",
@@ -235,31 +185,45 @@
       "bucket": "centerLeft"
     },
     {
-      "id": "article_ab8cd0b84d2d",
-      "title": "Alckmin é a melhor escolha possível para a Segurança Pública, diz coordenador do Atlas da Violência",
-      "description": "O chefe da pasta deve ter estatura política e a habilidade de negociar, afirmou Daniel Cerqueira a CartaCapital.",
-      "url": "https://www.cartacapital.com.br/cartaexpressa/alckmin-e-a-melhor-escolha-possivel-para-a-seguranca-publica-diz-coordenador-do-atlas-da-violencia/",
-      "source": "CartaCapital",
-      "sourceCanonical": "CartaCapital",
-      "sourceDomain": "cartacapital.com.br",
-      "publishedAt": "2026-12-01T22:16:00+00:00",
-      "postedLabel": "9 minutos atrás",
-      "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
-    },
-    {
-      "id": "article_ef343e8aacbb",
-      "title": "Secretários de Segurança Pública manifestam apoio à escolha de Alckmin",
-      "description": "Conselho se coloca à disposição do futuro ministro e defende integração entre União e Estados no combate ao crime organizado.",
-      "url": "https://www.poder360.com.br/poder-seguranca-publica/secretarios-de-seguranca-publica-manifestam-apoio-a-escolha-de-alckmin/",
+      "id": "article_f92770dc6d2a",
+      "title": "Após anúncio de Alckmin, Tarcísio cobra governo por segurança",
+      "description": "Vice-presidente comandará novo ministério oriundo de desmembramento de pasta da Justiça e Segurança Pública. Leia no Poder360.",
+      "url": "https://www.poder360.com.br/poder-seguranca-publica/apos-anuncio-de-alckmin-tarcisio-cobra-governo-por-seguranca/",
       "source": "Poder360",
       "sourceCanonical": "Poder360",
       "sourceDomain": "poder360.com.br",
-      "publishedAt": "2026-12-01T17:52:30+00:00",
-      "postedLabel": "4 horas atrás",
+      "publishedAt": "2026-12-01T20:43:38+00:00",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_032912a238df",
+      "title": "Davi celebra indicação de Geraldo Alckmin para Ministério da Segurança Pública",
+      "description": "O presidente do Senado e do Congresso Nacional, Davi Alcolumbre, cumprimentou o vice-presidente da República, Geraldo Alckmin,...",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/30/davi-celebra-indicacao-de-geraldo-alckmin-para-ministerio-da-seguranca-publica",
+      "source": "Senado Federal",
+      "sourceCanonical": "Senado Federal",
+      "sourceDomain": "www12.senado.leg.br",
+      "publishedAt": "2026-11-30T23:31:31+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_30b0406674d2",
+      "title": "Deputado considera Alckmin capaz de integrar estados e União",
+      "description": "O deputado federal e delegado da Polícia Federal Marcelo Freitas (União-MG) avaliou, nesta terça-feira (1º), que o vice-presidente Geraldo...",
+      "url": "https://sbtnews.sbt.com.br/noticia/politica/deputado-considera-alckmin-capaz-de-integrar-estados-e-uniao",
+      "source": "SBT News",
+      "sourceCanonical": "SBT",
+      "sourceDomain": "sbtnews.sbt.com.br",
+      "publishedAt": "2026-12-01T20:04:59+00:00",
+      "postedLabel": "3 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 6,
       "bucket": "center"
     },
     {
@@ -271,10 +235,24 @@
       "sourceCanonical": "Brasil de Fato",
       "sourceDomain": "brasildefato.com.br",
       "publishedAt": "2026-12-01T19:10:00+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
+    },
+    {
+      "id": "article_a6c2702b624c",
+      "title": "Alckmin: o histórico e as projeções na segurança pública",
+      "description": "Lula anuncia atual vice-presidente como ministro de futura pasta. Governos do ex-tucano em São Paulo foram marcados pelo avanço do PCC.",
+      "url": "https://www.nexojornal.com.br/expresso/2026/11/30/geraldo-alckmin-ministro-seguranca-publica-governo-lula",
+      "source": "Nexo Jornal",
+      "sourceCanonical": "Nexo Jornal",
+      "sourceDomain": "nexojornal.com.br",
+      "publishedAt": "2026-11-30T23:10:57+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
     },
     {
       "id": "article_c73ffa3e4140",
@@ -291,53 +269,81 @@
       "bucket": "center"
     },
     {
-      "id": "article_a6c2702b624c",
-      "title": "Alckmin: o histórico e as projeções na segurança pública",
-      "description": "Lula anuncia atual vice-presidente como ministro de futura pasta. Governos do ex-tucano em São Paulo foram marcados pelo avanço do PCC.",
-      "url": "https://www.nexojornal.com.br/expresso/2026/11/30/geraldo-alckmin-ministro-seguranca-publica-governo-lula",
-      "source": "Nexo Jornal",
-      "sourceCanonical": "Nexo Jornal",
-      "sourceDomain": "nexojornal.com.br",
-      "publishedAt": "2026-11-30T23:10:57+00:00",
+      "id": "article_1ff2f9be854a",
+      "title": "Delegados da PF e secretários de Segurança apoiam Alckmin na Segurança Pública",
+      "description": "Entidades defendem autonomia da Polícia Federal, integração entre União e estados e fontes permanentes de financiamento para o combate ao...",
+      "url": "https://jovempan.com.br/politica/delegados-da-pf-e-secretarios-de-seguranca-apoiam-alckmin-na-seguranca-publica/",
+      "source": "Jovem Pan",
+      "sourceCanonical": "Jovem Pan",
+      "sourceDomain": "jovempan.com.br",
+      "publishedAt": "2026-12-01T13:24:07+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
+      "spectrumScore": 9,
+      "bucket": "right"
     },
     {
-      "id": "article_3d96c0b066eb",
-      "title": "Alckmin terá de enfrentar crime transnacional, diz professor",
-      "description": "A \"força\" e a \"magnitude\" do vice-presidente Geraldo Alckmin (PSB) no Ministério da Segurança Pública poderão melhorar a atuação no Brasil...",
-      "url": "https://sbtnews.sbt.com.br/noticia/politica/alckmin-tera-de-enfrentar-crime-transnacional-diz-professor",
-      "source": "SBT News",
-      "sourceCanonical": "SBT",
-      "sourceDomain": "sbtnews.sbt.com.br",
-      "publishedAt": "2026-12-01T15:21:37+00:00",
-      "postedLabel": "hoje",
+      "id": "article_0a0d810441f6",
+      "title": "Ao vivo: Reinaldo analisa repercussão da escolha de Alckmin para a Segurança",
+      "description": "O É da Coisa vai ao ar de segunda a sexta, às 18h na BandNews FM.",
+      "url": "https://www.band.com.br/politica/ao-vivo-reinaldo-analisa-repercussao-da-escolha-de-alckmin-para-a-seguranca",
+      "source": "Band",
+      "sourceCanonical": "Band",
+      "sourceDomain": "band.com.br",
+      "publishedAt": "2026-12-01T20:48:17+00:00",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
-      "spectrumScore": 6,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_b6632a4311cb",
+      "title": "Gilmar Mendes considera 'acertada' a escolha de Alckmin como ministro da Segurança Pública",
+      "description": "O decano da Suprema Corte afirmou que a escolha, assim como a criação do novo ministério, são avanços na área da segurança pública.",
+      "url": "https://www.jornaldocomercio.com/politica/2026/12/1272365-gilmar-mendes-considera-acertada-a-escolha-de-alckmin-como-ministro-da-seguranca-publica.html",
+      "source": "Jornal do Comércio",
+      "sourceCanonical": "Jornal do Comércio",
+      "sourceDomain": "jornaldocomercio.com",
+      "publishedAt": "2026-12-01T22:18:39+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_a7480a586e11",
+      "title": "Jandira diz que Lula cumpre promessa ao indicar Alckmin para a Segurança",
+      "description": "Ao escolher o vice-presidente, a líder do PCdoB na Câmara avalia que o presidente expressa à sociedade o poder e a prioridade que dará à...",
+      "url": "https://vermelho.org.br/2026/12/01/jandira-diz-que-lula-cumpre-promessa-ao-indicar-alckmin-para-a-seguranca/",
+      "source": "Vermelho",
+      "sourceCanonical": "Vermelho",
+      "sourceDomain": "vermelho.org.br",
+      "publishedAt": "2026-12-01T21:25:00+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": 1,
+      "bucket": "left"
     }
   ],
   "spectrum": {
-    "min": 2,
-    "max": 7,
-    "average": 4.76,
+    "min": 1,
+    "max": 9,
+    "average": 4.65,
     "knownCount": 17,
     "unknownCount": 3,
     "buckets": {
-      "left": 3,
+      "left": 4,
       "centerLeft": 2,
-      "center": 10,
+      "center": 8,
       "centerRight": 2,
-      "right": 0,
+      "right": 1,
       "unknown": 3
     }
   },
   "scores": {
-    "coverageDiversity": 80,
-    "spectrumBalance": 88,
-    "headlineDivergence": 85,
+    "coverageDiversity": 100,
+    "spectrumBalance": 100,
+    "headlineDivergence": 94,
     "confidence": 95
   },
   "flags": [
