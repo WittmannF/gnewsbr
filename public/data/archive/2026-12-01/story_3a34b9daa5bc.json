@@ -10,11 +10,11 @@
       "topic-9"
     ],
     "seedRanks": {
-      "topic-9": 16
+      "topic-9": 17
     },
     "firstSeenSeedPage": "topic-9",
-    "firstSeenRank": 16,
-    "bestSeedRank": 16,
+    "firstSeenRank": 17,
+    "bestSeedRank": 17,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -27,11 +27,11 @@
     "cratera",
     "imagens",
     "pela",
-    "missão"
+    "impacto"
   ],
   "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/8562/live/1f8d5d00-e8ec-11f1-a094-5fdc692f3e33.jpg",
   "publishedAt": "2026-11-23T14:00:06+00:00",
-  "updatedAt": "2026-12-01T01:15:10.102522+00:00",
+  "updatedAt": "2026-12-01T01:48:37.077757+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -100,7 +100,7 @@
       "sourceCanonical": "Exame Notícias",
       "sourceDomain": "exame.com",
       "publishedAt": "2026-11-30T23:44:45+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": "https://classic.exame.com/wp-content/uploads/2026/11/cratera-asteroide.jpg",
       "spectrumScore": 6,
       "bucket": "center"
@@ -260,20 +260,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_8f1c9a6be0d0",
-      "title": "Missão Hera encontra cratera gigante e detritos após impacto em asteroide",
-      "description": "Missão Hera, da ESA, encontrou cratera gigante e centenas de detritos após o impacto da sonda Dart no asteroide Dimorfo.",
-      "url": "https://www.diariodocentrodomundo.com.br/essencial/missao-hera-impacto-dart-asteroide-dimorfo/",
-      "source": "Diário do Centro do Mundo",
-      "sourceCanonical": "Diário do Centro do Mundo",
-      "sourceDomain": "diariodocentrodomundo.com.br",
-      "publishedAt": "2026-11-29T14:57:31+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
-    },
-    {
       "id": "article_2f91aabfaabc",
       "title": "Hera revela as primeiras imagens do asteroide atingido pela Nasa",
       "description": "Depois de dois anos de viagem, a sonda Hera chegou perto do asteroide Dimorphos, desviado de sua trajetória durante um teste de defesa...",
@@ -288,18 +274,32 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_81a7cb1e1788",
-      "title": "Uma missão espacial chegou a dois pequenos asteroides para investigar o que aconteceu depois que a humanidade conseguiu modificar deliberadamente a órbita de um corpo celeste",
-      "description": "Após uma viagem de pouco mais de dois anos pelo Sistema Solar, a Missão Hera chegou aos asteroides Didymos e Dimorphos em novembro de 2026.",
-      "url": "https://oantagonista.com.br/?p=2218192",
-      "source": "O Antagonista",
-      "sourceCanonical": "O Antagonista",
-      "sourceDomain": "oantagonista.com.br",
-      "publishedAt": "2026-11-29T03:46:00+00:00",
+      "id": "article_8f1c9a6be0d0",
+      "title": "Missão Hera encontra cratera gigante e detritos após impacto em asteroide",
+      "description": "Missão Hera, da ESA, encontrou cratera gigante e centenas de detritos após o impacto da sonda Dart no asteroide Dimorfo.",
+      "url": "https://www.diariodocentrodomundo.com.br/essencial/missao-hera-impacto-dart-asteroide-dimorfo/",
+      "source": "Diário do Centro do Mundo",
+      "sourceCanonical": "Diário do Centro do Mundo",
+      "sourceDomain": "diariodocentrodomundo.com.br",
+      "publishedAt": "2026-11-29T14:57:31+00:00",
       "postedLabel": "ontem",
       "imageUrl": null,
-      "spectrumScore": 8,
-      "bucket": "centerRight"
+      "spectrumScore": 2,
+      "bucket": "left"
+    },
+    {
+      "id": "article_9ee9dad9b8f6",
+      "title": "Foi assim que correu o primeiro teste para evitar que nos aconteça o mesmo que aos dinossauros",
+      "description": "Podemos impedir que um asteroide colida com a Terra? A ideia é essa, e o primeiro resultado está à vista. Há quatro anos, a sonda DART, da...",
+      "url": "https://cnnportugal.iol.pt/sonda-hera/asteroide-dimorphos/foi-assim-que-correu-o-primeiro-teste-para-evitar-que-nos-aconteca-o-mesmo-que-aos-dinossauros/20261125/6b0736330cf2c0fc744b7923",
+      "source": "CNN Portugal",
+      "sourceCanonical": "CNN Portugal",
+      "sourceDomain": "cnnportugal.iol.pt",
+      "publishedAt": "2026-11-25T18:25:00+00:00",
+      "postedLabel": "5 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_bfe78a35a6f5",
@@ -318,24 +318,24 @@
   ],
   "spectrum": {
     "min": 2,
-    "max": 8,
-    "average": 5.14,
-    "knownCount": 7,
-    "unknownCount": 13,
+    "max": 7,
+    "average": 4.67,
+    "knownCount": 6,
+    "unknownCount": 14,
     "buckets": {
       "left": 1,
       "centerLeft": 2,
       "center": 2,
-      "centerRight": 2,
+      "centerRight": 1,
       "right": 0,
-      "unknown": 13
+      "unknown": 14
     }
   },
   "scores": {
     "coverageDiversity": 80,
-    "spectrumBalance": 99,
-    "headlineDivergence": 88,
-    "confidence": 95
+    "spectrumBalance": 88,
+    "headlineDivergence": 85,
+    "confidence": 93
   },
   "flags": [
     "Alta cobertura",
