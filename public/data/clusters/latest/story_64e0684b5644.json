@@ -3,23 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2k0cHQ3Q0VoRVotUWhHZHRXQXlTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2k0cHQ3Q0VoRVotUWhHZHRXQXlTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-3",
-    "topic-5"
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
+      "home": 3,
+      "topstories": 3,
       "topic-3": 6,
-      "topic-5": 2
+      "topic-5": 3
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 6,
-    "bestSeedRank": 2,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 3,
+    "bestSeedRank": 3,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Polícia Federal investiga fraude bilionária com criptomoedas",
   "summary": "Ex-ministro da Economia é investigado por participar de ações que promoviam e validavam a reputação da empresa OnilX, o que auxiliava na...",
@@ -28,13 +34,13 @@
     "guedes",
     "paulo",
     "esquema",
-    "criptoativos",
     "criptomoedas",
-    "quebra"
+    "fraude",
+    "criptoativos"
   ],
   "imageUrl": "https://s2-g1.glbimg.com/ylGPXbCEUW5N5kymOtQpLsZBz4c=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/K/wLHigxQdSWhxmWbDsZSA/defesa-paulo-guedes-esquema-fraude.png",
   "publishedAt": "2026-12-01T11:33:00+00:00",
-  "updatedAt": "2026-12-02T06:38:18.991191+00:00",
+  "updatedAt": "2026-12-02T07:30:01.061111+00:00",
   "sourceCount": 19,
   "articleCount": 20,
   "articles": [
@@ -221,20 +227,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_5bc1c26f2419",
-      "title": "Golpe bilionário com criptomoedas é alvo de operação da PF em 5 estados",
-      "description": "Esquema prometia lucros elevados com investimentos em criptoativos e teria movimentado bilhões de reais. Leia na Gazeta do Povo.",
-      "url": "https://www.gazetadopovo.com.br/brasil/golpe-bilionario-criptomoedas-alvo-operacao-pf-5-estados/",
-      "source": "Gazeta do Povo",
-      "sourceCanonical": "Gazeta do Povo",
-      "sourceDomain": "gazetadopovo.com.br",
-      "publishedAt": "2026-12-01T12:48:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 8,
-      "bucket": "centerRight"
-    },
-    {
       "id": "article_8ab2b7fdcbe4",
       "title": "PF investiga atuação de Paulo Guedes na captação de investidores da OnilX",
       "description": "Em entrevista exclusiva à Band Paraná, delegado afirma que atuação do ex-ministro pode ter ido além de consultorias.",
@@ -249,6 +241,20 @@
       "bucket": "unknown"
     },
     {
+      "id": "article_dd46938af08b",
+      "title": "Paulo Guedes tem sigilos quebrados em operação da PF sobre criptomoedas",
+      "description": "A Polícia Federal cumpre 64 mandados de busca e apreensão e um de prisão preventiva (sem tempo determinado) nesta terça operação.",
+      "url": "https://iclnoticias.com.br/economia/pf-faz-operacao-sobre-suspeitas-fraude/",
+      "source": "ICL Notícias",
+      "sourceCanonical": "ICL Notícias",
+      "sourceDomain": "iclnoticias.com.br",
+      "publishedAt": "2026-12-01T13:36:56+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 2,
+      "bucket": "left"
+    },
+    {
       "id": "article_4211506e4d51",
       "title": "Alvo da PF bancou R$ 1,8 milhão em compras na Gucci e outras grifes",
       "description": "Fábio Lino fez uma transferência de R$ 1.321.360, da conta da OnilX, para a Gucci em nome de influenciadores.",
@@ -257,6 +263,34 @@
       "sourceCanonical": "Metrópoles",
       "sourceDomain": "metropoles.com",
       "publishedAt": "2026-12-01T18:53:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_18a78cdc190f",
+      "title": "PF aponta participação de Paulo Guedes em suposta fraude bilionária com criptomoedas",
+      "description": "A Polícia Federal afirma ter indícios de que o ex-ministro da Economia do governo do ex-presidente Jair Bolsonaro (PL), Paulo Guedes,...",
+      "url": "https://www.gazetadopovo.com.br/brasil/pf-participacao-paulo-guedes-suposta-fraude-criptomoedas/",
+      "source": "Gazeta do Povo",
+      "sourceCanonical": "Gazeta do Povo",
+      "sourceDomain": "gazetadopovo.com.br",
+      "publishedAt": "2026-12-01T20:32:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 8,
+      "bucket": "centerRight"
+    },
+    {
+      "id": "article_3b1b7c1bd410",
+      "title": "PF faz operação contra grupo suspeito de fraude com criptoativos; Paulo Guedes é alvo de quebra de sigilo telefônico",
+      "description": "Ofensiva mira organização que atraía investidores com falsas promessas de rendimentos altos. Esquema funcionava de forma semelhante a...",
+      "url": "https://gauchazh.clicrbs.com.br/geral/noticia/2026/12/pf-faz-operacao-contra-grupo-suspeito-de-fraude-com-criptomoedas-paulo-guedes-e-alvo-de-quebra-de-sigilo-telefonico-cmx4ua2wh00ic0164fyhrnsty.html",
+      "source": "GZH",
+      "sourceCanonical": "GZH",
+      "sourceDomain": "gauchazh.clicrbs.com.br",
+      "publishedAt": "2026-12-01T18:26:46+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 5,
@@ -289,49 +323,21 @@
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
-    },
-    {
-      "id": "article_5820c775afd5",
-      "title": "Justiça autoriza quebra de sigilo de Paulo Guedes em investigação sobre fraude com criptoativos",
-      "description": "No jornal digital GZH, você encontra as últimas notícias do RS e do mundo, tudo sobre o seu time e muitos outros conteúdos exclusivos.",
-      "url": "https://gauchazh.clicrbs.com.br/geral/noticia/2026/12/justica-autoriza-quebra-de-sigilo-de-paulo-guedes-em-investigacao-sobre-fraude-com-criptoativos-cmx573vw200fz01h1p3t2ig7j.html",
-      "source": "GZH",
-      "sourceCanonical": "GZH",
-      "sourceDomain": "gauchazh.clicrbs.com.br",
-      "publishedAt": "2026-12-01T21:16:39+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_a40d8f6e41ce",
-      "title": "Operação Iznop mostra que investigar não basta: é preciso alcançar o dinheiro",
-      "description": "Iznop é Ponzi escrito de trás para frente. O nome dado pela Polícia Federal à operação deflagrada nesta terça-feira, 1º de dezembro,...",
-      "url": "https://portal.saladanoticia.com.br/noticia/83683/operacao-iznop-mostra-que-investigar-nao-basta-e-preciso-alcancar-o-dinheiro",
-      "source": "Sala da Notícia",
-      "sourceCanonical": "Sala da Notícia",
-      "sourceDomain": "portal.saladanoticia.com.br",
-      "publishedAt": "2026-12-01T18:07:19+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 2,
     "max": 8,
-    "average": 5.24,
-    "knownCount": 17,
-    "unknownCount": 3,
+    "average": 5.06,
+    "knownCount": 18,
+    "unknownCount": 2,
     "buckets": {
-      "left": 2,
+      "left": 3,
       "centerLeft": 1,
       "center": 10,
       "centerRight": 4,
       "right": 0,
-      "unknown": 3
+      "unknown": 2
     }
   },
   "scores": {
