@@ -3,23 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lheVl1NUVoR0pGUll1UW1CYmN5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lheVl1NUVoR0pGUll1UW1CYmN5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-3",
-    "topic-5"
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
+      "home": 1,
+      "topstories": 1,
       "topic-3": 5,
-      "topic-5": 3
+      "topic-5": 2
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 5,
-    "bestSeedRank": 3,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 1,
+    "bestSeedRank": 1,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Governo discute criar gatilhos de redução de gastos em pacote fiscal que tem impacto de até R$ 80 bi",
   "summary": "O pacote ainda está sendo debatido com o chefe do Executivo, e o futuro ministro da Fazenda, Luiz Carlos Trabuco, está a par das discussões.",
@@ -27,14 +33,14 @@
   "topicKeywords": [
     "fiscal",
     "ajuste",
-    "pec",
     "pacote",
+    "pec",
     "lula",
     "motta"
   ],
   "imageUrl": "https://s2-valor.glbimg.com/L0LNuDWk-B59VSqyRw1mFpyq_CQ=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/G/g/YljLFrS5i894LFAdXLig/02bra-100-trabuco-a4-img01.jpg",
   "publishedAt": "2026-12-01T13:04:04+00:00",
-  "updatedAt": "2026-12-03T04:28:04.323215+00:00",
+  "updatedAt": "2026-12-03T05:25:49.754199+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -53,6 +59,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_4232c700e96b",
+      "title": "Governo quer apresentar e votar novo pacote fiscal ainda neste ano, diz líder do PT",
+      "description": "Camilo Santana cita medidas econômicas e votação do Orçamento entre as prioridades no Congresso.",
+      "url": "https://oglobo.globo.com/economia/noticia/2026/12/02/governo-quer-apresentar-e-votar-novo-pacote-fiscal-ainda-neste-ano-diz-lider-do-pt.ghtml",
+      "source": "O GLOBO",
+      "sourceCanonical": "O Globo",
+      "sourceDomain": "oglobo.globo.com",
+      "publishedAt": "2026-12-02T16:21:43+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": "https://s2-oglobo.glbimg.com/V2eb4Z5HSgu-YvL9L23T2Rivnn8=/3958x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/B/8/D2AiWbTXWhJZ2CmOwKhg/bre-0073-2.jpg",
+      "spectrumScore": 6,
+      "bucket": "center"
+    },
+    {
       "id": "article_b8e7ce5f7285",
       "title": "PEC do ajuste fiscal deve prever corte de emendas e contenção na Previdência se dívida pública subir",
       "description": "Iniciativas foram sinalizadas pela equipe econômica a integrantes do mercado e serão validadas por Lula; Governo indicou economia de R$ 50...",
@@ -65,20 +85,6 @@
       "imageUrl": "https://f.i.uol.com.br/fotografia/2026/12/02/17962449636b1085e3c0bd2_1796244963_3x2_rt.jpg",
       "spectrumScore": 4,
       "bucket": "centerLeft"
-    },
-    {
-      "id": "article_0c1ee3ac52f9",
-      "title": "Durigan diz que atual equipe econômica trabalha para concluir pacote de medidas para enviar ainda em 2026 ao Congresso",
-      "description": "A transição no Ministério da Fazenda começou nesta quarta-feira (2). O atual ministro, Dario Durigan, e o futuro, Luiz Carlos Trabuco,...",
-      "url": "https://g1.globo.com/jornal-da-globo/video/durigan-diz-que-atual-equipe-economica-trabalha-para-concluir-pacote-de-medidas-para-enviar-ainda-em-2026-ao-congresso-15303285.ghtml",
-      "source": "G1",
-      "sourceCanonical": "G1",
-      "sourceDomain": "g1.globo.com",
-      "publishedAt": "2026-12-03T03:29:29+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": "https://s02.video.glbimg.com/x720/15303285.jpg",
-      "spectrumScore": 5,
-      "bucket": "center"
     },
     {
       "id": "article_85966f4b1884",
@@ -103,7 +109,7 @@
       "sourceCanonical": "VEJA",
       "sourceDomain": "veja.abril.com.br",
       "publishedAt": "2026-12-03T00:00:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
@@ -117,7 +123,7 @@
       "sourceCanonical": "CNN Brasil",
       "sourceDomain": "cnnbrasil.com.br",
       "publishedAt": "2026-12-03T00:10:19+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -145,7 +151,7 @@
       "sourceCanonical": "CartaCapital",
       "sourceDomain": "cartacapital.com.br",
       "publishedAt": "2026-12-02T22:36:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
@@ -201,7 +207,7 @@
       "sourceCanonical": "Brasil 247",
       "sourceDomain": "brasil247.com",
       "publishedAt": "2026-12-03T01:00:00+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": 1,
       "bucket": "left"
@@ -215,7 +221,7 @@
       "sourceCanonical": "ICL Notícias",
       "sourceDomain": "iclnoticias.com.br",
       "publishedAt": "2026-12-03T00:15:44+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
@@ -229,21 +235,21 @@
       "sourceCanonical": "Band",
       "sourceDomain": "band.com.br",
       "publishedAt": "2026-12-02T23:20:09+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
     },
     {
-      "id": "article_6acde22ba8e7",
-      "title": "Ajuste fiscal: relator defende limitar emendas e precatórios em nova PEC",
-      "description": "O relator do pacote de ajuste fiscal na Câmara dos Deputados, Mauro Benevides Filho (União Brasil-CE), defende que o governo federal inclua...",
-      "url": "https://www.metropoles.com/brasil/ajuste-fiscal-relator-defende-limitar-emendas-e-precatorios-em-nova-pec",
+      "id": "article_f64b36df9537",
+      "title": "Durigan quer fechar pacote fiscal até quinta e espera aprovação neste ano",
+      "description": "Ministro se reúne nesta quarta com os presidentes da Câmara e do Senado, além de receber o futuro comandante da pasta Luiz Carlos Trabuco.",
+      "url": "https://www.metropoles.com/brasil/durigan-governo-acredita-em-aprovacao-de-pacote-fiscal-ainda-neste-ano",
       "source": "Metrópoles",
       "sourceCanonical": "Metrópoles",
       "sourceDomain": "metropoles.com",
-      "publishedAt": "2026-12-01T18:02:00+00:00",
-      "postedLabel": "ontem",
+      "publishedAt": "2026-12-02T15:10:00+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -257,7 +263,7 @@
       "sourceCanonical": "Exame Notícias",
       "sourceDomain": "exame.com",
       "publishedAt": "2026-12-03T00:23:49+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
@@ -275,6 +281,20 @@
       "imageUrl": null,
       "spectrumScore": 10,
       "bucket": "right"
+    },
+    {
+      "id": "article_6d5b853a1583",
+      "title": "» Responsabilidade fiscal não pode justificar novo calote nos precatórios",
+      "description": "A indicação de Luiz Carlos Trabuco para o Ministério da Fazenda no quarto governo do presidente Luiz Inácio Lula da Silva trouxe novamente...",
+      "url": "https://www.aplateia.com.br/2026/12/responsabilidade-fiscal-nao-pode-justificar-novo-calote-nos-precatorios/",
+      "source": "Jornal A Plateia",
+      "sourceCanonical": "Jornal A Plateia",
+      "sourceDomain": "aplateia.com.br",
+      "publishedAt": "2026-12-02T03:20:00+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_8d2fa6aae8ce",
@@ -303,26 +323,12 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_6d5b853a1583",
-      "title": "» Responsabilidade fiscal não pode justificar novo calote nos precatórios",
-      "description": "A indicação de Luiz Carlos Trabuco para o Ministério da Fazenda no quarto governo do presidente Luiz Inácio Lula da Silva trouxe novamente...",
-      "url": "https://www.aplateia.com.br/2026/12/responsabilidade-fiscal-nao-pode-justificar-novo-calote-nos-precatorios/",
-      "source": "Jornal A Plateia",
-      "sourceCanonical": "Jornal A Plateia",
-      "sourceDomain": "aplateia.com.br",
-      "publishedAt": "2026-12-02T03:20:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 1,
     "max": 10,
-    "average": 5.19,
+    "average": 5.25,
     "knownCount": 16,
     "unknownCount": 4,
     "buckets": {

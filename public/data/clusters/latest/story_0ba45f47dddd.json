@@ -3,18 +3,21 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lieHV2Q0VoSENnWjhWTmhIR1RpZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lieHV2Q0VoSENnWjhWTmhIR1RpZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "topic-3",
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "topic-3",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 51
+      "topic-3": 52,
+      "topic-5": 65
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 51,
-    "bestSeedRank": 51,
+    "firstSeenRank": 52,
+    "bestSeedRank": 52,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -31,7 +34,7 @@
   ],
   "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/29431_8E166C87AA9ED574-6.jpg?w=1200&h=630&crop=1",
   "publishedAt": "2026-12-01T15:01:00+00:00",
-  "updatedAt": "2026-12-03T04:30:37.797246+00:00",
+  "updatedAt": "2026-12-03T05:29:51.559159+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -148,6 +151,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_0912dd802bae",
+      "title": "MPF pede comissão da verdade da covid após 700 mil mortes sem punição",
+      "description": "Apoiado no parecer do Cepedisa/USP, o MPF deu 30 dias para o governo federal responder, e o silêncio abre caminho para ação judicial.",
+      "url": "https://www.ocafezinho.com/2026-12-03/mpf-pede-comissao-da-verdade-da-covid-apos-700-mil-mortes-sem-punicao/",
+      "source": "O Cafezinho",
+      "sourceCanonical": "O Cafezinho",
+      "sourceDomain": "ocafezinho.com",
+      "publishedAt": "2026-12-03T05:00:00+00:00",
+      "postedLabel": "29 minutos atrás",
+      "imageUrl": null,
+      "spectrumScore": 2,
+      "bucket": "left"
+    },
+    {
       "id": "article_2ad815d8ddd2",
       "title": "MPF recomenda comissão para investigar e reparar violações de direitos humanos na pandemia de covid-19",
       "description": "Proposta prevê investigação de responsabilidades, reparação às vítimas e medidas para evitar novas violações em futuras crises sanitárias.",
@@ -202,20 +219,6 @@
       "imageUrl": null,
       "spectrumScore": 4,
       "bucket": "centerLeft"
-    },
-    {
-      "id": "article_0ac9701209b9",
-      "title": "Pedido de desculpas oficial e ajuda a 284 mil órfãos: o que o MPF cobra do governo sobre a covid",
-      "description": "MPF recomenda que o governo crie comissão da verdade da covid-19 para apurar mortes evitáveis, a cadeia de comando e responsáveis por...",
-      "url": "https://ndmais.com.br/politica/covid-mortes-brasil-cpi-mpf-reacao-governo/",
-      "source": "ND Mais",
-      "sourceCanonical": "ND Mais",
-      "sourceDomain": "ndmais.com.br",
-      "publishedAt": "2026-12-02T19:26:50+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     },
     {
       "id": "article_681e8e764516",
@@ -319,16 +322,16 @@
   "spectrum": {
     "min": 2,
     "max": 6,
-    "average": 4.75,
-    "knownCount": 12,
-    "unknownCount": 8,
+    "average": 4.54,
+    "knownCount": 13,
+    "unknownCount": 7,
     "buckets": {
-      "left": 1,
+      "left": 2,
       "centerLeft": 1,
       "center": 10,
       "centerRight": 0,
       "right": 0,
-      "unknown": 8
+      "unknown": 7
     }
   },
   "scores": {
