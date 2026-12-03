@@ -3,20 +3,26 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pjOFk2ekVoR3FXX3p2TVc1MjZTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pjOFk2ekVoR3FXX3p2TVc1MjZTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-7"
+    "home",
+    "topic-7",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-7"
     ],
     "seedRanks": {
+      "home": 4,
+      "topstories": 4,
       "topic-7": 1
     },
-    "firstSeenSeedPage": "topic-7",
-    "firstSeenRank": 1,
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
     "bestSeedRank": 1,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Notícias sobre Kiev • Ucrânia",
   "summary": "Um vídeo divulgado na quarta-feira (2) registrou o momento em que um projétil russo atingiu a região central de Kiev, capital da Ucrânia, e...",
@@ -24,14 +30,14 @@
   "topicKeywords": [
     "russo",
     "kiev",
+    "ucrânia",
     "ataque",
     "mortos",
-    "ucrânia",
-    "ataques"
+    "deixa"
   ],
   "imageUrl": "https://s2-g1.glbimg.com/R81MtelxGy3f_I8QdjOYxQljfmE=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/f/J50fQOSCCkObl9jbZzAg/design-sem-nome-2026-12-03t120336.430.jpg",
   "publishedAt": "2026-12-01T19:46:31+00:00",
-  "updatedAt": "2026-12-03T16:44:30.661849+00:00",
+  "updatedAt": "2026-12-03T17:23:21.417724+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -44,24 +50,24 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-12-03T13:54:10+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": "https://s2-g1.glbimg.com/R81MtelxGy3f_I8QdjOYxQljfmE=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/f/J50fQOSCCkObl9jbZzAg/design-sem-nome-2026-12-03t120336.430.jpg",
       "spectrumScore": 5,
       "bucket": "center"
     },
     {
-      "id": "article_3d20b1296748",
-      "title": "Alemanha convoca embaixador russo após ataque perto de embaixada em Kiev",
-      "description": "Ofensiva com drone russo também danificou o prédio da Ópera Nacional da Ucrânia, matou um integrante da orquestra e deixou vários outros...",
-      "url": "https://www.cnnbrasil.com.br/internacional/alemanha-convoca-embaixador-russo-apos-ataque-com-drone-em-kiev/",
-      "source": "CNN Brasil",
-      "sourceCanonical": "CNN Brasil",
-      "sourceDomain": "cnnbrasil.com.br",
-      "publishedAt": "2026-12-03T09:39:31+00:00",
+      "id": "article_47c1b2ea9e63",
+      "title": "Ataque russo danifica embaixada da Alemanha em Kiev e deixa oito mortos",
+      "description": "Uma série de ataques russos com drones contra Kiev, capital da Ucrânia, deixou ao menos oito mortos e dezenas de feridos nesta quarta-feira,...",
+      "url": "https://veja.abril.com.br/mundo/ataque-russo-danifica-embaixada-da-alemanha-em-kiev-e-deixa-oito-mortos/",
+      "source": "VEJA",
+      "sourceCanonical": "VEJA",
+      "sourceDomain": "veja.abril.com.br",
+      "publishedAt": "2026-12-02T20:55:03+00:00",
       "postedLabel": "hoje",
-      "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/2026-12-03T121351Z_1_LYNXMPEMB212Q_RTROPTP_4_UKRAINE-CRISIS-ATTACK-KYIV-EMBASSY.jpg?w=1200&h=630&crop=1",
-      "spectrumScore": 5,
-      "bucket": "center"
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/AFP__20261202__D9BF4KE__v1__HighRes__UkraineRussiaConflictWar.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "spectrumScore": 7,
+      "bucket": "centerRight"
     },
     {
       "id": "article_d666918ff6ed",
@@ -78,32 +84,18 @@
       "bucket": "center"
     },
     {
-      "id": "article_99b7386bb282",
-      "title": "Ataque perto de embaixada alemã em Kiev acirra atrito entre Berlim e Moscou",
-      "description": "Convocação do embaixador russo e críticas diretas a Putin refletem preocupação da Alemanha com possível escalada da guerra. Governo alemão classifica de...",
-      "url": "https://www.dw.com/pt-br/ataque-perto-de-embaixada-em-kiev-acirra-atrito-entre-berlim-e-moscou/a-80129532",
-      "source": "DW.com",
-      "sourceCanonical": "DW (Brasil)",
-      "sourceDomain": "dw.com",
-      "publishedAt": "2026-12-03T14:09:47+00:00",
-      "postedLabel": "2 horas atrás",
-      "imageUrl": "https://static.dw.com/image/80125847_6.jpg",
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
-    },
-    {
-      "id": "article_47c1b2ea9e63",
-      "title": "Ataque russo danifica embaixada da Alemanha em Kiev e deixa oito mortos",
-      "description": "Uma série de ataques russos com drones contra Kiev, capital da Ucrânia, deixou ao menos oito mortos e dezenas de feridos nesta quarta-feira,...",
-      "url": "https://veja.abril.com.br/mundo/ataque-russo-danifica-embaixada-da-alemanha-em-kiev-e-deixa-oito-mortos/",
-      "source": "VEJA",
-      "sourceCanonical": "VEJA",
-      "sourceDomain": "veja.abril.com.br",
-      "publishedAt": "2026-12-02T20:55:03+00:00",
+      "id": "article_3d20b1296748",
+      "title": "Alemanha convoca embaixador russo após ataque perto de embaixada em Kiev",
+      "description": "Ofensiva com drone russo também danificou o prédio da Ópera Nacional da Ucrânia, matou um integrante da orquestra e deixou vários outros...",
+      "url": "https://www.cnnbrasil.com.br/internacional/alemanha-convoca-embaixador-russo-apos-ataque-com-drone-em-kiev/",
+      "source": "CNN Brasil",
+      "sourceCanonical": "CNN Brasil",
+      "sourceDomain": "cnnbrasil.com.br",
+      "publishedAt": "2026-12-03T09:39:31+00:00",
       "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
+      "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/2026-12-03T121351Z_1_LYNXMPEMB212Q_RTROPTP_4_UKRAINE-CRISIS-ATTACK-KYIV-EMBASSY.jpg?w=1200&h=630&crop=1",
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_02b95d2ee13a",
@@ -142,7 +134,7 @@
       "sourceCanonical": "Estadão",
       "sourceDomain": "estadao.com.br",
       "publishedAt": "2026-12-02T16:57:46+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
@@ -162,6 +154,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_99b7386bb282",
+      "title": "Ataque perto de embaixada alemã em Kiev acirra atrito entre Berlim e Moscou",
+      "description": "Convocação do embaixador russo e críticas diretas a Putin refletem preocupação da Alemanha com possível escalada da guerra. Governo alemão classifica de...",
+      "url": "https://www.dw.com/pt-br/ataque-perto-de-embaixada-em-kiev-acirra-atrito-entre-berlim-e-moscou/a-80129532",
+      "source": "DW.com",
+      "sourceCanonical": "DW (Brasil)",
+      "sourceDomain": "dw.com",
+      "publishedAt": "2026-12-03T14:09:47+00:00",
+      "postedLabel": "3 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
+    },
+    {
       "id": "article_cd623de5906a",
       "title": "Novos ataques russos deixam cinco mortos e atingem shopping na Ucrânia",
       "description": "Bombardeios russos também atingiram instalações de energia e infraestrutura civil em sete regiões da Ucrânia.",
@@ -170,7 +176,7 @@
       "sourceCanonical": "Gazeta do Povo",
       "sourceDomain": "gazetadopovo.com.br",
       "publishedAt": "2026-12-03T15:10:00+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 8,
       "bucket": "centerRight"
@@ -218,20 +224,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_3ec927083905",
-      "title": "Rangel vê com \"grande preocupação\" agressividade dos ataques russos",
-      "description": "O ministro dos Negócios Estrangeiros (MNE), Paulo Rangel, considerou \"motivo de grande preocupação\" o ritmo da agressividade dos ataques...",
-      "url": "https://www.rtp.pt/noticias/mundo/rangel-ve-com-grande-preocupacao-agressividade-dos-ataques-russos_n1783051",
-      "source": "RTP",
-      "sourceCanonical": "RTP",
-      "sourceDomain": "rtp.pt",
-      "publishedAt": "2026-12-03T07:29:04+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_c83330f6534a",
       "title": "Ataque russo a centro comercial deixa três mortos na Ucrânia",
       "description": "A ofensiva acontece um dia após o bombardeio que deixou 24 mortos em Kiev.",
@@ -240,7 +232,7 @@
       "sourceCanonical": "Midiamax",
       "sourceDomain": "midiamax.com.br",
       "publishedAt": "2026-12-03T12:49:00+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -314,21 +306,35 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_1c818880c557",
+      "title": "Rússia e Ucrânia intensificam bombardeios após ataques russos matarem ao menos 24 e atingirem ópera",
+      "description": "Rússia e Ucrânia realizam intensos bombardeios mútuos desde a noite de quarta-feira (2), um dia após ataques russos que deixaram 24 mortos e...",
+      "url": "https://www.terra.com.br/noticias/mundo/europa/russia-e-ucrania-intensificam-bombardeios-apos-ataques-russos-matarem-ao-menos-24-e-atingirem-opera,b420594e233d7d5f306df75d1cc2dd0d3hrlwyz6.html",
+      "source": "Terra",
+      "sourceCanonical": "Terra",
+      "sourceDomain": "terra.com.br",
+      "publishedAt": "2026-12-03T08:35:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     }
   ],
   "spectrum": {
     "min": 2,
     "max": 8,
-    "average": 5.47,
-    "knownCount": 15,
-    "unknownCount": 5,
+    "average": 5.44,
+    "knownCount": 16,
+    "unknownCount": 4,
     "buckets": {
       "left": 1,
       "centerLeft": 1,
-      "center": 9,
+      "center": 10,
       "centerRight": 4,
       "right": 0,
-      "unknown": 5
+      "unknown": 4
     }
   },
   "scores": {
