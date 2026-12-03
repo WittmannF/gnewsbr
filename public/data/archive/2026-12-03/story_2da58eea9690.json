@@ -3,29 +3,23 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lheVl1NUVoR0pGUll1UW1CYmN5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lheVl1NUVoR0pGUll1UW1CYmN5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "home",
     "topic-3",
-    "topic-5",
-    "topstories"
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "home",
-      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
-      "home": 4,
-      "topstories": 4,
       "topic-3": 5,
       "topic-5": 3
     },
-    "firstSeenSeedPage": "home",
-    "firstSeenRank": 4,
+    "firstSeenSeedPage": "topic-3",
+    "firstSeenRank": 5,
     "bestSeedRank": 3,
-    "isHomeTop": true,
-    "isTopStoriesTop": true
+    "isHomeTop": false,
+    "isTopStoriesTop": false
   },
   "title": "Governo discute criar gatilhos de redução de gastos em pacote fiscal que tem impacto de até R$ 80 bi",
   "summary": "O pacote ainda está sendo debatido com o chefe do Executivo, e o futuro ministro da Fazenda, Luiz Carlos Trabuco, está a par das discussões.",
@@ -33,15 +27,15 @@
   "topicKeywords": [
     "fiscal",
     "ajuste",
-    "pacote",
-    "deve",
     "pec",
-    "lula"
+    "pacote",
+    "lula",
+    "motta"
   ],
   "imageUrl": "https://s2-valor.glbimg.com/L0LNuDWk-B59VSqyRw1mFpyq_CQ=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/G/g/YljLFrS5i894LFAdXLig/02bra-100-trabuco-a4-img01.jpg",
   "publishedAt": "2026-12-01T13:04:04+00:00",
-  "updatedAt": "2026-12-03T03:28:19.491886+00:00",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-03T04:28:04.323215+00:00",
+  "sourceCount": 20,
   "articleCount": 20,
   "articles": [
     {
@@ -53,38 +47,10 @@
       "sourceCanonical": "Valor Econômico",
       "sourceDomain": "valor.globo.com",
       "publishedAt": "2026-12-02T22:27:34+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": "https://s2-valor.glbimg.com/L0LNuDWk-B59VSqyRw1mFpyq_CQ=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/G/g/YljLFrS5i894LFAdXLig/02bra-100-trabuco-a4-img01.jpg",
       "spectrumScore": 6,
       "bucket": "center"
-    },
-    {
-      "id": "article_01b17db7463b",
-      "title": "Governo deve 'dividir' ganhos de novo pacote fiscal: recursos levantados podem melhorar resultado nas contas e ampliar investimentos públicos",
-      "description": "No conjunto de novas iniciativas fiscais em discussão no governo do presidente Luiz Inácio Lula da Silva, a ideia é fazer com que parte do...",
-      "url": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/governo-deve-dividir-ganhos-de-novo-pacote-fiscal.ghtml",
-      "source": "O GLOBO",
-      "sourceCanonical": "O Globo",
-      "sourceDomain": "oglobo.globo.com",
-      "publishedAt": "2026-12-02T21:52:02+00:00",
-      "postedLabel": "5 horas atrás",
-      "imageUrl": "https://s2-oglobo.glbimg.com/7pnSAMlI2B2gKG3GgZDVoXFDEes=/4134x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/n/v/V1uIOnQKG64I1m2IuCUg/117091639-brazils-finance-minister-dario-durigan-r-is-greeted-by-his-sucessor-luiz-carlos-trabuco-d-1-.jpg",
-      "spectrumScore": 6,
-      "bucket": "center"
-    },
-    {
-      "id": "article_9ae7ecc37fd5",
-      "title": "Moretti diz que expectativa do governo é fechar PEC com novas medidas de ajuste fiscal nesta quinta",
-      "description": "Executivo discute mecanismos de contenção de gastos obrigatórios como segunda etapa do ajuste e mira economia de R$ 80 bi.",
-      "url": "https://www.estadao.com.br/economia/moretti-diz-que-expectativa-do-governo-e-fechar-pec-com-novas-medidas-de-ajuste-fiscal-nesta-quinta/",
-      "source": "Estadão",
-      "sourceCanonical": "Estadão",
-      "sourceDomain": "estadao.com.br",
-      "publishedAt": "2026-12-03T03:13:00+00:00",
-      "postedLabel": "15 minutos atrás",
-      "imageUrl": "https://www.estadao.com.br/resizer/v2/3XHGXHIAXNAEJK6CF7WBP3KLKQ.JPG?quality=80&auth=e11b88e40375d460d7e313cad56adcd75efd646b1241047849910c07d904df99&width=1200&height=630&smart=true",
-      "spectrumScore": 7,
-      "bucket": "centerRight"
     },
     {
       "id": "article_b8e7ce5f7285",
@@ -101,32 +67,46 @@
       "bucket": "centerLeft"
     },
     {
-      "id": "article_ada359e248b0",
-      "title": "Lula se reúne com Motta, Alcolumbre e líderes do governo para debater medidas fiscais",
-      "description": "O presidente Lula (PT) se reúne na noite desta quarta-feira com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado,...",
-      "url": "https://www.cartacapital.com.br/politica/lula-se-reune-com-motta-alcolumbre-e-lideres-do-governo-para-debater-medidas-fiscais/",
-      "source": "CartaCapital",
-      "sourceCanonical": "CartaCapital",
-      "sourceDomain": "cartacapital.com.br",
-      "publishedAt": "2026-12-02T22:36:00+00:00",
-      "postedLabel": "4 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
+      "id": "article_0c1ee3ac52f9",
+      "title": "Durigan diz que atual equipe econômica trabalha para concluir pacote de medidas para enviar ainda em 2026 ao Congresso",
+      "description": "A transição no Ministério da Fazenda começou nesta quarta-feira (2). O atual ministro, Dario Durigan, e o futuro, Luiz Carlos Trabuco,...",
+      "url": "https://g1.globo.com/jornal-da-globo/video/durigan-diz-que-atual-equipe-economica-trabalha-para-concluir-pacote-de-medidas-para-enviar-ainda-em-2026-ao-congresso-15303285.ghtml",
+      "source": "G1",
+      "sourceCanonical": "G1",
+      "sourceDomain": "g1.globo.com",
+      "publishedAt": "2026-12-03T03:29:29+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://s02.video.glbimg.com/x720/15303285.jpg",
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
-      "id": "article_5b2c48a7df3d",
-      "title": "Lula deve se reunir hoje com Alcolumbre e Motta para debater nova proposta de ajuste fiscal",
-      "description": "O presidente Luiz Inácio Lula da Silva deve se nesta quinta-feira reunir com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do...",
-      "url": "https://oglobo.globo.com/economia/noticia/2026/12/03/lula-deve-se-reunir-hoje-com-alcolumbre-e-motta-para-debater-nova-proposta-de-ajuste-fiscal.ghtml",
-      "source": "O GLOBO",
-      "sourceCanonical": "O Globo",
-      "sourceDomain": "oglobo.globo.com",
-      "publishedAt": "2026-12-03T03:00:01+00:00",
-      "postedLabel": "28 minutos atrás",
+      "id": "article_85966f4b1884",
+      "title": "Governo Lula quer chamar novo ajuste fiscal de ‘plano de desenvolvimento’ para evitar desgaste",
+      "description": "Nesta quarta-feira, Lula se reúne com presidentes da Câmara e do Senado, além dos líderes do Governo no Congresso, para tratar das novas...",
+      "url": "https://www.estadao.com.br/economia/governo-lula-quer-chamar-novo-ajuste-fiscal-de-plano-de-desenvolvimento-para-evitar-desgaste/",
+      "source": "Estadão",
+      "sourceCanonical": "Estadão",
+      "sourceDomain": "estadao.com.br",
+      "publishedAt": "2026-12-02T22:07:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": "https://www.estadao.com.br/resizer/v2/MKCGPV7GMFBLVLWJHHHQK7CZBQ.jpg?quality=80&auth=05f402f1d7b7b528cb4b65fb7aac9749ed2b8475cf1ab327319364027b0e9244&width=1200&height=630&smart=true",
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
+      "id": "article_5b8800b587ce",
+      "title": "Os 31 projetos de ajuste fiscal de Hugo Motta",
+      "description": "Presidente da Câmara aguarda uma manifestação do governo para avançar com propostas.",
+      "url": "https://veja.abril.com.br/politica/os-31-projetos-de-ajuste-fiscal-de-hugo-motta/",
+      "source": "VEJA",
+      "sourceCanonical": "VEJA",
+      "sourceDomain": "veja.abril.com.br",
+      "publishedAt": "2026-12-03T00:00:00+00:00",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
+      "spectrumScore": 7,
+      "bucket": "centerRight"
     },
     {
       "id": "article_b712ead91adb",
@@ -137,7 +117,7 @@
       "sourceCanonical": "CNN Brasil",
       "sourceDomain": "cnnbrasil.com.br",
       "publishedAt": "2026-12-03T00:10:19+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -157,18 +137,18 @@
       "bucket": "center"
     },
     {
-      "id": "article_5b8800b587ce",
-      "title": "Os 31 projetos de ajuste fiscal de Hugo Motta",
-      "description": "Presidente da Câmara aguarda uma manifestação do governo para avançar com propostas.",
-      "url": "https://veja.abril.com.br/politica/os-31-projetos-de-ajuste-fiscal-de-hugo-motta/",
-      "source": "VEJA",
-      "sourceCanonical": "VEJA",
-      "sourceDomain": "veja.abril.com.br",
-      "publishedAt": "2026-12-03T00:00:00+00:00",
-      "postedLabel": "3 horas atrás",
+      "id": "article_ada359e248b0",
+      "title": "Lula se reúne com Motta, Alcolumbre e líderes do governo para debater medidas fiscais",
+      "description": "O presidente Lula (PT) se reúne na noite desta quarta-feira com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado,...",
+      "url": "https://www.cartacapital.com.br/politica/lula-se-reune-com-motta-alcolumbre-e-lideres-do-governo-para-debater-medidas-fiscais/",
+      "source": "CartaCapital",
+      "sourceCanonical": "CartaCapital",
+      "sourceDomain": "cartacapital.com.br",
+      "publishedAt": "2026-12-02T22:36:00+00:00",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
+      "spectrumScore": 2,
+      "bucket": "left"
     },
     {
       "id": "article_63519ebc2d71",
@@ -179,7 +159,7 @@
       "sourceCanonical": "Poder360",
       "sourceDomain": "poder360.com.br",
       "publishedAt": "2026-12-02T22:24:17+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -213,6 +193,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_9c3847f81325",
+      "title": "Governo discute gatilhos para economizar até R$ 80 bilhões em novo pacote fiscal",
+      "description": "247 – O governo do presidente Luiz Inácio Lula da Silva (PT) negocia um novo pacote de ajuste fiscal que poderá produzir impacto de até R$...",
+      "url": "https://www.brasil247.com/economia/governo-discute-gatilhos-para-economizar-ate-r-80-bilhoes-em-novo-pacote-fiscal/",
+      "source": "Brasil 247",
+      "sourceCanonical": "Brasil 247",
+      "sourceDomain": "brasil247.com",
+      "publishedAt": "2026-12-03T01:00:00+00:00",
+      "postedLabel": "3 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 1,
+      "bucket": "left"
+    },
+    {
       "id": "article_3f25bc4320ea",
       "title": "PEC do ajuste fiscal deve prever corte de emendas e contenção na Previdência se dívida pública subir",
       "description": "Iniciativas foram sinalizadas pela equipe econômica a integrantes do mercado financeiro e serão validadas com o presidente Lula (PT); PEC do...",
@@ -221,7 +215,7 @@
       "sourceCanonical": "ICL Notícias",
       "sourceDomain": "iclnoticias.com.br",
       "publishedAt": "2026-12-03T00:15:44+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
@@ -235,35 +229,21 @@
       "sourceCanonical": "Band",
       "sourceDomain": "band.com.br",
       "publishedAt": "2026-12-02T23:20:09+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
     },
     {
-      "id": "article_9c3847f81325",
-      "title": "Governo discute gatilhos para economizar até R$ 80 bilhões em novo pacote fiscal",
-      "description": "247 – O governo do presidente Luiz Inácio Lula da Silva (PT) negocia um novo pacote de ajuste fiscal que poderá produzir impacto de até R$...",
-      "url": "https://www.brasil247.com/economia/governo-discute-gatilhos-para-economizar-ate-r-80-bilhoes-em-novo-pacote-fiscal/",
-      "source": "Brasil 247",
-      "sourceCanonical": "Brasil 247",
-      "sourceDomain": "brasil247.com",
-      "publishedAt": "2026-12-03T01:00:00+00:00",
-      "postedLabel": "2 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 1,
-      "bucket": "left"
-    },
-    {
-      "id": "article_f64b36df9537",
-      "title": "Durigan quer fechar pacote fiscal até quinta e espera aprovação neste ano",
-      "description": "Ministro se reúne nesta quarta com os presidentes da Câmara e do Senado, além de receber o futuro comandante da pasta Luiz Carlos Trabuco.",
-      "url": "https://www.metropoles.com/brasil/durigan-governo-acredita-em-aprovacao-de-pacote-fiscal-ainda-neste-ano",
+      "id": "article_6acde22ba8e7",
+      "title": "Ajuste fiscal: relator defende limitar emendas e precatórios em nova PEC",
+      "description": "O relator do pacote de ajuste fiscal na Câmara dos Deputados, Mauro Benevides Filho (União Brasil-CE), defende que o governo federal inclua...",
+      "url": "https://www.metropoles.com/brasil/ajuste-fiscal-relator-defende-limitar-emendas-e-precatorios-em-nova-pec",
       "source": "Metrópoles",
       "sourceCanonical": "Metrópoles",
       "sourceDomain": "metropoles.com",
-      "publishedAt": "2026-12-02T15:10:00+00:00",
-      "postedLabel": "hoje",
+      "publishedAt": "2026-12-01T18:02:00+00:00",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -277,7 +257,7 @@
       "sourceCanonical": "Exame Notícias",
       "sourceDomain": "exame.com",
       "publishedAt": "2026-12-03T00:23:49+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
@@ -291,21 +271,21 @@
       "sourceCanonical": "Revista Oeste",
       "sourceDomain": "revistaoeste.com",
       "publishedAt": "2026-12-02T21:51:05+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 10,
       "bucket": "right"
     },
     {
-      "id": "article_6d5b853a1583",
-      "title": "» Responsabilidade fiscal não pode justificar novo calote nos precatórios",
-      "description": "A indicação de Luiz Carlos Trabuco para o Ministério da Fazenda no quarto governo do presidente Luiz Inácio Lula da Silva trouxe novamente...",
-      "url": "https://www.aplateia.com.br/2026/12/responsabilidade-fiscal-nao-pode-justificar-novo-calote-nos-precatorios/",
-      "source": "Jornal A Plateia",
-      "sourceCanonical": "Jornal A Plateia",
-      "sourceDomain": "aplateia.com.br",
-      "publishedAt": "2026-12-02T03:20:00+00:00",
-      "postedLabel": "ontem",
+      "id": "article_8d2fa6aae8ce",
+      "title": "Governo planeja PEC para conter gastos públicos e precatórios",
+      "description": "Pacote fiscal discutido pela equipe econômica prevê limitar despesas obrigatórias e depende de aval de Lula.",
+      "url": "https://www.acritica.com/politica/governo-planeja-pec-para-conter-gastos-publicos-e-precatorios/",
+      "source": "A Crítica",
+      "sourceCanonical": "A Crítica",
+      "sourceDomain": "acritica.com",
+      "publishedAt": "2026-12-03T03:26:19+00:00",
+      "postedLabel": "uma hora atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -323,21 +303,35 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_6d5b853a1583",
+      "title": "» Responsabilidade fiscal não pode justificar novo calote nos precatórios",
+      "description": "A indicação de Luiz Carlos Trabuco para o Ministério da Fazenda no quarto governo do presidente Luiz Inácio Lula da Silva trouxe novamente...",
+      "url": "https://www.aplateia.com.br/2026/12/responsabilidade-fiscal-nao-pode-justificar-novo-calote-nos-precatorios/",
+      "source": "Jornal A Plateia",
+      "sourceCanonical": "Jornal A Plateia",
+      "sourceDomain": "aplateia.com.br",
+      "publishedAt": "2026-12-02T03:20:00+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 1,
     "max": 10,
-    "average": 5.29,
-    "knownCount": 17,
-    "unknownCount": 3,
+    "average": 5.19,
+    "knownCount": 16,
+    "unknownCount": 4,
     "buckets": {
       "left": 3,
       "centerLeft": 1,
-      "center": 10,
+      "center": 9,
       "centerRight": 2,
       "right": 1,
-      "unknown": 3
+      "unknown": 4
     }
   },
   "scores": {
