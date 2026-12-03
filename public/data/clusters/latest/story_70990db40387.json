@@ -3,23 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lHb0pqRUVoRmJLNGtBUW9WMGtpZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lHb0pqRUVoRmJLNGtBUW9WMGtpZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-3",
-    "topic-5"
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 12,
+      "home": 4,
+      "topstories": 4,
+      "topic-3": 11,
       "topic-5": 11
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 12,
-    "bestSeedRank": 11,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
+    "bestSeedRank": 4,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Chuva forte provoca alagamentos no Rio de Janeiro",
   "summary": "Choveu forte em diferentes pontos da Região Metropolitana do Rio nesta quarta-feira (2). O temporal provocou alagamentos e causou impactos...",
@@ -34,7 +40,7 @@
   ],
   "imageUrl": "https://s2-g1.glbimg.com/0cnkS8eWGfCNrnrbGy_129Rec6Y=/1878x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/B/tvKSBDSK2fu3gp2OofXg/metro2.jpg",
   "publishedAt": "2026-12-01T16:48:00+00:00",
-  "updatedAt": "2026-12-03T07:31:41.299531+00:00",
+  "updatedAt": "2026-12-03T08:30:04.728196+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -159,7 +165,7 @@
       "sourceCanonical": "Terra",
       "sourceDomain": "terra.com.br",
       "publishedAt": "2026-12-02T07:58:00+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -187,7 +193,7 @@
       "sourceCanonical": "Prefeitura Municipal de Niterói",
       "sourceDomain": "niteroi.rj.gov.br",
       "publishedAt": "2026-12-03T01:49:14+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
