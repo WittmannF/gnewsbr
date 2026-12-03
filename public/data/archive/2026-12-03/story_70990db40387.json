@@ -3,36 +3,30 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lHb0pqRUVoRmJLNGtBUW9WMGtpZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lHb0pqRUVoRmJLNGtBUW9WMGtpZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "home",
     "topic-3",
-    "topic-5",
-    "topstories"
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "home",
-      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
-      "home": 4,
-      "topstories": 4,
-      "topic-3": 11,
-      "topic-5": 11
+      "topic-3": 16,
+      "topic-5": 17
     },
-    "firstSeenSeedPage": "home",
-    "firstSeenRank": 4,
-    "bestSeedRank": 4,
-    "isHomeTop": true,
-    "isTopStoriesTop": true
+    "firstSeenSeedPage": "topic-3",
+    "firstSeenRank": 16,
+    "bestSeedRank": 16,
+    "isHomeTop": false,
+    "isTopStoriesTop": false
   },
   "title": "Chuva forte provoca alagamentos no Rio de Janeiro",
   "summary": "Choveu forte em diferentes pontos da Região Metropolitana do Rio nesta quarta-feira (2). O temporal provocou alagamentos e causou impactos...",
-  "topic": "Chuva · Rio",
+  "topic": "Rio · Chuva",
   "topicKeywords": [
-    "chuva",
     "rio",
+    "chuva",
     "forte",
     "niterói",
     "provoca",
@@ -40,7 +34,7 @@
   ],
   "imageUrl": "https://s2-g1.glbimg.com/0cnkS8eWGfCNrnrbGy_129Rec6Y=/1878x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/B/tvKSBDSK2fu3gp2OofXg/metro2.jpg",
   "publishedAt": "2026-12-01T16:48:00+00:00",
-  "updatedAt": "2026-12-03T08:30:04.728196+00:00",
+  "updatedAt": "2026-12-03T09:29:19.934795+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -185,6 +179,20 @@
       "bucket": "centerRight"
     },
     {
+      "id": "article_4ac6aa5eb60a",
+      "title": "Município do Rio de Janeiro retornou ao Estágio 1 às 5h30 desta quinta-feira (03/12/26)",
+      "description": "O Centro de Operações e Resiliência da Prefeitura do Rio (COR-Rio) informa que o município do Rio de Janeiro retornou ao ESTÁGIO 1 às 05h30...",
+      "url": "https://cor.rio/municipio-do-rio-de-janeiro-retornou-ao-estagio-1-as-5h30-desta-quinta-feira-03-12-26/",
+      "source": "Centro de Operações Rio",
+      "sourceCanonical": "Centro de Operações Rio",
+      "sourceDomain": "cor.rio",
+      "publishedAt": "2026-12-03T08:36:16+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
       "id": "article_2d344a16f52e",
       "title": "Niterói entra em estágio de alerta devido às fortes chuvas e ventos de 63km",
       "description": "Cerca de mil profissionais da Prefeitura de Niterói estão nas ruas nesta quarta-feira (2) para atender às ocorrências provocadas pelas...",
@@ -269,20 +277,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_1d56fc43c708",
-      "title": "Temporal causa grande alagamento no Maracanã, Vila Isabel e Tijuca deixando a região em alerta",
-      "description": "Região está com um núcleo moderado de chuva no entorno do Maciço da Tijuca.",
-      "url": "https://grandetijuca.com.br/noticia/10540/temporal-causa-grande-alagamento-no-maracana-vila-isabel-e-tijuca-deixando-a-regiao-em-alerta.html",
-      "source": "Portal Grande Tijuca",
-      "sourceCanonical": "Portal Grande Tijuca",
-      "sourceDomain": "grandetijuca.com.br",
-      "publishedAt": "2026-12-02T20:43:12+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_e1cfab2f5dad",
       "title": "Chuva forte e ventania intensa deixam rastro de destruição em Niterói",
       "description": "Um dos locais mais atingidos foi a Praça Leoni Ramos, em São Domingos. Outras regiões também sofreram com queda de árvores e falta de luz.",
@@ -291,6 +285,20 @@
       "sourceCanonical": "A Tribuna RJ",
       "sourceDomain": "atribunarj.com.br",
       "publishedAt": "2026-12-03T00:18:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_1d56fc43c708",
+      "title": "Temporal causa grande alagamento no Maracanã, Vila Isabel e Tijuca deixando a região em alerta",
+      "description": "Região está com um núcleo moderado de chuva no entorno do Maciço da Tijuca.",
+      "url": "https://grandetijuca.com.br/noticia/10540/temporal-causa-grande-alagamento-no-maracana-vila-isabel-e-tijuca-deixando-a-regiao-em-alerta.html",
+      "source": "Portal Grande Tijuca",
+      "sourceCanonical": "Portal Grande Tijuca",
+      "sourceDomain": "grandetijuca.com.br",
+      "publishedAt": "2026-12-02T20:43:12+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
@@ -309,35 +317,21 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_6c5bb3793086",
-      "title": "Rio entra no estágio 2 após chuva forte e ventania que afetam trens e metrô",
-      "description": "Chove forte na Tijuca, em Piedade e em Madureira. Moradores de Niterói e São Gonçalo receberam alertas da Defesa Civil pelo celular.",
-      "url": "https://www.tribunadosertao.com.br/rj-em-foco/2026/12/02/1035653-rio-entra-no-estagio-2-apos-chuva-forte-e-ventania-que-afetam-trens-e-metro",
-      "source": "Tribuna do Sertão",
-      "sourceCanonical": "Tribuna do Sertão",
-      "sourceDomain": "tribunadosertao.com.br",
-      "publishedAt": "2026-12-02T23:32:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
     }
   ],
   "spectrum": {
     "min": 4,
     "max": 7,
-    "average": 5.4,
-    "knownCount": 10,
-    "unknownCount": 10,
+    "average": 5.44,
+    "knownCount": 9,
+    "unknownCount": 11,
     "buckets": {
       "left": 0,
       "centerLeft": 1,
-      "center": 7,
+      "center": 6,
       "centerRight": 2,
       "right": 0,
-      "unknown": 10
+      "unknown": 11
     }
   },
   "scores": {
