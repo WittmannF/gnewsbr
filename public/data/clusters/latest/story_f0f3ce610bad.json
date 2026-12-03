@@ -3,18 +3,21 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2l3NEthX0VoRXRLNy1FMk15VmlpZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2l3NEthX0VoRXRLNy1FMk15VmlpZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "topic-3",
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "topic-3",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 55
+      "topic-3": 39,
+      "topic-5": 47
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 55,
-    "bestSeedRank": 55,
+    "firstSeenRank": 39,
+    "bestSeedRank": 39,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -25,15 +28,15 @@
     "funcionário",
     "rendido",
     "morto",
+    "assalto",
     "assaltante",
-    "tiros",
     "durante"
   ],
   "imageUrl": "https://s2-g1.glbimg.com/ZCgTKBHb8PMT8BCCVLzapMaAH5M=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/L/tXjAYVTlG97PBAuj48Rw/fotojet-2026-12-03t100241.840.jpg",
   "publishedAt": "2026-12-03T13:09:11+00:00",
-  "updatedAt": "2026-12-03T21:25:29.315530+00:00",
-  "sourceCount": 5,
-  "articleCount": 5,
+  "updatedAt": "2026-12-03T23:25:27.860975+00:00",
+  "sourceCount": 7,
+  "articleCount": 8,
   "articles": [
     {
       "id": "article_f2a624a459ed",
@@ -46,6 +49,20 @@
       "publishedAt": "2026-12-03T13:09:11+00:00",
       "postedLabel": "hoje",
       "imageUrl": "https://s2-g1.glbimg.com/ZCgTKBHb8PMT8BCCVLzapMaAH5M=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/L/tXjAYVTlG97PBAuj48Rw/fotojet-2026-12-03t100241.840.jpg",
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_615c1a6e803a",
+      "title": "Vídeo mostra PM atirando em vítima de assalto na Zona Norte de SP; funcionário morreu",
+      "description": "Sargento disparou sete vezes e atingiu o criminoso e o trabalhador, que morreu no local; policial disse que confundiu a vítima com um homem...",
+      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/03/video-mostra-pm-atirando-em-vitima-de-assalto-na-zona-norte-de-sp-funcionario-morreu.ghtml",
+      "source": "G1",
+      "sourceCanonical": "G1",
+      "sourceDomain": "g1.globo.com",
+      "publishedAt": "2026-12-03T22:25:45+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://s2-g1.glbimg.com/p9S6bKODLU5n3B25kFWco8EumjQ=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s02.video.glbimg.com/deo/vi/21/43/15304321",
       "spectrumScore": 5,
       "bucket": "center"
     },
@@ -72,7 +89,7 @@
       "sourceCanonical": "CNN Brasil",
       "sourceDomain": "cnnbrasil.com.br",
       "publishedAt": "2026-12-03T18:58:45+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/WhatsApp-Image-2026-12-03-at-15.47.11.jpeg?w=1200&h=630&crop=1",
       "spectrumScore": 5,
       "bucket": "center"
@@ -86,8 +103,8 @@
       "sourceCanonical": "tmc.com.br",
       "sourceDomain": "tmc.com.br",
       "publishedAt": "2026-12-03T20:49:51+00:00",
-      "postedLabel": "35 minutos atrás",
-      "imageUrl": "https://tmc.com.br/wp-content/uploads/2026/12/sargento-pm-mata-funcionario-assalto-zona-norte-sp.png.webp",
+      "postedLabel": "2 horas atrás",
+      "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
     },
@@ -104,30 +121,59 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_cd3998f0878f",
+      "title": "PM atira e mata funcionário de confecção que era rendido por assaltante.",
+      "description": "Policial não foi preso. Delegada considerou que o PM agiu sob \"legítima defesa putativa\", quando alguém reage acreditando estar sob ameaça.",
+      "url": "https://www.metropoles.com/sao-paulo/pm-atira-e-mata-funcionario-de-confeccao-que-era-rendido-por-assaltante",
+      "source": "Metrópoles",
+      "sourceCanonical": "Metrópoles",
+      "sourceDomain": "metropoles.com",
+      "publishedAt": "2026-12-03T23:02:00+00:00",
+      "postedLabel": "23 minutos atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_9d60173a29dd",
+      "title": "Vídeo: Homem rendido durante assalto é morto por policial militar em SP",
+      "description": "Imagens de câmeras de segurança registraram a ocorrência; vítima, de 51 anos, foi baleada por um sargento da Polícia Militar na zona norte...",
+      "url": "https://www.romanews.com.br/brasil/video-homem-rendido-durante-assalto-e-morto-por-policial-militar-em-sp-1226",
+      "source": "Portal Roma News",
+      "sourceCanonical": "Portal Roma News",
+      "sourceDomain": "romanews.com.br",
+      "publishedAt": "2026-12-03T22:45:33+00:00",
+      "postedLabel": "39 minutos atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 5,
     "max": 7,
-    "average": 5.67,
-    "knownCount": 3,
-    "unknownCount": 2,
+    "average": 5.4,
+    "knownCount": 5,
+    "unknownCount": 3,
     "buckets": {
       "left": 0,
       "centerLeft": 0,
-      "center": 2,
+      "center": 4,
       "centerRight": 1,
       "right": 0,
-      "unknown": 2
+      "unknown": 3
     }
   },
   "scores": {
     "coverageDiversity": 40,
     "spectrumBalance": 38,
     "headlineDivergence": 76,
-    "confidence": 64
+    "confidence": 76
   },
   "flags": [
+    "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ]
 }
