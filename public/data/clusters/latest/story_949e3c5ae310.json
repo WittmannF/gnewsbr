@@ -13,7 +13,7 @@
     ],
     "seedRanks": {
       "topic-3": 19,
-      "topic-5": 21
+      "topic-5": 25
     },
     "firstSeenSeedPage": "topic-3",
     "firstSeenRank": 19,
@@ -34,7 +34,7 @@
   ],
   "imageUrl": "https://s2-g1.glbimg.com/A1V62zuRP3J1o-ehTLkn37mS4B8=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2018/d/3/CdsUGrSqOyvfWFwIykXA/frame-00-13-59.940.jpg",
   "publishedAt": "2026-12-02T01:15:00+00:00",
-  "updatedAt": "2026-12-03T13:27:44.847560+00:00",
+  "updatedAt": "2026-12-03T14:29:05.388548+00:00",
   "sourceCount": 18,
   "articleCount": 20,
   "articles": [
@@ -67,20 +67,6 @@
       "bucket": "centerLeft"
     },
     {
-      "id": "article_3178393abbdd",
-      "title": "Paraná esclarece 87% dos homicídios, quase o dobro da média nacional",
-      "description": "Do total de homicídios registrados no Paraná em 2024, 87% foram esclarecidos. O percentual é o maior entre os cinco estados mais populosos...",
-      "url": "https://www.gazetadopovo.com.br/parana/parana-esclarece-87-dos-homicidios-quase-o-dobro-da-media-nacional/",
-      "source": "Gazeta do Povo",
-      "sourceCanonical": "Gazeta do Povo",
-      "sourceDomain": "gazetadopovo.com.br",
-      "publishedAt": "2026-12-03T12:08:00+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": "https://media.gazetadopovo.com.br/2026/12/03090815/homicidios-parana-2134x1200-1.jpg",
-      "spectrumScore": 8,
-      "bucket": "centerRight"
-    },
-    {
       "id": "article_a241aadd1252",
       "title": "RJ tem apenas 29% dos homicídios dolosos esclarecidos em 2024, aponta levantamento",
       "description": "RJ tem apenas 29% dos homicídios dolosos esclarecidos em 2024, aponta levantamento. Expandir ou colapsar descrição. RJ tem apenas 29% dos...",
@@ -107,6 +93,20 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_266fb1a42645",
+      "title": "Sob Tarcísio, SP registra pior taxa de esclarecimento de assassinatos",
+      "description": "Índice caiu pela metade nos dois primeiros anos da gestão; TCE-SP identificou aumento da defasagem em seis carreiras de investigação e...",
+      "url": "https://iclnoticias.com.br/tarcisio-pior-taxa-esclarecimento-assassinatos/",
+      "source": "ICL Notícias",
+      "sourceCanonical": "ICL Notícias",
+      "sourceDomain": "iclnoticias.com.br",
+      "publishedAt": "2026-12-03T01:00:23+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": "https://iclnoticias.com.br/app/uploads/2026/12/173153783967352baf3109e_1731537839_3x2_xl.webp",
+      "spectrumScore": 2,
+      "bucket": "left"
     },
     {
       "id": "article_1d015980bc82",
@@ -179,6 +179,20 @@
       "bucket": "unknown"
     },
     {
+      "id": "article_d83cf87c15bf",
+      "title": "Paraná esclarece mais homicídios que Canadá, EUA e maioria dos estados brasileiros",
+      "description": "O Paraná teve 87% dos homicídios registrados em 2024 esclarecidos, segundo a nona edição da pesquisa Onde Mora a Impunidade?, do Instituto...",
+      "url": "https://www.tribunapr.com.br/noticias/parana/parana-esclarece-mais-homicidios-que-canada-eua-maioria-dos-estados-brasileiros/",
+      "source": "Tribuna do Paraná",
+      "sourceCanonical": "Tribuna do Paraná",
+      "sourceDomain": "tribunapr.com.br",
+      "publishedAt": "2026-12-02T22:46:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
       "id": "article_85c8e786b27a",
       "title": "São Paulo esclarece só 20% dos homicídios e tem pior índice entre 19 estados",
       "description": "São Paulo registrou o pior desempenho entre 19 unidades da federação na investigação de homicídios, segundo a nona edição do levantamento...",
@@ -191,20 +205,6 @@
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
-    },
-    {
-      "id": "article_266fb1a42645",
-      "title": "Sob Tarcísio, SP registra pior taxa de esclarecimento de assassinatos",
-      "description": "Índice caiu pela metade nos dois primeiros anos da gestão; TCE-SP identificou aumento da defasagem em seis carreiras de investigação e...",
-      "url": "https://iclnoticias.com.br/tarcisio-pior-taxa-esclarecimento-assassinatos/",
-      "source": "ICL Notícias",
-      "sourceCanonical": "ICL Notícias",
-      "sourceDomain": "iclnoticias.com.br",
-      "publishedAt": "2026-12-03T01:00:23+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
     },
     {
       "id": "article_ff508766c3b8",
@@ -285,7 +285,7 @@
       "sourceCanonical": "Jornal Correio",
       "sourceDomain": "correio24horas.com.br",
       "publishedAt": "2026-12-03T08:00:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -321,23 +321,23 @@
   ],
   "spectrum": {
     "min": 2,
-    "max": 8,
-    "average": 5,
-    "knownCount": 14,
-    "unknownCount": 6,
+    "max": 7,
+    "average": 4.77,
+    "knownCount": 13,
+    "unknownCount": 7,
     "buckets": {
       "left": 2,
       "centerLeft": 3,
       "center": 6,
-      "centerRight": 3,
+      "centerRight": 2,
       "right": 0,
-      "unknown": 6
+      "unknown": 7
     }
   },
   "scores": {
     "coverageDiversity": 80,
-    "spectrumBalance": 99,
-    "headlineDivergence": 88,
+    "spectrumBalance": 88,
+    "headlineDivergence": 85,
     "confidence": 95
   },
   "flags": [
