@@ -3,20 +3,26 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lheVl1NUVoRkxvU0pRM2hHdkx5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lheVl1NUVoRkxvU0pRM2hHdkx5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-5"
+    "home",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-5"
     ],
     "seedRanks": {
+      "home": 1,
+      "topstories": 1,
       "topic-5": 1
     },
-    "firstSeenSeedPage": "topic-5",
+    "firstSeenSeedPage": "home",
     "firstSeenRank": 1,
     "bestSeedRank": 1,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Lula descarta limitar previdência, BPC e pisos de saúde e educação na PEC do ajuste",
   "summary": "A elaboração do pacote foi marcada por divergências entre os ministérios da Fazenda e do Planejamento e Orçamento quanto à profundidade do...",
@@ -31,7 +37,7 @@
   ],
   "imageUrl": "https://s2-valor.glbimg.com/8IhYbnxY4z0zUFqO_JXqI_SGF2w=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2024/S/j/efoVL5TvS8wP4yqHJYGQ/money-256301-1920.jpeg",
   "publishedAt": "2026-12-03T00:03:00+00:00",
-  "updatedAt": "2026-12-04T05:28:22.452744+00:00",
+  "updatedAt": "2026-12-04T06:27:42.063665+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -106,6 +112,20 @@
       "bucket": "unknown"
     },
     {
+      "id": "article_36cfd9290a47",
+      "title": "Novo pacote fiscal pode atingir emendas e incentivos tributários",
+      "description": "O novo pacote de medidas fiscais preparado pelo governo Lula poderá atingir emendas parlamentares, precatórios e incentivos tributários. Em...",
+      "url": "https://veja.abril.com.br/economia/novo-pacote-fiscal-pode-atingir-emendas-e-incentivos-tributarios/",
+      "source": "VEJA",
+      "sourceCanonical": "VEJA",
+      "sourceDomain": "veja.abril.com.br",
+      "publishedAt": "2026-12-03T23:40:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
       "id": "article_f6e4f4ff6eae",
       "title": "Ajuste fiscal: Governo prepara mecanismos em PEC para cortar gastos e mira impacto de até R$ 80 bi",
       "description": "Proposta atende a uma das principais reivindicações do mercado financeiro, que cobra medidas capazes de conter avanço das despesas...",
@@ -132,20 +152,6 @@
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
-    },
-    {
-      "id": "article_36cfd9290a47",
-      "title": "Novo pacote fiscal pode atingir emendas e incentivos tributários",
-      "description": "O novo pacote de medidas fiscais preparado pelo governo Lula poderá atingir emendas parlamentares, precatórios e incentivos tributários. Em...",
-      "url": "https://veja.abril.com.br/economia/novo-pacote-fiscal-pode-atingir-emendas-e-incentivos-tributarios/",
-      "source": "VEJA",
-      "sourceCanonical": "VEJA",
-      "sourceDomain": "veja.abril.com.br",
-      "publishedAt": "2026-12-03T23:40:00+00:00",
-      "postedLabel": "5 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
     },
     {
       "id": "article_7756ddbc7919",
@@ -190,20 +196,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_13defcef48c1",
-      "title": "Dólar tem alta firme após notícia sobre recuo em discussões de gastos de saúde e educação",
-      "description": "Por Fabricio de Castro SÃO PAULO, 3 Dez (Reuters) - O dólar acelerou os ganhos nesta tarde de quinta-feira e fechou a sessão próximo dos R$5...",
-      "url": "https://www.noticiasagricolas.com.br/noticias/soja/432466-dolar-tem-alta-firme-apos-noticia-sobre-recuo-em-discussoes-de-gastos-de-saude-e-educacao.html",
-      "source": "Notícias Agrícolas",
-      "sourceCanonical": "Notícias Agrícolas",
-      "sourceDomain": "noticiasagricolas.com.br",
-      "publishedAt": "2026-12-03T20:33:46+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
-    },
-    {
       "id": "article_98e43b4427e0",
       "title": "Governo planeja ajuste de R$ 80 bilhões enquanto PT propõe pacote alternativo de gastos",
       "description": "Governo prepara novo ajuste fiscal de R$ 80 bilhões enquanto ala do PT defende plano para aumentar gastos e investimentos públicos.",
@@ -212,7 +204,7 @@
       "sourceCanonical": "Gazeta do Povo",
       "sourceDomain": "gazetadopovo.com.br",
       "publishedAt": "2026-12-04T00:06:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 8,
       "bucket": "centerRight"
@@ -232,6 +224,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_13defcef48c1",
+      "title": "Dólar tem alta firme após notícia sobre recuo em discussões de gastos de saúde e educação",
+      "description": "Por Fabricio de Castro SÃO PAULO, 3 Dez (Reuters) - O dólar acelerou os ganhos nesta tarde de quinta-feira e fechou a sessão próximo dos R$5...",
+      "url": "https://www.noticiasagricolas.com.br/noticias/soja/432466-dolar-tem-alta-firme-apos-noticia-sobre-recuo-em-discussoes-de-gastos-de-saude-e-educacao.html",
+      "source": "Notícias Agrícolas",
+      "sourceCanonical": "Notícias Agrícolas",
+      "sourceDomain": "noticiasagricolas.com.br",
+      "publishedAt": "2026-12-03T20:33:46+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
       "id": "article_802fd3a8f8c6",
       "title": "Lula barra cortes na saúde e educação e fecha novo pacote de gastos",
       "description": "O governo federal deve enviar ao Congresso Nacional, na próxima segunda-feira (7), a segunda parte do plano para equilibrar as contas...",
@@ -240,7 +246,7 @@
       "sourceCanonical": "Band",
       "sourceDomain": "band.com.br",
       "publishedAt": "2026-12-04T00:12:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
