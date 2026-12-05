@@ -10,11 +10,11 @@
       "topic-7"
     ],
     "seedRanks": {
-      "topic-7": 51
+      "topic-7": 48
     },
     "firstSeenSeedPage": "topic-7",
-    "firstSeenRank": 51,
-    "bestSeedRank": 51,
+    "firstSeenRank": 48,
+    "bestSeedRank": 48,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -25,14 +25,14 @@
     "salvador",
     "julgamento",
     "gangue",
-    "acusados",
     "barrio",
-    "membros"
+    "membros",
+    "acusados"
   ],
   "imageUrl": "https://s2-g1.glbimg.com/sgYi7Q6cvC7Gd1hiEPLuJCQ-1y0=/5000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/5/FeRm7qS0mfDBzTX9aH7w/2026-12-01t202305z-162295-rc23zoaf5zjb-rtrmadp-3-el-salvador-crime.jpg",
   "publishedAt": "2026-12-01T20:09:57+00:00",
-  "updatedAt": "2026-12-05T18:35:45.443891+00:00",
-  "sourceCount": 16,
+  "updatedAt": "2026-12-05T19:27:42.668073+00:00",
+  "sourceCount": 18,
   "articleCount": 20,
   "articles": [
     {
@@ -260,6 +260,34 @@
       "bucket": "center"
     },
     {
+      "id": "article_9c1b1c18c3b8",
+      "title": "El Salvador faz julgamento coletivo de chefes e 500 membros da gangue Barrio 18",
+      "description": "Integrantes da gangue Barrio 18 observam audiência judicial realizada por videoconferência no Centro de Confinamento do Terrorismo (CECOT),...",
+      "url": "https://www.otempo.com.br/mundo/2026/12/1/el-salvador-faz-julgamento-coletivo-de-chefes-e-500-membros-da-gangue-barrio-18",
+      "source": "O Tempo",
+      "sourceCanonical": "O Tempo",
+      "sourceDomain": "otempo.com.br",
+      "publishedAt": "2026-12-01T20:58:57+00:00",
+      "postedLabel": "3 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_aa4b87b9810a",
+      "title": "El Salvador inicia julgamento de 564 suspeitos de integrar facção criminosa",
+      "description": "Um tribunal de El Salvador iniciou o julgamento coletivo de 564 pessoas apontadas como integrantes da Barrio 18, uma das principais facções...",
+      "url": "https://www.band.com.br/internacional/el-salvador-inicia-julgamento-de-564-suspeitos-de-integrar-faccao-criminosa",
+      "source": "Band",
+      "sourceCanonical": "Band",
+      "sourceDomain": "band.com.br",
+      "publishedAt": "2026-12-03T15:30:42+00:00",
+      "postedLabel": "2 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
       "id": "article_601cae23fe41",
       "title": "El Salvador inicia julgamento de 563 membros de gangue",
       "description": "Nesta terça-feira (1º), a Justiça de El Salvador deu início a um julgamento coletivo contra chefes e membros da gangue Barrio 18. O...",
@@ -286,49 +314,21 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_a12f080a54c8",
-      "title": "Julgamento coletivo em El Salvador: promotoria pede prisão perpétua de 564 réus",
-      "description": "A Justiça de El Salvador iniciou, nesta terça-feira (1º), um julgamento coletivo contra os supostos chefes e cerca de 500 outros membros da...",
-      "url": "https://g1.globo.com/hora1/video/julgamento-coletivo-em-el-salvador-promotoria-pede-prisao-perpetua-de-564-reus-15299392.ghtml",
-      "source": "G1",
-      "sourceCanonical": "G1",
-      "sourceDomain": "g1.globo.com",
-      "publishedAt": "2026-12-02T09:40:37+00:00",
-      "postedLabel": "3 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_d2f6bf928777",
-      "title": "El Salvador faz julgamento em massa de mais de 500 acusados de participar de gangues",
-      "description": "Julgamento começou na terça-feira (1º) e contou com presença de imprensa no salão da megaprisão Cecot (Centro de Confinamento do Terrorismo)...",
-      "url": "https://g1.globo.com/mundo/video/el-salvador-faz-julgamento-em-massa-de-mais-de-500-acusados-de-participar-de-gangues-15299484.ghtml",
-      "source": "G1",
-      "sourceCanonical": "G1",
-      "sourceDomain": "g1.globo.com",
-      "publishedAt": "2026-12-02T11:13:32+00:00",
-      "postedLabel": "3 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
     }
   ],
   "spectrum": {
     "min": 4,
     "max": 9,
-    "average": 5.8,
-    "knownCount": 15,
-    "unknownCount": 5,
+    "average": 5.86,
+    "knownCount": 14,
+    "unknownCount": 6,
     "buckets": {
       "left": 0,
       "centerLeft": 2,
-      "center": 9,
+      "center": 8,
       "centerRight": 2,
       "right": 2,
-      "unknown": 5
+      "unknown": 6
     }
   },
   "scores": {
@@ -340,6 +340,7 @@
   "flags": [
     "Alta cobertura",
     "Ampla diversidade editorial",
+    "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ]
 }
