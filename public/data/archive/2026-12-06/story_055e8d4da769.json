@@ -26,12 +26,12 @@
     "riscos",
     "mi6",
     "chefe",
-    "inteligência",
-    "reino"
+    "reino",
+    "unido"
   ],
   "imageUrl": "https://www.estadao.com.br/resizer/v2/7PLDKCI7P5FELGE5XPRMBSTNWI.jpg?quality=80&auth=3e7f0820ea526636f43d20b439f1ca811f38049d04919a2e65d4096ae8adf808&width=1200&height=630&smart=true",
   "publishedAt": "2026-11-30T15:54:05+00:00",
-  "updatedAt": "2026-12-06T19:29:55.144196+00:00",
+  "updatedAt": "2026-12-06T20:34:00.592836+00:00",
   "sourceCount": 19,
   "articleCount": 20,
   "articles": [
@@ -106,6 +106,20 @@
       "bucket": "unknown"
     },
     {
+      "id": "article_84e70dce0960",
+      "title": "Chefe do MI6 alerta para riscos da IA e defende regras mundiais",
+      "description": "A chefe dos serviços de informações externas britânicos (MI6), Blaise Metreweli, alertou hoje para o \"perigo real\" da inteligência...",
+      "url": "https://www.rtp.pt/noticias/mundo/chefe-do-mi6-alerta-para-riscos-da-ia-e-defende-regras-mundiais_n1783566",
+      "source": "RTP",
+      "sourceCanonical": "RTP",
+      "sourceDomain": "rtp.pt",
+      "publishedAt": "2026-12-05T14:07:26+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
       "id": "article_c00c37b56eae",
       "title": "IA acelera ciberataques no mundo, e BC acha falhas em bancos no Brasil",
       "description": "IA acelera ciberataques no mundo, e BC acha falhas em bancos no Brasil. MI6 alerta para risco global da IA no mesmo mês em que o Banco...",
@@ -142,7 +156,7 @@
       "sourceCanonical": "Jornal Impresso Brasil",
       "sourceDomain": "jornalimpressobrasil.com.br",
       "publishedAt": "2026-12-06T14:48:15+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -190,20 +204,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_5a81a087df46",
-      "title": "Chefe do MI6 alerta para riscos “potencialmente catastróficos” da IA | Inteligência artificial",
-      "description": "Directora dos serviços secretos britânicos diz que a inteligência artificial pode acelerar guerras e provocar ataques a infra-estruturas...",
-      "url": "https://www.publico.pt/2026/12/05/mundo/noticia/chefe-mi6-alerta-riscos-potencialmente-catastroficos-ia-2197347",
-      "source": "Público",
-      "sourceCanonical": "Público",
-      "sourceDomain": "publico.pt",
-      "publishedAt": "2026-12-05T13:14:47+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 3,
-      "bucket": "centerLeft"
-    },
-    {
       "id": "article_bf026a3de5db",
       "title": "Serviço secreto britânico MI6 alerta para os perigos da IA",
       "description": "Blaise Metreweli, chefe do departamento, ressaltou que a ferramenta acelerou os conflitos que envolvem a Rússia.",
@@ -240,20 +240,6 @@
       "sourceCanonical": "Brave New Coin",
       "sourceDomain": "bravenewcoin.com",
       "publishedAt": "2026-12-05T19:45:11+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_8b8197cce842",
-      "title": "Chefe do MI6 fala em riscos catastróficos da IA",
-      "description": "Segundo o TecMundo, chefe do MI6 diz que os perigos da IA são reais e alerta para possíveis ataques a infraestruturas críticas e à...",
-      "url": "https://www.spacemoney.com.br/tecnologia/mi6-riscos-inteligencia-artificial/",
-      "source": "SpaceMoney",
-      "sourceCanonical": "SpaceMoney",
-      "sourceDomain": "spacemoney.com.br",
-      "publishedAt": "2026-12-05T15:44:00+00:00",
       "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": null,
@@ -272,6 +258,20 @@
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_8b8197cce842",
+      "title": "Chefe do MI6 fala em riscos catastróficos da IA",
+      "description": "Segundo o TecMundo, chefe do MI6 diz que os perigos da IA são reais e alerta para possíveis ataques a infraestruturas críticas e à...",
+      "url": "https://www.spacemoney.com.br/tecnologia/mi6-riscos-inteligencia-artificial/",
+      "source": "SpaceMoney",
+      "sourceCanonical": "SpaceMoney",
+      "sourceDomain": "spacemoney.com.br",
+      "publishedAt": "2026-12-05T15:44:00+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_a3b942ea619b",
@@ -317,29 +317,28 @@
     }
   ],
   "spectrum": {
-    "min": 3,
+    "min": 5,
     "max": 9,
-    "average": 5.64,
-    "knownCount": 11,
-    "unknownCount": 9,
+    "average": 5.9,
+    "knownCount": 10,
+    "unknownCount": 10,
     "buckets": {
       "left": 0,
-      "centerLeft": 1,
+      "centerLeft": 0,
       "center": 8,
       "centerRight": 1,
       "right": 1,
-      "unknown": 9
+      "unknown": 10
     }
   },
   "scores": {
-    "coverageDiversity": 80,
-    "spectrumBalance": 99,
-    "headlineDivergence": 88,
+    "coverageDiversity": 60,
+    "spectrumBalance": 68,
+    "headlineDivergence": 82,
     "confidence": 95
   },
   "flags": [
     "Alta cobertura",
-    "Ampla diversidade editorial",
     "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ]
