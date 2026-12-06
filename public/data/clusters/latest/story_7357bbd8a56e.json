@@ -3,23 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lheVl1NUVoRzkzbHRBSm5LbW9pZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lheVl1NUVoRzkzbHRBSm5LbW9pZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-3",
-    "topic-5"
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
+      "home": 4,
+      "topstories": 4,
       "topic-3": 2,
       "topic-5": 6
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 2,
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
     "bestSeedRank": 2,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Lula bate o martelo sobre PEC com foco em gatilhos de contenção de despesas associados à alta da dívida pública",
   "summary": "Proposta terá outras medidas de controle de gastos; Planalto barrou mudanças em Previdência, BPC, salário mínimo e pisos de saúde e...",
@@ -28,13 +34,13 @@
     "fiscal",
     "lula",
     "ajuste",
-    "pacote",
     "deve",
+    "pacote",
     "pec"
   ],
   "imageUrl": "https://s2-valor.glbimg.com/zw4EENglV1B_PYn0-xJXKBUe9-E=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/U/l/PkVqUKRRS5OjKljfaUqw/foto07pol-101-lula-a10.jpg",
   "publishedAt": "2026-12-03T19:20:07+00:00",
-  "updatedAt": "2026-12-06T05:19:48.491245+00:00",
+  "updatedAt": "2026-12-06T06:26:02.560015+00:00",
   "sourceCount": 18,
   "articleCount": 20,
   "articles": [
@@ -53,6 +59,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_f3fc77e52223",
+      "title": "Governo prepara nova etapa do ajuste fiscal com corte de emendas",
+      "description": "Proposta deve começar a tramitar no Senado na segunda-feira (7) e prevê redução de emendas parlamentares e mecanismos de contenção de...",
+      "url": "https://www.cnnbrasil.com.br/economia/money/governo-prepara-nova-etapa-do-ajuste-fiscal-com-corte-de-emendas/",
+      "source": "CNN Brasil",
+      "sourceCanonical": "CNN Brasil",
+      "sourceDomain": "cnnbrasil.com.br",
+      "publishedAt": "2026-12-06T01:24:05+00:00",
+      "postedLabel": "5 horas atrás",
+      "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/LULA-e1793037197887.jpg?w=1200&h=630&crop=1",
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_5336462a9bd4",
       "title": "Camilo Santana vai relatar nova PEC do ajuste fiscal no Senado",
       "description": "O senador Camilo Santana (PT-CE), escolhido pelo presidente Lula (PT) para assumir o Ministério da Casa Civil em 2027, segundo apurou UOL,...",
@@ -67,32 +87,18 @@
       "bucket": "center"
     },
     {
-      "id": "article_f3fc77e52223",
-      "title": "Governo prepara nova etapa do ajuste fiscal com corte de emendas",
-      "description": "Proposta deve começar a tramitar no Senado na segunda-feira (7) e prevê redução de emendas parlamentares e mecanismos de contenção de...",
-      "url": "https://www.cnnbrasil.com.br/economia/money/governo-prepara-nova-etapa-do-ajuste-fiscal-com-corte-de-emendas/",
-      "source": "CNN Brasil",
-      "sourceCanonical": "CNN Brasil",
-      "sourceDomain": "cnnbrasil.com.br",
-      "publishedAt": "2026-12-06T01:24:05+00:00",
-      "postedLabel": "3 horas atrás",
-      "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/LULA-e1793037197887.jpg?w=1200&h=630&crop=1",
+      "id": "article_d77af8c7f33c",
+      "title": "Novo ajuste fiscal deve ser enviado ao Congresso na próxima semana",
+      "description": "O governo federal deve enviar na próxima semana, ao Congresso Nacional, um novo pacote de medidas de ajuste fiscal. A expectativa da equipe...",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/novo-ajuste-fiscal-deve-ser-enviado-ao-congresso-na-proxima-semana",
+      "source": "Agência Brasil",
+      "sourceCanonical": "Agência Brasil",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "publishedAt": "2026-12-04T17:21:00+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": "https://imagens.ebc.com.br/zLTXb0ZO31Oqa4gXtVl9ABubLzQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/22/dji_20260621150420_0090_d.jpg?itok=nkdGMyhi",
       "spectrumScore": 5,
       "bucket": "center"
-    },
-    {
-      "id": "article_46b30dab69d4",
-      "title": "Novo pacote de medidas fiscais de Lula prevê ajuste de R$ 70 bilhões",
-      "description": "Medidas incluem até R$ 50 bilhões em cortes de gastos e outros R$ 20 bilhões em propostas de aumento de receitas, segundo uma autoridade com...",
-      "url": "https://www.bloomberglinea.com.br/brasil/novo-pacote-de-medidas-fiscais-de-lula-preve-ajuste-de-r-70-bilhoes/",
-      "source": "Bloomberg Línea Brasil",
-      "sourceCanonical": "Bloomberg Línea Brasil",
-      "sourceDomain": "bloomberglinea.com.br",
-      "publishedAt": "2026-12-03T21:47:44+00:00",
-      "postedLabel": "2 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     },
     {
       "id": "article_57e6605184dd",
@@ -104,7 +110,7 @@
       "sourceDomain": "metropoles.com",
       "publishedAt": "2026-12-05T09:00:00+00:00",
       "postedLabel": "hoje",
-      "imageUrl": "https://i.metroimg.com/r8Oq2b5PPuN6vHya6JCsU6EDiySHosyu01QZX331KeE/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/07/question-mark-2123967_1920.jpg",
+      "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
     },
@@ -145,24 +151,10 @@
       "sourceCanonical": "Estadão",
       "sourceDomain": "estadao.com.br",
       "publishedAt": "2026-12-05T06:02:00+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
-    },
-    {
-      "id": "article_82907f2b75f5",
-      "title": "Ajuste fiscal afetará emendas, diz deputado Mauro Benevides",
-      "description": "Parlamentar foi relator do primeiro pacote para tentar equilibrar as contas públicas, aprovado pelo governo junto ao Congresso em novembro.",
-      "url": "https://sbtnews.sbt.com.br/noticia/politica/ajuste-fiscal-afetara-emendas-diz-deputado-mauro-benevides",
-      "source": "SBT News",
-      "sourceCanonical": "SBT",
-      "sourceDomain": "sbtnews.sbt.com.br",
-      "publishedAt": "2026-12-04T20:53:35+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
     },
     {
       "id": "article_592bd54ec68e",
@@ -201,7 +193,63 @@
       "sourceCanonical": "Metrópoles",
       "sourceDomain": "metropoles.com",
       "publishedAt": "2026-12-06T00:37:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_82907f2b75f5",
+      "title": "Ajuste fiscal afetará emendas, diz deputado Mauro Benevides",
+      "description": "Parlamentar foi relator do primeiro pacote para tentar equilibrar as contas públicas, aprovado pelo governo junto ao Congresso em novembro.",
+      "url": "https://sbtnews.sbt.com.br/noticia/politica/ajuste-fiscal-afetara-emendas-diz-deputado-mauro-benevides",
+      "source": "SBT News",
+      "sourceCanonical": "SBT",
+      "sourceDomain": "sbtnews.sbt.com.br",
+      "publishedAt": "2026-12-04T20:53:35+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": 6,
+      "bucket": "center"
+    },
+    {
+      "id": "article_46b30dab69d4",
+      "title": "Novo pacote de medidas fiscais de Lula prevê ajuste de R$ 70 bilhões",
+      "description": "Medidas incluem até R$ 50 bilhões em cortes de gastos e outros R$ 20 bilhões em propostas de aumento de receitas, segundo uma autoridade com...",
+      "url": "https://www.bloomberglinea.com.br/brasil/novo-pacote-de-medidas-fiscais-de-lula-preve-ajuste-de-r-70-bilhoes/",
+      "source": "Bloomberg Línea Brasil",
+      "sourceCanonical": "Bloomberg Línea Brasil",
+      "sourceDomain": "bloomberglinea.com.br",
+      "publishedAt": "2026-12-03T21:47:44+00:00",
+      "postedLabel": "2 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_5e03d74bd3fb",
+      "title": "Lula barra cortes em áreas sociais e deve apresentar novo pacote fiscal nesta sexta",
+      "description": "O presidente descartou alterações nos pisos da saúde e da educação, no salário mínimo e em benefícios sociais.",
+      "url": "https://www.cartacapital.com.br/politica/lula-barra-cortes-em-areas-sociais-e-deve-apresentar-novo-pacote-fiscal-nesta-sexta/",
+      "source": "CartaCapital",
+      "sourceCanonical": "CartaCapital",
+      "sourceDomain": "cartacapital.com.br",
+      "publishedAt": "2026-12-04T11:18:00+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": 2,
+      "bucket": "left"
+    },
+    {
+      "id": "article_a64b94a43b24",
+      "title": "Nova etapa do ajuste fiscal do governo Lula deve chegar ao Congresso na próxima semana; saiba o que pode ser incluído",
+      "description": "Definição das medidas depende de aval do presidente, que está no Uruguai; precatórios e emendas parlamentares podem entrar no palno.",
+      "url": "https://gauchazh.clicrbs.com.br/economia/noticia/2026/12/nova-etapa-do-ajuste-fiscal-do-governo-lula-deve-chegar-ao-congresso-na-proxima-semana-saiba-o-que-pode-ser-incluido-cmx9kikve01yh0164rcxl3pne.html",
+      "source": "GZH",
+      "sourceCanonical": "GZH",
+      "sourceDomain": "gauchazh.clicrbs.com.br",
+      "publishedAt": "2026-12-05T08:50:21+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -219,48 +267,6 @@
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
-    },
-    {
-      "id": "article_d77af8c7f33c",
-      "title": "Novo ajuste fiscal deve ser enviado ao Congresso na próxima semana",
-      "description": "O governo federal deve enviar na próxima semana, ao Congresso Nacional, um novo pacote de medidas de ajuste fiscal. A expectativa da equipe...",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/novo-ajuste-fiscal-deve-ser-enviado-ao-congresso-na-proxima-semana",
-      "source": "Agência Brasil",
-      "sourceCanonical": "Agência Brasil",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "publishedAt": "2026-12-04T17:21:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_a64b94a43b24",
-      "title": "Nova etapa do ajuste fiscal do governo Lula deve chegar ao Congresso na próxima semana; saiba o que pode ser incluído",
-      "description": "Definição das medidas depende de aval do presidente, que está no Uruguai; precatórios e emendas parlamentares podem entrar no palno.",
-      "url": "https://gauchazh.clicrbs.com.br/economia/noticia/2026/12/nova-etapa-do-ajuste-fiscal-do-governo-lula-deve-chegar-ao-congresso-na-proxima-semana-saiba-o-que-pode-ser-incluido-cmx9kikve01yh0164rcxl3pne.html",
-      "source": "GZH",
-      "sourceCanonical": "GZH",
-      "sourceDomain": "gauchazh.clicrbs.com.br",
-      "publishedAt": "2026-12-05T08:50:21+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_5e03d74bd3fb",
-      "title": "Lula barra cortes em áreas sociais e deve apresentar novo pacote fiscal nesta sexta",
-      "description": "O presidente descartou alterações nos pisos da saúde e da educação, no salário mínimo e em benefícios sociais.",
-      "url": "https://www.cartacapital.com.br/politica/lula-barra-cortes-em-areas-sociais-e-deve-apresentar-novo-pacote-fiscal-nesta-sexta/",
-      "source": "CartaCapital",
-      "sourceCanonical": "CartaCapital",
-      "sourceDomain": "cartacapital.com.br",
-      "publishedAt": "2026-12-04T11:18:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
     },
     {
       "id": "article_36cfd9290a47",
@@ -291,20 +297,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_4864bac921d6",
-      "title": "Lula define PEC de ajuste fiscal com foco na redução de despesas",
-      "description": "247 – O presidente Luiz Inácio Lula da Silva fechou os termos da Proposta de Emenda à Constituição (PEC) voltada para a segunda etapa do...",
-      "url": "https://www.brasil247.com/economia/lula-define-pec-de-ajuste-fiscal-com-foco-na-reducao-de-despesas/",
-      "source": "Brasil 247",
-      "sourceCanonical": "Brasil 247",
-      "sourceDomain": "brasil247.com",
-      "publishedAt": "2026-12-05T18:19:18+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 1,
-      "bucket": "left"
-    },
-    {
       "id": "article_7b1e00f4540c",
       "title": "Confira as notícias desta sexta-feira (03) no N30",
       "description": "Fique bem informado com as notícias do Brasil, do Mundo e da Igreja, com o Notícias em 30, 1ª Edição. Confira!",
@@ -317,27 +309,41 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_63547bd5eae2",
+      "title": "Abaixo o arcabouço fiscal Novo ajuste ameaça BPC e aposentadorias para pagar juros da dívida pública aos banqueiros",
+      "description": "O governo Lula deve enviar ao Congresso na próxima segunda, 7, um novo texto de ajuste fiscal. Após a aprovação do ajuste fiscal no Senado e...",
+      "url": "https://www.esquerdadiario.com.br/Novo-ajuste-ameaca-BPC-e-aposentadorias-para-pagar-juros-da-divida-publica-aos-banqueiros",
+      "source": "Esquerda Diário",
+      "sourceCanonical": "Esquerda Diário",
+      "sourceDomain": "esquerdadiario.com.br",
+      "publishedAt": "2026-12-04T21:13:55+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     }
   ],
   "spectrum": {
-    "min": 1,
+    "min": 2,
     "max": 7,
-    "average": 4.81,
-    "knownCount": 16,
-    "unknownCount": 4,
+    "average": 5.07,
+    "knownCount": 15,
+    "unknownCount": 5,
     "buckets": {
-      "left": 3,
+      "left": 2,
       "centerLeft": 0,
       "center": 11,
       "centerRight": 2,
       "right": 0,
-      "unknown": 4
+      "unknown": 5
     }
   },
   "scores": {
     "coverageDiversity": 60,
-    "spectrumBalance": 91,
-    "headlineDivergence": 88,
+    "spectrumBalance": 80,
+    "headlineDivergence": 85,
     "confidence": 95
   },
   "flags": [
