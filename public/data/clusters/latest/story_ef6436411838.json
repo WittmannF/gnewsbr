@@ -3,37 +3,43 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pENGJISUVoSEgtbUYyM1RlYUp5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pENGJISUVoSEgtbUYyM1RlYUp5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-7"
+    "home",
+    "topic-7",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-7"
     ],
     "seedRanks": {
-      "topic-7": 13
+      "home": 4,
+      "topstories": 4,
+      "topic-7": 15
     },
-    "firstSeenSeedPage": "topic-7",
-    "firstSeenRank": 13,
-    "bestSeedRank": 13,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
+    "bestSeedRank": 4,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
-  "title": "PF desvenda esquema de migração ilegal que levou 623 brasileiros para os Estados Unidos",
+  "title": "Esquema cobrava até US$ 20 mil por migrante para os EUA",
   "summary": "Polícia Federal encontrou quase 900 mil mensagens no celular de um dos investigados, que revelaram a logística criminosa e cobranças de até...",
-  "topic": "Brasileiros · Esquema",
+  "topic": "Brasileiros · Mil",
   "topicKeywords": [
     "brasileiros",
-    "esquema",
     "mil",
-    "ilegalmente",
     "eua",
-    "desvenda"
+    "esquema",
+    "cobrava",
+    "levar"
   ],
   "imageUrl": "https://s2-g1.glbimg.com/HxW37henPwN6z8NcGQXZqh49Jsg=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s02.video.glbimg.com/deo/vi/13/27/15312713",
   "publishedAt": "2026-12-07T00:59:16+00:00",
-  "updatedAt": "2026-12-07T04:36:26.838536+00:00",
-  "sourceCount": 2,
-  "articleCount": 3,
+  "updatedAt": "2026-12-07T05:21:34.677843+00:00",
+  "sourceCount": 3,
+  "articleCount": 4,
   "articles": [
     {
       "id": "article_3f8ecba54691",
@@ -44,10 +50,24 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-12-07T00:59:52+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": "https://s2-g1.glbimg.com/HxW37henPwN6z8NcGQXZqh49Jsg=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s02.video.glbimg.com/deo/vi/13/27/15312713",
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_4ffb4fcd5f55",
+      "title": "Quadrilha cobrava R$ 114 mil para levar brasileiros aos EUA",
+      "description": "Polícia Federal identificou 623 migrantes enviados ilegalmente ao exterior; grupo mantinha pessoas em cativeiros e exigia pagamentos de...",
+      "url": "https://ultimosegundo.ig.com.br/mundo/2026-12-07/quadrilha-cobrava-114-mil-levar-brasileiros-eua-ilegalmente.html",
+      "source": "iG Último Segundo",
+      "sourceCanonical": "iG Último Segundo",
+      "sourceDomain": "ultimosegundo.ig.com.br",
+      "publishedAt": "2026-12-07T04:55:00+00:00",
+      "postedLabel": "26 minutos atrás",
+      "imageUrl": "https://i0.statig.com.br/bancodeimagens/3y/fu/gr/3yfugrss28gpg6b583at9yorn.jpg",
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_e2385e28b9e7",
@@ -58,7 +78,7 @@
       "sourceCanonical": "Agenda do Poder",
       "sourceDomain": "agendadopoder.com.br",
       "publishedAt": "2026-12-07T02:11:00+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": "https://agendadopoder.com.br/wp-content/uploads/2026/11/foto-pf-vale.jpeg",
       "spectrumScore": null,
       "bucket": "unknown"
@@ -72,7 +92,7 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-12-07T00:59:16+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": "https://s02.video.glbimg.com/x720/15312713.jpg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -83,21 +103,21 @@
     "max": 5,
     "average": 5,
     "knownCount": 2,
-    "unknownCount": 1,
+    "unknownCount": 2,
     "buckets": {
       "left": 0,
       "centerLeft": 0,
       "center": 2,
       "centerRight": 0,
       "right": 0,
-      "unknown": 1
+      "unknown": 2
     }
   },
   "scores": {
     "coverageDiversity": 20,
     "spectrumBalance": 8,
     "headlineDivergence": 70,
-    "confidence": 57
+    "confidence": 59
   },
   "flags": [
     "Manchetes divergentes"
