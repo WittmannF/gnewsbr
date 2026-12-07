@@ -10,11 +10,11 @@
       "topic-7"
     ],
     "seedRanks": {
-      "topic-7": 11
+      "topic-7": 12
     },
     "firstSeenSeedPage": "topic-7",
-    "firstSeenRank": 11,
-    "bestSeedRank": 11,
+    "firstSeenRank": 12,
+    "bestSeedRank": 12,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -25,13 +25,13 @@
     "espanha",
     "direita",
     "partido",
-    "eleição",
-    "não",
-    "extrema"
+    "derrota",
+    "sánchez",
+    "vox"
   ],
   "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/acc9/live/f0e21c30-ecd7-11f1-9bde-a990e3a760d4.jpg",
   "publishedAt": "2026-11-29T23:28:36+00:00",
-  "updatedAt": "2026-12-07T00:56:26.101640+00:00",
+  "updatedAt": "2026-12-07T01:34:23.347485+00:00",
   "sourceCount": 19,
   "articleCount": 20,
   "articles": [
@@ -184,24 +184,10 @@
       "sourceCanonical": "Brasil de Fato",
       "sourceDomain": "brasildefato.com.br",
       "publishedAt": "2026-12-03T01:08:00+00:00",
-      "postedLabel": "3 dias atrás",
+      "postedLabel": "4 dias atrás",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
-    },
-    {
-      "id": "article_0a54149af3ae",
-      "title": "Bispo alerta que esperança não está em partido político após eleição na Espanha",
-      "description": "Alberto Núñez Feijóo, recém-eleito primeiro-ministro da Espanha, recebeu congratulações em 30 de novembro do bispo Francisco César García...",
-      "url": "https://www.gazetadopovo.com.br/mundo/bispo-alerta-que-esperanca-nao-esta-em-partido-politico-apos-eleicao-na-espanha/",
-      "source": "Gazeta do Povo",
-      "sourceCanonical": "Gazeta do Povo",
-      "sourceDomain": "gazetadopovo.com.br",
-      "publishedAt": "2026-11-30T23:07:00+00:00",
-      "postedLabel": "6 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": 8,
-      "bucket": "centerRight"
     },
     {
       "id": "article_e03d7fdaee2f",
@@ -216,6 +202,20 @@
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_d81d69ec73c1",
+      "title": "Esquerda pode fazer manobra para evitar chegada do Vox ao poder na Espanha? Entenda",
+      "description": "Partido basco sugeriu que o PSOE, do premiê Pedro Sánchez, se abstenha em votação no Paralmento para evitar que Vox participe da gestão...",
+      "url": "https://www.gazetadopovo.com.br/mundo/esquerda-pode-fazer-manobra-evitar-chegada-vox-poder-espanha-entenda/",
+      "source": "Gazeta do Povo",
+      "sourceCanonical": "Gazeta do Povo",
+      "sourceDomain": "gazetadopovo.com.br",
+      "publishedAt": "2026-12-01T17:42:00+00:00",
+      "postedLabel": "5 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": 8,
+      "bucket": "centerRight"
     },
     {
       "id": "article_dd28e0efdb43",
@@ -274,20 +274,6 @@
       "bucket": "centerLeft"
     },
     {
-      "id": "article_142795947800",
-      "title": "Por que a direita deve abraçar a extrema direita na Espanha",
-      "description": "PP, da direita tradicional, conquista 132 das 350 cadeiras do Parlamento na eleição da Espanha. Para chegar à maioria, deverá se aliar ao...",
-      "url": "https://www.nexojornal.com.br/expresso/2026/11/30/eleicoes-na-espanha-vox-extrema-direita-feijoo-pp-sanchez",
-      "source": "Nexo Jornal",
-      "sourceCanonical": "Nexo Jornal",
-      "sourceDomain": "nexojornal.com.br",
-      "publishedAt": "2026-11-30T18:48:22+00:00",
-      "postedLabel": "6 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
-    },
-    {
       "id": "article_37b23ce3478b",
       "title": "Direita espanhola promete revogar Lei de Netos e fala em auditoria de cidadanias, após vitória",
       "description": "PP e Vox somam maioria no Congresso e defendem mudanças nas regras de nacionalidade. Mais de 1,3 milhão de pedidos foram apresentados pela...",
@@ -300,6 +286,20 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_6e5a862e618d",
+      "title": "Pedro Sánchez renuncia do comando do Psoe após derrota eleitoral",
+      "description": "Decisão se dá um dia depois de partidos de direita terem conquistado a maioria parlamentar na Espanha. Leia no Poder360.",
+      "url": "https://www.poder360.com.br/poder-internacional/pedro-sanchez-demite-se-do-comando-do-psoe/",
+      "source": "Poder360",
+      "sourceCanonical": "Poder360",
+      "sourceDomain": "poder360.com.br",
+      "publishedAt": "2026-11-30T11:12:31+00:00",
+      "postedLabel": "6 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_f4856fe61432",
@@ -319,13 +319,13 @@
   "spectrum": {
     "min": 2,
     "max": 8,
-    "average": 5.06,
+    "average": 5.12,
     "knownCount": 17,
     "unknownCount": 3,
     "buckets": {
       "left": 2,
-      "centerLeft": 4,
-      "center": 7,
+      "centerLeft": 3,
+      "center": 8,
       "centerRight": 4,
       "right": 0,
       "unknown": 3
