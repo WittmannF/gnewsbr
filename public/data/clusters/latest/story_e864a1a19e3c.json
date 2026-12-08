@@ -3,35 +3,41 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lzeTdySUVoRWdsdnZPN3pKWkpTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lzeTdySUVoRWdsdnZPN3pKWkpTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "home",
+    "topic-3",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3"
     ],
     "seedRanks": {
-      "topic-3": 3
+      "home": 4,
+      "topstories": 4,
+      "topic-3": 2
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 3,
-    "bestSeedRank": 3,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
+    "bestSeedRank": 2,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
-  "title": "Soldado José Eduardo Firmino de Oliveira morre após confronto no Rio",
+  "title": "Soldado da PM morre após confronto no Rio de Janeiro",
   "summary": "PM morto na Taquara, o soldado José Eduardo Firmino de Oliveira foi baleado na comunidade Cabeça de Porco e o caso é investigado pela...",
   "topic": "Morto · Confronto",
   "topicKeywords": [
     "morto",
     "confronto",
-    "tiros",
-    "cabeça",
     "batalhão",
-    "flores"
+    "tiros",
+    "rio",
+    "policial"
   ],
   "imageUrl": "https://s2-g1.glbimg.com/biUPPUiqlC_5AJBHJLdUYOE3KJk=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/n/tJhJ0eTzCsazYbaYDzfA/imagem-cortada-83-.jpg",
   "publishedAt": "2026-12-07T06:00:00+00:00",
-  "updatedAt": "2026-12-08T04:21:04.003768+00:00",
+  "updatedAt": "2026-12-08T08:23:19.952610+00:00",
   "sourceCount": 19,
   "articleCount": 20,
   "articles": [
@@ -46,6 +52,20 @@
       "publishedAt": "2026-12-07T20:58:14+00:00",
       "postedLabel": "hoje",
       "imageUrl": "https://s2-g1.glbimg.com/biUPPUiqlC_5AJBHJLdUYOE3KJk=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/n/tJhJ0eTzCsazYbaYDzfA/imagem-cortada-83-.jpg",
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_e57ed6616fce",
+      "title": "PM morto em confronto na Taquara tinha dois filhos e compartilhava rotina da profissão nas redes sociais",
+      "description": "O soldado da Polícia Militar José Eduardo Firmino de Oliveira, de 39 anos, morto no domingo durante um confronto com criminosos na...",
+      "url": "https://extra.globo.com/rio/noticia/2026/12/pm-morto-em-confronto-na-taquara-tinha-dois-filhos-e-compartilhava-rotina-da-profissao-nas-redes-sociais.ghtml",
+      "source": "Extra online",
+      "sourceCanonical": "Extra",
+      "sourceDomain": "extra.globo.com",
+      "publishedAt": "2026-12-08T07:30:01+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://s2-extra.glbimg.com/hciz-vqZHj-oCFaSEoWIavlsJK4=/2000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_1f551ea7087a47f39ead75f64041559a/internal_photos/bs/2026/i/N/yXwBpWSZ6lRbzHfOlhtg/arte-2026-12-07t170245.282.png",
       "spectrumScore": 5,
       "bucket": "center"
     },
@@ -78,6 +98,20 @@
       "bucket": "centerRight"
     },
     {
+      "id": "article_089ddb140ebf",
+      "title": "PM de batalhão que recebeu coroa de flores morre em tiroteio no Rio",
+      "description": "Soldado José Eduardo Firmino de Oliveira tinha 39 anos e atuava no 18º BPM em Jacarepaguá, mesma unidade que recebeu duas coroas de flores...",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/pm-de-batalhao-que-recebeu-coroa-de-flores-morre-em-tiroteio-no-rio/",
+      "source": "CNN Brasil",
+      "sourceCanonical": "CNN Brasil",
+      "sourceDomain": "cnnbrasil.com.br",
+      "publishedAt": "2026-12-07T23:46:58+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_1435e6674aa6",
       "title": "Soldado da PM é morto a tiros durante confronto no Rio de Janeiro | #CidadeAlerta #Shorts",
       "description": "Utilizamos cookies e tecnologia para aprimorar sua experiência de navegação de acordo com oAviso de Privacidade. FECHAR. comscoreComplete.",
@@ -87,23 +121,9 @@
       "sourceDomain": "record.r7.com",
       "publishedAt": "2026-12-07T21:51:00+00:00",
       "postedLabel": "hoje",
-      "imageUrl": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/XHIF6GG7GVAQNNELT22S75R2RI.jpg?smart=true&auth=63f5988b330cb52208150fabeef53db1d6f8e3b62f62bf72bea393d2ece11d8a&width=1200&height=630",
+      "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
-    },
-    {
-      "id": "article_a10e09c7998f",
-      "title": "Policial militar é morto em confronto com criminosos na Zona Sudoeste",
-      "description": "O soldado José Eduardo Firmino, de 39 anos, chegou a ser socorrido, mas não resistiu; ele era lotado do 18º BPM (Jacarepaguá)",
-      "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7329311-policial-militar-e-morto-em-confronto-com-criminosos-na-zona-sudoeste.html",
-      "source": "O Dia",
-      "sourceCanonical": "O Dia",
-      "sourceDomain": "odia.ig.com.br",
-      "publishedAt": "2026-12-07T09:55:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
     },
     {
       "id": "article_7f7a115c25b3",
@@ -128,7 +148,7 @@
       "sourceCanonical": "Tribuna do Sertão",
       "sourceDomain": "tribunadosertao.com.br",
       "publishedAt": "2026-12-07T06:00:00+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -142,24 +162,38 @@
       "sourceCanonical": "Pleno.News",
       "sourceDomain": "pleno.news",
       "publishedAt": "2026-12-07T22:38:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 9,
       "bucket": "right"
     },
     {
-      "id": "article_089ddb140ebf",
-      "title": "PM de batalhão que recebeu coroa de flores morre em tiroteio no Rio",
-      "description": "Soldado José Eduardo Firmino de Oliveira tinha 39 anos e atuava no 18º BPM em Jacarepaguá, mesma unidade que recebeu duas coroas de flores...",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/pm-de-batalhao-que-recebeu-coroa-de-flores-morre-em-tiroteio-no-rio/",
-      "source": "CNN Brasil",
-      "sourceCanonical": "CNN Brasil",
-      "sourceDomain": "cnnbrasil.com.br",
-      "publishedAt": "2026-12-07T23:46:58+00:00",
-      "postedLabel": "4 horas atrás",
+      "id": "article_a10e09c7998f",
+      "title": "Policial militar é morto em confronto com criminosos na Zona Sudoeste",
+      "description": "O soldado José Eduardo Firmino, de 39 anos, chegou a ser socorrido, mas não resistiu; ele era lotado do 18º BPM (Jacarepaguá)",
+      "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7329311-policial-militar-e-morto-em-confronto-com-criminosos-na-zona-sudoeste.html",
+      "source": "O Dia",
+      "sourceCanonical": "O Dia",
+      "sourceDomain": "odia.ig.com.br",
+      "publishedAt": "2026-12-07T09:55:00+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_83f8fcd509e9",
+      "title": "Giroflex desligado pode ter contribuído para tiroteio entre policiais que deixou um morto no Rio",
+      "description": "Imagens inéditas mostram PMs atirando contra PMs por 15 minutos no escuro O uso do giroflex desligado em uma viatura da Polícia Militar pode...",
+      "url": "https://www.radioviramundo.com/news-giroflex-desligado-pode-ter-contribuido-para-tiroteio-entre-policiais-que-deixou-um-morto-no-rio",
+      "source": "www.radioviramundo.com",
+      "sourceCanonical": "www.radioviramundo.com",
+      "sourceDomain": "radioviramundo.com",
+      "publishedAt": "2026-12-08T06:45:50+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_09f5dfc8e9e8",
@@ -170,10 +204,24 @@
       "sourceCanonical": "tmc.com.br",
       "sourceDomain": "tmc.com.br",
       "publishedAt": "2026-12-07T22:42:23+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_6879f929aec0",
+      "title": "Policial militar é morto durante intenso tiroteio",
+      "description": "Soldado José Eduardo Firmino foi atingido na cabeça dentro da viatura; ação ocorreu em meio a disputa territorial entre facções rivais na...",
+      "url": "https://www.em.com.br/nacional/2026/12/7550118-policial-militar-e-morto-durante-intenso-tiroteio.html",
+      "source": "Estado de Minas",
+      "sourceCanonical": "Estado de Minas",
+      "sourceDomain": "em.com.br",
+      "publishedAt": "2026-12-07T10:47:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_ca987b3334f7",
@@ -218,14 +266,14 @@
       "bucket": "center"
     },
     {
-      "id": "article_224e71b3a5f4",
-      "title": "Policial militar é morto durante confronto em ação na comunidade Cabeça de Porco",
-      "description": "O policial militar José Eduardo Firmino de Oliveira, de 39 anos, foi morto a tiros na noite deste domingo (7),",
-      "url": "https://agendadopoder.com.br/policial-militar-e-morto-durante-confronto-em-acao-na-comunidade-cabeca-de-porco/",
-      "source": "Agenda do Poder",
-      "sourceCanonical": "Agenda do Poder",
-      "sourceDomain": "agendadopoder.com.br",
-      "publishedAt": "2026-12-07T11:35:00+00:00",
+      "id": "article_3e753aefd5d0",
+      "title": "PM morre após ser baleado durante troca de tiros na Taquara",
+      "description": "RIO DE JANEIRO – Um soldado da Polícia Militar foi morto neste domingo (06), após confrontos com criminosos na comunidade Cabeça de Porco,...",
+      "url": "https://radio93.com.br/noticias/rj/pm-morre-apos-ser-baleado-durante-troca-de-tiros-na-taquara/",
+      "source": "Rádio 93 FM",
+      "sourceCanonical": "Rádio 93 FM",
+      "sourceDomain": "radio93.com.br",
+      "publishedAt": "2026-12-07T19:14:54+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
@@ -240,7 +288,7 @@
       "sourceCanonical": "Band",
       "sourceDomain": "band.com.br",
       "publishedAt": "2026-12-07T22:45:26+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -260,34 +308,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_3e753aefd5d0",
-      "title": "PM morre após ser baleado durante troca de tiros na Taquara",
-      "description": "RIO DE JANEIRO – Um soldado da Polícia Militar foi morto neste domingo (06), após confrontos com criminosos na comunidade Cabeça de Porco,...",
-      "url": "https://radio93.com.br/noticias/rj/pm-morre-apos-ser-baleado-durante-troca-de-tiros-na-taquara/",
-      "source": "Rádio 93 FM",
-      "sourceCanonical": "Rádio 93 FM",
-      "sourceDomain": "radio93.com.br",
-      "publishedAt": "2026-12-07T19:14:54+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_c9142dd6e9d1",
-      "title": "PM morre após ser baleado na cabeça durante troca de tiros na Taquara",
-      "description": "O policial militar José Eduardo Firmino de Oliveira, de 39 anos, morreu após ter sido baleado na cabeça durante troca de tiros com...",
-      "url": "https://enfoco.com.br/noticias/seguranca-publica/pm-morre-apos-ser-baleado-na-cabeca-durante-troca-de-tiros-na-taquara/",
-      "source": "Enfoco",
-      "sourceCanonical": "Enfoco",
-      "sourceDomain": "enfoco.com.br",
-      "publishedAt": "2026-12-07T10:43:57+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_f309ea08d77c",
       "title": "PM do batalhão ameaçado com coroas de flores e cabeça humana é morto em confronto na Taquara",
       "description": "O policial militar José Eduardo Firmino de Oliveira, de 39 anos, morreu após ser baleado durante um confronto na comunidade Cabeça de Porco,...",
@@ -300,35 +320,21 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_ac08300a7e84",
-      "title": "RIO: Após receber coroa de flores e cabeça humana, PM é morto a tiros",
-      "description": "RIO. Um policial militar morreu após ser baleado durante confronto com criminosos na comunidade Cabeça de Porco, na Taquara, na Zona Oeste.",
-      "url": "https://srzd.com/blog/brasil/rio-de-janeiro-brasil/rio-apos-receber-coroa-de-flores-e-cabeca-humana-pm-e-morto-a-tiros/",
-      "source": "SRzd",
-      "sourceCanonical": "SRzd",
-      "sourceDomain": "srzd.com",
-      "publishedAt": "2026-12-07T21:24:33+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 5,
     "max": 9,
-    "average": 5.8,
-    "knownCount": 10,
-    "unknownCount": 10,
+    "average": 5.67,
+    "knownCount": 12,
+    "unknownCount": 8,
     "buckets": {
       "left": 0,
       "centerLeft": 0,
-      "center": 7,
+      "center": 9,
       "centerRight": 2,
       "right": 1,
-      "unknown": 10
+      "unknown": 8
     }
   },
   "scores": {

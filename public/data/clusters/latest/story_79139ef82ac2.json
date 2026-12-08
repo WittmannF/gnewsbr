@@ -3,29 +3,23 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2p6dElqQUVoRXg2S0drUzRRMVRTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2p6dElqQUVoRXg2S0drUzRRMVRTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "home",
     "topic-3",
-    "topic-5",
-    "topstories"
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "home",
-      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
-      "home": 4,
-      "topstories": 4,
       "topic-3": 3,
-      "topic-5": 4
+      "topic-5": 5
     },
-    "firstSeenSeedPage": "home",
-    "firstSeenRank": 4,
+    "firstSeenSeedPage": "topic-3",
+    "firstSeenRank": 3,
     "bestSeedRank": 3,
-    "isHomeTop": true,
-    "isTopStoriesTop": true
+    "isHomeTop": false,
+    "isTopStoriesTop": false
   },
   "title": "Grupo armado ataca ocupação de mulheres em São Paulo",
   "summary": "Caso aconteceu em uma prédio ocupado pelo Movimento de Mulheres Olga Benario na noite deste domingo (6), na região do Bom Retiro;...",
@@ -40,7 +34,7 @@
   ],
   "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/ATAQUE-OCUPACAO-MULHERES.png?w=1200&h=630&crop=1",
   "publishedAt": "2026-12-07T02:57:00+00:00",
-  "updatedAt": "2026-12-08T07:19:25.993953+00:00",
+  "updatedAt": "2026-12-08T08:24:39.387128+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -73,20 +67,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_72674b24905c",
-      "title": "'Eles já chegaram atirando, sem nenhum diálogo', diz líder de movimento feminista atacado em SP",
-      "description": "Luiza Camargo de Assis, coordenadora estadual do Movimento de Mulheres Olga Benário, afirmou ao GLOBO que os cerca de 30 homens que atacaram...",
-      "url": "https://oglobo.globo.com/brasil/noticia/2026/12/08/eles-ja-chegaram-atirando-sem-nenhum-dialogo-diz-lider-de-movimento-feminista-atacado-em-sp.ghtml",
-      "source": "O GLOBO",
-      "sourceCanonical": "O Globo",
-      "sourceDomain": "oglobo.globo.com",
-      "publishedAt": "2026-12-08T06:30:01+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": "https://s2-oglobo.glbimg.com/t6oPgvS_8Uz6UXI1UY8oMk1JSMI=/854x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/s/b/szQsSiQuSvLnK6hyIA7Q/ocupacao.jpg",
-      "spectrumScore": 6,
-      "bucket": "center"
-    },
-    {
       "id": "article_c418494df1dd",
       "title": "Homem que comprou imóvel em SP estava em grupo armado que atacou ocupação",
       "description": "Um dos sócios-administradores da empresa Eme Erre Participações e Bens Ltda., que comprou o casarão de 447 m² ocupado pelo Movimento de...",
@@ -110,7 +90,7 @@
       "sourceDomain": "estadao.com.br",
       "publishedAt": "2026-12-07T19:47:07+00:00",
       "postedLabel": "hoje",
-      "imageUrl": null,
+      "imageUrl": "https://www.estadao.com.br/resizer/v2/RYOTF64HX5AIPIET6532VIG3VU.webp?quality=80&auth=8b01cf02bd36621c3cd9a69956ac796e3638666c990406aa5407b8a7a21f7f36&width=1200&height=630&focal=342,448",
       "spectrumScore": 7,
       "bucket": "centerRight"
     },
@@ -179,7 +159,7 @@
       "sourceCanonical": "O POVO+",
       "sourceDomain": "mais.opovo.com.br",
       "publishedAt": "2026-12-08T04:15:00+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -255,6 +235,20 @@
       "bucket": "left"
     },
     {
+      "id": "article_17f4a643261a",
+      "title": "Grupo armado ataca ocupação de mulheres no centro de São Paulo",
+      "description": "Os registros mostram a violência contra as militantes que faziam a vigília da Ocupação da Mulher Operária Laudelina de Campos Melo Vive,...",
+      "url": "https://midianinja.org/grupo-armado-ataca-ocupacao-de-mulheres-no-centro-de-sao-paulo/",
+      "source": "Mídia NINJA",
+      "sourceCanonical": "Mídia NINJA",
+      "sourceDomain": "midianinja.org",
+      "publishedAt": "2026-12-07T19:33:56+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
       "id": "article_193b4828a9ab",
       "title": "Denúncia Com armas de fogo, grupo de extrema direita tenta invadir e agride mulheres da ocupação Laudelina",
       "description": "No dia 28/11, a polícia já havia reprimido as mulheres e sua ocupação, que resistiram e na noite de ontem, ocorreu esse ataque,...",
@@ -277,21 +271,7 @@
       "sourceCanonical": "PlatôBR",
       "sourceDomain": "platobr.com.br",
       "publishedAt": "2026-12-08T03:03:00+00:00",
-      "postedLabel": "4 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_17f4a643261a",
-      "title": "Grupo armado ataca ocupação de mulheres no centro de São Paulo",
-      "description": "Os registros mostram a violência contra as militantes que faziam a vigília da Ocupação da Mulher Operária Laudelina de Campos Melo Vive,...",
-      "url": "https://midianinja.org/grupo-armado-ataca-ocupacao-de-mulheres-no-centro-de-sao-paulo/",
-      "source": "Mídia NINJA",
-      "sourceCanonical": "Mídia NINJA",
-      "sourceDomain": "midianinja.org",
-      "publishedAt": "2026-12-07T19:33:56+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -323,21 +303,35 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_8600e6bea49a",
+      "title": "Toda solidariedade ao Movimento Olga Benário e repúdio aos ataques contra mulheres em São Paulo",
+      "description": "A CSP-Conlutas manifesta total solidariedade às mulheres do Movimento Olga Benário, vítimas de um ataque armado neste domingo (6), no centro...",
+      "url": "https://cspconlutas.org.br/n/20896/toda-solidariedade-ao-movimento-olga-benario-e-repudio-aos-ataques-contra-mulheres-em-sao-paulo",
+      "source": "CSP-Conlutas",
+      "sourceCanonical": "CSP-Conlutas",
+      "sourceDomain": "cspconlutas.org.br",
+      "publishedAt": "2026-12-07T14:51:52+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 2,
     "max": 9,
-    "average": 5.4,
-    "knownCount": 10,
-    "unknownCount": 10,
+    "average": 5.33,
+    "knownCount": 9,
+    "unknownCount": 11,
     "buckets": {
       "left": 2,
       "centerLeft": 0,
-      "center": 5,
+      "center": 4,
       "centerRight": 2,
       "right": 1,
-      "unknown": 10
+      "unknown": 11
     }
   },
   "scores": {
