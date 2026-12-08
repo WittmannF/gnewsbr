@@ -3,20 +3,26 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lHbmZ6SUVoRzVUYnhXWVBoeGxTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lHbmZ6SUVoRzVUYnhXWVBoeGxTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-7"
+    "home",
+    "topic-7",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-7"
     ],
     "seedRanks": {
+      "home": 4,
+      "topstories": 4,
       "topic-7": 2
     },
-    "firstSeenSeedPage": "topic-7",
-    "firstSeenRank": 2,
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
     "bestSeedRank": 2,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Notícias sobre Trump • Ucrânia",
   "summary": "Kiev continua dependente da tecnologia americana para a defesa, mas já sabe que depender dos EUA é imprudente.",
@@ -31,7 +37,7 @@
   ],
   "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM0F0J1-BASEIMAGE.jpg?w=800&h=531&crop=1",
   "publishedAt": "2026-12-07T14:16:59+00:00",
-  "updatedAt": "2026-12-08T19:27:28.805748+00:00",
+  "updatedAt": "2026-12-08T20:18:44.968255+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -44,7 +50,7 @@
       "sourceCanonical": "CNN Brasil",
       "sourceDomain": "cnnbrasil.com.br",
       "publishedAt": "2026-12-08T17:15:29+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM0F0J1-BASEIMAGE.jpg?w=800&h=531&crop=1",
       "spectrumScore": 5,
       "bucket": "center"
@@ -58,38 +64,10 @@
       "sourceCanonical": "Valor Econômico",
       "sourceDomain": "valor.globo.com",
       "publishedAt": "2026-12-08T18:52:00+00:00",
-      "postedLabel": "35 minutos atrás",
+      "postedLabel": "uma hora atrás",
       "imageUrl": "https://s2-valor.glbimg.com/3l0vgwmtsiNzUWQjdNJ5dClYXA4=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/X/5/SkFpsRS5y3AGNjHMSeWQ/2026-12-08t182640z-1036520164-rc2s3pa9ooas-rtrmadp-3-usa-congress-shutdown.jpg",
       "spectrumScore": 6,
       "bucket": "center"
-    },
-    {
-      "id": "article_27ccdbff4bf5",
-      "title": "Câmara dos Deputados dos EUA prepara votação 4ª-feira para prorrogar financiamento do governo e evitar paralisação",
-      "description": "Por David MorganWASHINGTON, 8 Dez (Reuters) - A Câmara dos Deputados dos EUA, ​controlada pelos republicanos, votará ​um projeto de lei para...",
-      "url": "https://economia.uol.com.br/noticias/reuters/2026/12/08/camara-dos-deputados-dos-eua-prepara-votacao-4-feira-para-prorrogar-financiamento-do-governo-e-evitar-paralisacao.htm",
-      "source": "UOL Economia",
-      "sourceCanonical": "UOL Economia",
-      "sourceDomain": "economia.uol.com.br",
-      "publishedAt": "2026-12-08T19:05:28+00:00",
-      "postedLabel": "21 minutos atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_39fb377202bf",
-      "title": "Pentágono prepara suspensão de ajuda à Ucrânia em caso de shutdown",
-      "description": "Plano para eventual paralisação do governo dos EUA em caso de não aprovação de Orçamento pelo Congresso prevê suspensão de atividades de apoio a Kiev e...",
-      "url": "https://www.dw.com/pt-br/pent%C3%A1gono-prepara-suspens%C3%A3o-de-ajuda-%C3%A0-ucr%C3%A2nia-em-caso-de-shutdown/a-80167611",
-      "source": "DW.com",
-      "sourceCanonical": "DW (Brasil)",
-      "sourceDomain": "dw.com",
-      "publishedAt": "2026-12-08T07:59:59+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": "https://static.dw.com/image/79306393_6.jpg",
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
     },
     {
       "id": "article_0b6d39b82c0a",
@@ -106,6 +84,34 @@
       "bucket": "unknown"
     },
     {
+      "id": "article_9bfa17f0e78c",
+      "title": "EUA elaboram ordem para retirar tropas da Europa e cortar ajuda à Ucrânia se houver shutdown",
+      "description": "Presidente dos EUA diz que apoio militar e presença de soldados no exterior depende dos congressistas aprovarem aumento de recursos para o...",
+      "url": "https://www.estadao.com.br/internacional/eua-ordem-retirar-tropas-europa-cortar-ajuda-ucrania-shutdown-npr/",
+      "source": "Estadão",
+      "sourceCanonical": "Estadão",
+      "sourceDomain": "estadao.com.br",
+      "publishedAt": "2026-12-08T19:31:47+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://www.estadao.com.br/resizer/v2/STLTONIC4RCNRCJGYIBCDWRLLQ.jpg?quality=80&auth=1d588cb53d2378ff98a14ad81f09fe469be4c154dc91aabb711c168c9bb83536&width=1200&height=630&smart=true",
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
+      "id": "article_5c8180a383b6",
+      "title": "Secretário da Otan mantém \"total confiança\" em Trump após ameaça de retirada de tropas em meio a impasse orçamentário",
+      "description": "Por Andrew GrayBRUXELAS, 8 Dez (Reuters) - O secretário-geral da Otan, Mark Rutte, afirmou nesta terça-feira que tem “total confiança” no...",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/08/secretario-da-otan-mantem-total-confianca-em-trump-apos-ameaca-de-retirada-de-tropas-em-meio-a-impasse-orcamentario.htm",
+      "source": "UOL Notícias",
+      "sourceCanonical": "UOL Notícias",
+      "sourceDomain": "noticias.uol.com.br",
+      "publishedAt": "2026-12-08T18:48:33+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_c0d0dacab6bd",
       "title": "Guerra no Irã ameaça acordo para evitar paralisação do governo dos EUA",
       "description": "Democratas exigem restrições a verbas para a guerra; Congresso tem até sexta-feira para aprovar um projeto de financiamento federal.",
@@ -115,7 +121,7 @@
       "sourceDomain": "veja.abril.com.br",
       "publishedAt": "2026-12-07T14:16:59+00:00",
       "postedLabel": "ontem",
-      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/11/AFP__20261103__D6AL4NU__v1__HighRes__UsVote.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
     },
@@ -162,6 +168,34 @@
       "bucket": "centerRight"
     },
     {
+      "id": "article_a76843ca0089",
+      "title": "Paralisação orçamentária nos EUA pode afetar segurança europeia; veja análise",
+      "description": "Os Estados Unidos devem suspender todo o apoio à Ucrânia e retirar as tropas americanas da Europa caso o Congresso não chegue a um acordo...",
+      "url": "https://noticias.r7.com/internacional/paralisacao-orcamentaria-nos-eua-pode-afetar-seguranca-europeia-veja-analise-08122026/",
+      "source": "R7",
+      "sourceCanonical": "R7",
+      "sourceDomain": "noticias.r7.com",
+      "publishedAt": "2026-12-08T19:20:05+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
+      "id": "article_39fb377202bf",
+      "title": "Pentágono prepara suspensão de ajuda à Ucrânia em caso de shutdown",
+      "description": "Plano para eventual paralisação do governo dos EUA em caso de não aprovação de Orçamento pelo Congresso prevê suspensão de atividades de apoio a Kiev e...",
+      "url": "https://www.dw.com/pt-br/pent%C3%A1gono-prepara-suspens%C3%A3o-de-ajuda-%C3%A0-ucr%C3%A2nia-em-caso-de-shutdown/a-80167611",
+      "source": "DW.com",
+      "sourceCanonical": "DW (Brasil)",
+      "sourceDomain": "dw.com",
+      "publishedAt": "2026-12-08T07:59:59+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
+    },
+    {
       "id": "article_5ebbd039b8e9",
       "title": "Congresso dos EUA em intensas negociações para evitar nova paralisação",
       "description": "Republicanos e Democratas se enfrentam em debates orçamentários cruciais.",
@@ -170,21 +204,7 @@
       "sourceCanonical": "Correio do Povo",
       "sourceDomain": "correiodopovo.com.br",
       "publishedAt": "2026-12-08T17:29:45+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_0d10ab72feea",
-      "title": "Secretário da Otan mantém \"total confiança\" em Trump após ameaça de retirada de tropas em meio a impasse orçamentário Por Reuters",
-      "description": "Por Andrew Gray. BRUXELAS, 8 Dez (Reuters) - O secretário-geral da Otan, Mark Rutte, afirmou nesta terça-feira que tem “total confiança” no...",
-      "url": "https://br.investing.com/news/economy-news/secretario-da-otan-mantem-total-confianca-em-trump-apos-ameaca-de-retirada-de-tropas-em-meio-a-impasse-orcamentario-2148609",
-      "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "sourceCanonical": "Investing.com Brasil",
-      "sourceDomain": "br.investing.com",
-      "publishedAt": "2026-12-08T18:48:00+00:00",
-      "postedLabel": "39 minutos atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -204,6 +224,20 @@
       "bucket": "unknown"
     },
     {
+      "id": "article_3e31449a023c",
+      "title": "Kiev pode perder US$ 15 bilhões por ano em apoio dos EUA",
+      "description": "Estudo revela que a Ucrânia pode perder bilhões em assistência americana devido a impasse no governo dos EUA.",
+      "url": "https://www.tribunadosertao.com.br/geral/2026/12/08/1039642-kiev-pode-perder-us-15-bilhoes-por-ano-em-apoio-dos-eua",
+      "source": "Tribuna do Sertão",
+      "sourceCanonical": "Tribuna do Sertão",
+      "sourceDomain": "tribunadosertao.com.br",
+      "publishedAt": "2026-12-08T14:04:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_8881f6cfac95",
       "title": "Trump alerta que paralisação dos EUA afetaria o Japão",
       "description": "Donald Trump alerta que possível paralisação do governo americano pode afetar tropas no Japão e aliados.",
@@ -216,20 +250,6 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_3e31449a023c",
-      "title": "Kiev pode perder US$ 15 bilhões por ano em apoio dos EUA",
-      "description": "Estudo revela que a Ucrânia pode perder bilhões em assistência americana devido a impasse no governo dos EUA.",
-      "url": "https://www.tribunadosertao.com.br/geral/2026/12/08/1039642-kiev-pode-perder-us-15-bilhoes-por-ano-em-apoio-dos-eua",
-      "source": "Tribuna do Sertão",
-      "sourceCanonical": "Tribuna do Sertão",
-      "sourceDomain": "tribunadosertao.com.br",
-      "publishedAt": "2026-12-08T14:04:00+00:00",
-      "postedLabel": "5 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
     },
     {
       "id": "article_ee28be634644",
@@ -274,23 +294,9 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_3a7e7e7a2a91",
-      "title": "Trump ameaça suspender ajuda à Ucrânia e retirar tropas do exterior se governo for paralisado",
-      "description": "Presidente dos EUA afirma que falta de acordo orçamentário até sexta-feira forçará retirada militar da Ásia, Europa e África.",
-      "url": "https://noticias.r7.com/internacional/trump-ameaca-suspender-ajuda-a-ucrania-e-retirar-tropas-do-exterior-se-governo-for-paralisado-08122026/",
-      "source": "R7",
-      "sourceCanonical": "R7",
-      "sourceDomain": "noticias.r7.com",
-      "publishedAt": "2026-12-08T17:12:59+00:00",
-      "postedLabel": "2 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
-    },
-    {
       "id": "article_e9780e4a4da8",
       "title": "Trump ameaça suspender ajuda à Ucrânia e retirar tropas dos EUA de outros continentes",
-      "description": "Trump ameaça suspender ajuda à Ucrânia e retirar tropas dos EUA de outros continentes. Jornalismo Novo Tempo...",
+      "description": "Endereço: Rod. Gen. Euryale de Jesus Zerbine 5876. Jardim São Gabriel, Jacareí – SP – 12340-010 · Telefone: (12) 2127 – 3000",
       "url": "https://www.novotempo.com/audio/jornalismont/trump-ameaca-suspender-ajuda-a-ucrania-e-retirar-tropas-dos-eua-de-outros-continentes/",
       "source": "Rede Novo Tempo de Comunicação",
       "sourceCanonical": "Rede Novo Tempo de Comunicação",
@@ -302,33 +308,33 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_d8bf911803b1",
-      "title": "Trump ameaça retirar tropas dos EUA do exterior e suspender ajuda à Ucrânia",
-      "description": "Presidente condicionou as medidas à aprovação de recursos pelo Congresso para evitar uma paralisação do governo federal.",
-      "url": "https://www.metro1.com.br/noticias/internacional/192547,trump-ameaca-retirar-tropas-dos-eua-do-exterior-e-suspender-ajuda-a-ucrania",
-      "source": "Rádio Metrópole",
-      "sourceCanonical": "Rádio Metrópole",
-      "sourceDomain": "metro1.com.br",
-      "publishedAt": "2026-12-08T15:55:00+00:00",
-      "postedLabel": "3 horas atrás",
+      "id": "article_48eeaf84d493",
+      "title": "Trump ameaça retirar tropas dos EUA do exterior e suspender ajuda à Ucrânia em caso de shutdown",
+      "description": "\"Seremos obrigados a retirar nossas tropas da Ásia, da Europa, da África e de outras partes do mundo\", escreveu nas redes sociais.",
+      "url": "https://www.jornaldocomercio.com/internacional/2026/12/1273129-trump-ameaca-retirar-tropas-dos-eua-do-exterior-e-suspender-ajuda-a-ucrania-em-caso-de-shutdown.html",
+      "source": "Jornal do Comércio",
+      "sourceCanonical": "Jornal do Comércio",
+      "sourceDomain": "jornaldocomercio.com",
+      "publishedAt": "2026-12-07T23:40:11+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
+      "spectrumScore": 5,
+      "bucket": "center"
     }
   ],
   "spectrum": {
     "min": 4,
     "max": 8,
-    "average": 5.9,
-    "knownCount": 10,
-    "unknownCount": 10,
+    "average": 5.92,
+    "knownCount": 12,
+    "unknownCount": 8,
     "buckets": {
       "left": 0,
       "centerLeft": 1,
-      "center": 5,
-      "centerRight": 4,
+      "center": 6,
+      "centerRight": 5,
       "right": 0,
-      "unknown": 10
+      "unknown": 8
     }
   },
   "scores": {
