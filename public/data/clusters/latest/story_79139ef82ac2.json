@@ -3,23 +3,26 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2p6dElqQUVoRXg2S0drUzRRMVRTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2p6dElqQUVoRXg2S0drUzRRMVRTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3",
-    "topic-5"
+    "home",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3",
+      "home",
+      "topstories",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 4,
-      "topic-5": 5
+      "home": 3,
+      "topstories": 3,
+      "topic-5": 4
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 4,
-    "bestSeedRank": 4,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 3,
+    "bestSeedRank": 3,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Grupo armado ataca ocupação de mulheres em São Paulo",
   "summary": "Caso aconteceu em uma prédio ocupado pelo Movimento de Mulheres Olga Benario na noite deste domingo (6), na região do Bom Retiro;...",
@@ -28,13 +31,13 @@
     "ocupação",
     "mulheres",
     "armado",
-    "movimento",
+    "grupo",
     "homens",
-    "grupo"
+    "movimento"
   ],
   "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/ATAQUE-OCUPACAO-MULHERES.png?w=1200&h=630&crop=1",
   "publishedAt": "2026-12-07T02:57:00+00:00",
-  "updatedAt": "2026-12-08T09:21:48.852729+00:00",
+  "updatedAt": "2026-12-08T10:18:54.107156+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -137,20 +140,6 @@
       "bucket": "left"
     },
     {
-      "id": "article_51fa99dae677",
-      "title": "Grupo armado invade casarão ocupado por mulheres e crianças em São Paulo",
-      "description": "Um casarão ocupado por mulheres e crianças no bairro do Bom Retiro, em São Paulo, foi palco de um violento ataque na madrugada.",
-      "url": "https://record.r7.com/balanco-geral-manha/video/grupo-armado-invade-casarao-ocupado-por-mulheres-e-criancas-em-sao-paulo-07122026/",
-      "source": "R7",
-      "sourceCanonical": "R7",
-      "sourceDomain": "record.r7.com",
-      "publishedAt": "2026-12-07T10:51:04+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
-    },
-    {
       "id": "article_85e4563760c6",
       "title": "Polícia investiga casos de violência em ocupação de mulheres em SP",
       "description": "A Secretaria da Segurança Pública de São Paulo (SSP-SP) informou que investiga o confronto ocorrido no domingo (6) em uma ocupação do...",
@@ -165,6 +154,48 @@
       "bucket": "center"
     },
     {
+      "id": "article_51fa99dae677",
+      "title": "Grupo armado invade casarão ocupado por mulheres e crianças em São Paulo",
+      "description": "Um casarão ocupado por mulheres e crianças no bairro do Bom Retiro, em São Paulo, foi palco de um violento ataque na madrugada.",
+      "url": "https://record.r7.com/balanco-geral-manha/video/grupo-armado-invade-casarao-ocupado-por-mulheres-e-criancas-em-sao-paulo-07122026/",
+      "source": "R7",
+      "sourceCanonical": "R7",
+      "sourceDomain": "record.r7.com",
+      "publishedAt": "2026-12-07T10:51:04+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
+      "id": "article_17f4a643261a",
+      "title": "Grupo armado ataca ocupação de mulheres no centro de São Paulo",
+      "description": "Os registros mostram a violência contra as militantes que faziam a vigília da Ocupação da Mulher Operária Laudelina de Campos Melo Vive,...",
+      "url": "https://midianinja.org/grupo-armado-ataca-ocupacao-de-mulheres-no-centro-de-sao-paulo/",
+      "source": "Mídia NINJA",
+      "sourceCanonical": "Mídia NINJA",
+      "sourceDomain": "midianinja.org",
+      "publishedAt": "2026-12-07T19:33:56+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_c9bb9c9f277b",
+      "title": "Homens atacam ocupação de mulheres em SP com armas, pedras e paus",
+      "description": "De acordo com o movimento, mulheres que participam da ocupação tiveram fraturas como resultado das agressões e uma chegou a ser...",
+      "url": "https://jovempan.com.br/brasil/homens-atacam-ocupacao-de-mulheres-em-sp-com-armas-pedras-e-paus/",
+      "source": "Jovem Pan",
+      "sourceCanonical": "Jovem Pan",
+      "sourceDomain": "jovempan.com.br",
+      "publishedAt": "2026-12-07T23:27:24+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 9,
+      "bucket": "right"
+    },
+    {
       "id": "article_e43620abf890",
       "title": "Homens atacam ocupação de mulheres em SP e agridem integrantes",
       "description": "Assine para ter acesso ilimitado a todo o conteúdo do streaming O POVO+ e também do portal O POVO. Reportagens, filmes, séries, clube de...",
@@ -173,7 +204,7 @@
       "sourceCanonical": "O POVO+",
       "sourceDomain": "mais.opovo.com.br",
       "publishedAt": "2026-12-08T04:15:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -207,20 +238,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_c9bb9c9f277b",
-      "title": "Homens atacam ocupação de mulheres em SP com armas, pedras e paus",
-      "description": "De acordo com o movimento, mulheres que participam da ocupação tiveram fraturas como resultado das agressões e uma chegou a ser...",
-      "url": "https://jovempan.com.br/brasil/homens-atacam-ocupacao-de-mulheres-em-sp-com-armas-pedras-e-paus/",
-      "source": "Jovem Pan",
-      "sourceCanonical": "Jovem Pan",
-      "sourceDomain": "jovempan.com.br",
-      "publishedAt": "2026-12-07T23:27:24+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 9,
-      "bucket": "right"
-    },
-    {
       "id": "article_dd8902c48afb",
       "title": "Ocupação criada para acolher mulheres vítimas de violência sofre ataque armado em SP",
       "description": "Um imóvel público desativado no centro de São Paulo, reivindicado por mulheres para a criação de um espaço de acolhimento às vítimas...",
@@ -233,20 +250,6 @@
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
-    },
-    {
-      "id": "article_17f4a643261a",
-      "title": "Grupo armado ataca ocupação de mulheres no centro de São Paulo",
-      "description": "Os registros mostram a violência contra as militantes que faziam a vigília da Ocupação da Mulher Operária Laudelina de Campos Melo Vive,...",
-      "url": "https://midianinja.org/grupo-armado-ataca-ocupacao-de-mulheres-no-centro-de-sao-paulo/",
-      "source": "Mídia NINJA",
-      "sourceCanonical": "Mídia NINJA",
-      "sourceDomain": "midianinja.org",
-      "publishedAt": "2026-12-07T19:33:56+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     },
     {
       "id": "article_193b4828a9ab",
@@ -305,14 +308,14 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_8600e6bea49a",
-      "title": "Toda solidariedade ao Movimento Olga Benário e repúdio aos ataques contra mulheres em São Paulo",
-      "description": "A CSP-Conlutas manifesta total solidariedade às mulheres do Movimento Olga Benário, vítimas de um ataque armado neste domingo (6), no centro...",
-      "url": "https://cspconlutas.org.br/n/20896/toda-solidariedade-ao-movimento-olga-benario-e-repudio-aos-ataques-contra-mulheres-em-sao-paulo",
-      "source": "CSP-Conlutas",
-      "sourceCanonical": "CSP-Conlutas",
-      "sourceDomain": "cspconlutas.org.br",
-      "publishedAt": "2026-12-07T14:51:52+00:00",
+      "id": "article_b8e6e0db719d",
+      "title": "Ocupação de mulheres é atacada por grupo armado em São Paulo",
+      "description": "Integrantes do Movimento de Mulheres Olga Benario relatam disparos e agressões durante ação no Bom Retiro; coletivo afirma que houve...",
+      "url": "https://ultimosegundo.ig.com.br/2026-12-07/ocupacao-de-mulheres-e-atacada-por-grupo-armado-no-centro-de-sao-paulo.html",
+      "source": "iG Último Segundo",
+      "sourceCanonical": "iG Último Segundo",
+      "sourceDomain": "ultimosegundo.ig.com.br",
+      "publishedAt": "2026-12-07T19:17:00+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,

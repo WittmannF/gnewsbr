@@ -4,20 +4,23 @@
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pwMmFyR0VoSEt5NWxaSkxSX3RTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
     "home",
+    "topic-5",
     "topstories"
   ],
   "discovery": {
     "seedPages": [
       "home",
-      "topstories"
+      "topstories",
+      "topic-5"
     ],
     "seedRanks": {
-      "home": 3,
-      "topstories": 3
+      "home": 2,
+      "topstories": 2,
+      "topic-5": 6
     },
     "firstSeenSeedPage": "home",
-    "firstSeenRank": 3,
-    "bestSeedRank": 3,
+    "firstSeenRank": 2,
+    "bestSeedRank": 2,
     "isHomeTop": true,
     "isTopStoriesTop": true
   },
@@ -29,12 +32,12 @@
     "bolsonaro",
     "eduardo",
     "ferreira",
-    "filhos",
-    "critica"
+    "briga",
+    "direita"
   ],
   "imageUrl": "https://www.estadao.com.br/resizer/v2/LEDKWQ4ONVFW3LLYY7XMMWKBTA.jpg?quality=80&auth=c618fc01fa50ba15d5cda07315eda459375fbf92a7248234e454a81acbe26e20&width=1200&height=630&focal=2512,1144",
-  "publishedAt": "2026-12-04T23:22:39+00:00",
-  "updatedAt": "2026-12-08T08:23:16.044043+00:00",
+  "publishedAt": "2026-12-06T22:54:11+00:00",
+  "updatedAt": "2026-12-08T10:18:50.876150+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -67,6 +70,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_a2e760a2762a",
+      "title": "Valdemar entra em campo para apaziguar conflito entre Nikolas e filhos de Bolsonaro",
+      "description": "Presidente do PL embarca para os Estados Unidos na quinta-feira, 10, e pedirá trégua a Eduardo Bolsonaro nos recentes conflitos internos da...",
+      "url": "https://veja.abril.com.br/brasil/valdemar-entra-em-campo-para-apaziguar-conflito-entre-nikolas-e-filhos-de-bolsonaro/",
+      "source": "VEJA",
+      "sourceCanonical": "VEJA",
+      "sourceDomain": "veja.abril.com.br",
+      "publishedAt": "2026-12-08T10:01:16+00:00",
+      "postedLabel": "17 minutos atrás",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/04/Eduardo-Bolsonaro-e-Nikolas-Ferreira.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
       "id": "article_6df7a946531b",
       "title": "Eduardo critica Nikolas e vê erro em bolsonarismo \"não exercer o poder\"",
       "description": "Ex-deputado diz que antigo colega da Câmara usa marketing político para benefício próprio; em transmissão ao vivo, Eduardo Bolsonaro também...",
@@ -90,8 +107,50 @@
       "sourceDomain": "infomoney.com.br",
       "publishedAt": "2026-12-07T16:18:18+00:00",
       "postedLabel": "hoje",
-      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/03/Nikolas-Ferreira-e-Flavio-Bolsonaro_Marcos-Oliveira_Agencia-Senado-768x574.jpg.webp",
+      "imageUrl": null,
       "spectrumScore": 6,
+      "bucket": "center"
+    },
+    {
+      "id": "article_d4ed512d99d7",
+      "title": "Josias de Souza: Irmãos Bolsonaro mastigam aliados com apetite canibal",
+      "description": "Os irmãos Bolsonaro tornaram-se uma evidência de que a arrogância sobe à cabeça quando encontra um espaço vazio. Flávio, Eduardo e Carlos...",
+      "url": "https://noticias.uol.com.br/colunas/josias-de-souza/2026/12/06/irmaos-bolsonaro-mastigam-aliados-com-apetite-canibal.htm",
+      "source": "UOL Notícias",
+      "sourceCanonical": "UOL Notícias",
+      "sourceDomain": "noticias.uol.com.br",
+      "publishedAt": "2026-12-06T22:54:11+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_5c6dcecdca7f",
+      "title": "Análise: Deus, pátria, família e unfollow",
+      "description": "Um setor da direita brasileira se estapeia no jardim-político-de-infância numa modalidade contemporânea de crise política: a diplomática do...",
+      "url": "https://sbtnews.sbt.com.br/colunas/coluna-do-tulio/analise-deus-patria-familia-e-unfollow",
+      "source": "SBT News",
+      "sourceCanonical": "SBT",
+      "sourceDomain": "sbtnews.sbt.com.br",
+      "publishedAt": "2026-12-07T11:35:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 6,
+      "bucket": "center"
+    },
+    {
+      "id": "article_c9ff7bd72ca4",
+      "title": "Flávio se afasta dos irmãos e elogia Nikolas: “Aguerrido e preparado”",
+      "description": "Senador, contudo, diz que deputado mineiro “ainda precisa melhorar um pouco no futebol, mas tem futuro nos gramados também!”",
+      "url": "https://www.poder360.com.br/poder-congresso/flavio-se-afasta-dos-irmaos-e-elogia-nikolas-aguerrido-e-preparado/",
+      "source": "Poder360",
+      "sourceCanonical": "Poder360",
+      "sourceDomain": "poder360.com.br",
+      "publishedAt": "2026-12-08T10:01:57+00:00",
+      "postedLabel": "16 minutos atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
       "bucket": "center"
     },
     {
@@ -103,10 +162,24 @@
       "sourceCanonical": "Folha de S.Paulo",
       "sourceDomain": "www1.folha.uol.com.br",
       "publishedAt": "2026-12-08T03:20:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 4,
       "bucket": "centerLeft"
+    },
+    {
+      "id": "article_1e68302cd49a",
+      "title": "Gazeta Agora: Flávio Bolsonaro dispara contra antigos aliados e expõe racha na direita",
+      "description": "O Gazeta Agora, jornal ao vivo da Gazeta do Povo, destaca que Flávio manda recado a quem abandona o bolsonarismo. O senador Flávio Bolsonaro...",
+      "url": "https://www.gazetadopovo.com.br/gazeta-agora/gazeta-agora-flavio-bolsonaro-dispara-contra-antigos-aliados-e-expoe-racha-na-direita/",
+      "source": "Gazeta do Povo",
+      "sourceCanonical": "Gazeta do Povo",
+      "sourceDomain": "gazetadopovo.com.br",
+      "publishedAt": "2026-12-07T19:14:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 8,
+      "bucket": "centerRight"
     },
     {
       "id": "article_158707c37de8",
@@ -117,7 +190,7 @@
       "sourceCanonical": "Santa Catarina em Pauta",
       "sourceDomain": "santacatarinaempauta.com.br",
       "publishedAt": "2026-12-07T09:00:00+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -137,17 +210,17 @@
       "bucket": "left"
     },
     {
-      "id": "article_5c6dcecdca7f",
-      "title": "Análise: Deus, pátria, família e unfollow",
-      "description": "Um setor da direita brasileira se estapeia no jardim-político-de-infância numa modalidade contemporânea de crise política: a diplomática do...",
-      "url": "https://sbtnews.sbt.com.br/colunas/coluna-do-tulio/analise-deus-patria-familia-e-unfollow",
-      "source": "SBT News",
-      "sourceCanonical": "SBT",
-      "sourceDomain": "sbtnews.sbt.com.br",
-      "publishedAt": "2026-12-07T11:35:00+00:00",
-      "postedLabel": "hoje",
+      "id": "article_0b14ce753b0d",
+      "title": "Crise entre Bolsonaros e Nikolas expõe disputa pelo futuro da direita",
+      "description": "Belo Horizonte – Numa disputa que saiu de vez dos bastidores, os filhos do ex-presidente Jair Bolsonaro (PL) estão acusando o...",
+      "url": "https://www.metropoles.com/minas-gerais/crise-entre-bolsonaros-e-nikolas-expoe-disputa-pelo-futuro-da-direita",
+      "source": "Metrópoles",
+      "sourceCanonical": "Metrópoles",
+      "sourceDomain": "metropoles.com",
+      "publishedAt": "2026-12-08T05:00:00+00:00",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
-      "spectrumScore": 6,
+      "spectrumScore": 5,
       "bucket": "center"
     },
     {
@@ -193,20 +266,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_8793dacf7554",
-      "title": "Filhos de Bolsonaro e Nikolas perto do ponto de não retorno: “Traíras”",
-      "description": "Morando nos EUA, Eduardo fez live de quase uma hora para criticar Nikolas Ferreira (PL-MG) e a estadual Ana Campagnolo (PL-SC)",
-      "url": "https://www.metropoles.com/colunas/andreza-matais/filhos-de-bolsonaro-e-nikolas-perto-do-ponto-de-nao-retorno-trairas",
-      "source": "Metrópoles",
-      "sourceCanonical": "Metrópoles",
-      "sourceDomain": "metropoles.com",
-      "publishedAt": "2026-12-07T19:53:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_13912b1c6c35",
       "title": "Eduardo Bolsonaro alfineta Nikolas e aponta 'falta de hierarquia' no PL",
       "description": "Filho do ex-presidente voltou a criticar aliados que tentam desvincular a direita do bolsonarismo e cobrou mudanças na dinâmica interna do...",
@@ -221,18 +280,18 @@
       "bucket": "center"
     },
     {
-      "id": "article_bc5f00e7b108",
-      "title": "Nikolas deixa de seguir Eduardo, Carlos e Jair Renan em rede social",
-      "description": "Deputado mantém apenas Jair, Michelle e Flávio Bolsonaro no Instagram após críticas por desejar sucesso a Trabuco. Leia no Poder360.",
-      "url": "https://www.poder360.com.br/poder-congresso/nikolas-deixa-de-seguir-eduardo-carlos-e-jair-renan-em-rede-social/",
-      "source": "Poder360",
-      "sourceCanonical": "Poder360",
-      "sourceDomain": "poder360.com.br",
-      "publishedAt": "2026-12-04T23:22:39+00:00",
-      "postedLabel": "3 dias atrás",
+      "id": "article_76892773f3be",
+      "title": "Flávio Bolsonaro cobra lealdade e critica afastamento do bolsonarismo",
+      "description": "Senador publicou texto nas redes sociais com indiretas a antigos aliados da direita. Felipe Delmondes Especial para o Diário.",
+      "url": "https://www.dgabc.com.br/Noticia/4372795/flavio-bolsonaro-cobra-lealdade-e-critica-afastamento-do-bolsonarismo",
+      "source": "Diário do Grande ABC",
+      "sourceCanonical": "Diário do Grande ABC",
+      "sourceDomain": "dgabc.com.br",
+      "publishedAt": "2026-12-07T13:22:00+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_c26e3a843299",
@@ -243,95 +302,39 @@
       "sourceCanonical": "Money Report",
       "sourceDomain": "moneyreport.com.br",
       "publishedAt": "2026-12-08T03:03:04+00:00",
-      "postedLabel": "5 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_901b4dc29ad3",
-      "title": "Carlos Bolsonaro critica Nikolas e cobra providências do PL",
-      "description": "O senador eleito Carlos Bolsonaro (PL-SC) criticou o deputado federal Nikolas Ferreira (PL-MG) e cobrou providências do presidente do...",
-      "url": "https://veronoticias.com/politica/carlos-bolsonaro-critica-nikolas-e-cobra-providencias-do-pl/",
-      "source": "Vero Notícias",
-      "sourceCanonical": "Vero Notícias",
-      "sourceDomain": "veronoticias.com",
-      "publishedAt": "2026-12-07T23:08:16+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
     },
     {
-      "id": "article_b6cc18ca66a5",
-      "title": "Ana Campagnolo entra na disputa pelo espólio de Jair Bolsonaro",
-      "description": "Ana Campagnolo contesta Flávio Bolsonaro e expõe divisão na direita. Jorginho Mello busca investidores para a ViaMar no Catar.",
-      "url": "https://www.gcd.com.br/colunista/gcd-politica-com-upiara-boschi/ana-campagnolo-entra-na-disputa-pelo-espolio-de-jair-bolsonaro/",
-      "source": "Portal GCD",
-      "sourceCanonical": "Portal GCD",
-      "sourceDomain": "gcd.com.br",
-      "publishedAt": "2026-12-07T12:03:00+00:00",
+      "id": "article_a58a14cc0947",
+      "title": "Nikolas Ferreira e irmãos Bolsonaro travam nova briga na direita; entenda",
+      "description": "O estopim mais recente é uma divergência sobre como a oposição ao governo Lula deve tratar a escolha de Luiz Carlos Trabuco para o comando...",
+      "url": "https://www.jornaldocomercio.com/politica/2026/12/1273084-nikolas-ferreira-e-irmaos-bolsonaro-travam-nova-briga-na-direita-entenda.html",
+      "source": "Jornal do Comércio",
+      "sourceCanonical": "Jornal do Comércio",
+      "sourceDomain": "jornaldocomercio.com",
+      "publishedAt": "2026-12-07T17:20:07+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_2562f8b4113b",
-      "title": "Em meio a críticas, Nikolas publica reflexão sobre humildade",
-      "description": "Em meio às críticas que vem recebendo de integrantes da família Bolsonaro, o deputado federal Nikolas Ferreira (PL-MG) publicou uma reflexão...",
-      "url": "https://pleno.news/brasil/politica-nacional/em-meio-a-criticas-nikolas-publica-reflexao-sobre-humildade.html",
-      "source": "Pleno.News",
-      "sourceCanonical": "Pleno.News",
-      "sourceDomain": "pleno.news",
-      "publishedAt": "2026-12-07T23:01:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 9,
-      "bucket": "right"
-    },
-    {
-      "id": "article_e1c517d15316",
-      "title": "Presidente do PL-MG admite clima estranho entre Nikolas Ferreira e filhos de Bolsonaro",
-      "description": "O presidente do Partido Liberal de Minas Gerais, deputado estadual Antônio Carlos Arantes, admitiu publicamente que há um estranhamento...",
-      "url": "https://www.radio96fmns.com.br/noticia/presidente-do-pl-mg-admite-clima-estranho-entre-nikolas-ferreira-e-filhos-de-bol-kf54758",
-      "source": "www.radio96fmns.com.br",
-      "sourceCanonical": "www.radio96fmns.com.br",
-      "sourceDomain": "radio96fmns.com.br",
-      "publishedAt": "2026-12-07T17:19:51+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_2f6f76df8e9b",
-      "title": "PL nacional dividido entre Família Bolsonaro, Valdemar da Costa Neto e Nikolas Ferreira",
-      "description": "As decisões internas do PL tomadas pelo presidente nacional Valdemar da Costa Neto não têm agradado nada os filhos do ex-presidente Jair...",
-      "url": "https://portalmakingof.com.br/pl-nacional-dividido-entre-familia-bolsonaro-valdemar-da-costa-neto-e-nikolas-ferreira/",
-      "source": "Portal Making Of",
-      "sourceCanonical": "Portal Making Of",
-      "sourceDomain": "portalmakingof.com.br",
-      "publishedAt": "2026-12-08T05:33:47+00:00",
-      "postedLabel": "2 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
+      "spectrumScore": 5,
+      "bucket": "center"
     }
   ],
   "spectrum": {
     "min": 2,
     "max": 9,
-    "average": 5.69,
-    "knownCount": 13,
-    "unknownCount": 7,
+    "average": 5.62,
+    "knownCount": 16,
+    "unknownCount": 4,
     "buckets": {
       "left": 1,
       "centerLeft": 1,
-      "center": 8,
-      "centerRight": 1,
-      "right": 2,
-      "unknown": 7
+      "center": 10,
+      "centerRight": 3,
+      "right": 1,
+      "unknown": 4
     }
   },
   "scores": {
@@ -343,7 +346,6 @@
   "flags": [
     "Alta cobertura",
     "Ampla diversidade editorial",
-    "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ]
 }
