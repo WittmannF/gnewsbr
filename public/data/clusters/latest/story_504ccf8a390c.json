@@ -3,20 +3,26 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lyNlpiS0VoR2VORTVnV0JOSDZDZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lyNlpiS0VoR2VORTVnV0JOSDZDZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "home",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "home",
+      "topstories",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 3
+      "home": 2,
+      "topstories": 2,
+      "topic-5": 2
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 3,
-    "bestSeedRank": 3,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 2,
+    "bestSeedRank": 2,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Vinicius Drumond é morto a tiros na Barra da Tijuca",
   "summary": "Filho de Luizinho Drumond, ele era apontado como integrante da nova cúpula do jogo do bicho. Leia no Poder360.",
@@ -31,7 +37,7 @@
   ],
   "imageUrl": "https://static.poder360.com.br/uploads/2026/12/Vinicius-Drumond-Bicheiro-1200x675.jpg",
   "publishedAt": "2026-12-08T15:39:03+00:00",
-  "updatedAt": "2026-12-09T07:25:17.302082+00:00",
+  "updatedAt": "2026-12-09T08:26:34.501288+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -44,7 +50,7 @@
       "sourceCanonical": "Poder360",
       "sourceDomain": "poder360.com.br",
       "publishedAt": "2026-12-09T03:34:16+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": "https://static.poder360.com.br/uploads/2026/12/Vinicius-Drumond-Bicheiro-1200x675.jpg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -72,7 +78,7 @@
       "sourceCanonical": "O Globo",
       "sourceDomain": "oglobo.globo.com",
       "publishedAt": "2026-12-09T07:10:49+00:00",
-      "postedLabel": "14 minutos atrás",
+      "postedLabel": "uma hora atrás",
       "imageUrl": "https://s2-oglobo.glbimg.com/xi65MNogwVXlf__qYWSsBiK_SJI=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/8/W/OSQjdBTqqbeLBkFbcPQg/montagem-1796781870698.jpg",
       "spectrumScore": 6,
       "bucket": "center"
@@ -190,20 +196,6 @@
       "bucket": "left"
     },
     {
-      "id": "article_a2641c1b3f92",
-      "title": "Contraventor Vinicius Drumond é executado em shopping no Rio",
-      "description": "Assine para ter acesso ilimitado a todo o conteúdo do streaming O POVO+ e também do portal O POVO. Reportagens, filmes, séries, clube de...",
-      "url": "https://mais.opovo.com.br/jornal/farol/2026/12/09/contraventor-vinicius-drumond-e-executado-em-shopping-no-rio.html",
-      "source": "O POVO+",
-      "sourceCanonical": "O POVO+",
-      "sourceDomain": "mais.opovo.com.br",
-      "publishedAt": "2026-12-09T04:15:00+00:00",
-      "postedLabel": "3 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_6b851678c0f3",
       "title": "Bicheiro morto no Rio sobreviveu a atentado com mais de 30 tiros em 2025",
       "description": "Vinicius Drumond, assassinado nesta terça-feira (8), sofreu ferimentos leves após ter seu carro blindado atingido por disparos na Barra da...",
@@ -218,6 +210,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_a2641c1b3f92",
+      "title": "Contraventor Vinicius Drumond é executado em shopping no Rio",
+      "description": "Assine para ter acesso ilimitado a todo o conteúdo do streaming O POVO+ e também do portal O POVO. Reportagens, filmes, séries, clube de...",
+      "url": "https://mais.opovo.com.br/jornal/farol/2026/12/09/contraventor-vinicius-drumond-e-executado-em-shopping-no-rio.html",
+      "source": "O POVO+",
+      "sourceCanonical": "O POVO+",
+      "sourceDomain": "mais.opovo.com.br",
+      "publishedAt": "2026-12-09T04:15:00+00:00",
+      "postedLabel": "4 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
       "id": "article_cbed1179f355",
       "title": "Morto a tiros em shopping no RJ, Vinicius Drumond já havia sido alvo de atentado em 2025",
       "description": "Ataque ocorrido em julho do ano passado deixou o carro blindado do contraventor com pelo menos 30 marcas de tiros; ele foi assassinado nesta...",
@@ -230,20 +236,6 @@
       "imageUrl": null,
       "spectrumScore": 9,
       "bucket": "right"
-    },
-    {
-      "id": "article_2841d68c9109",
-      "title": "Quem foi Luizinho Drumond, pai de Vinicius Drumond, morto a tiros no RJ",
-      "description": "Bicheiro foi um dos nomes mais influentes do carnaval carioca e patrono da escola de samba Imperatriz Leopoldinense.",
-      "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/quem-foi-luizinho-drumond-pai-de-vinicius-drumond-morto-a-tiros-no-rj-1.3810625",
-      "source": "Diário do Nordeste",
-      "sourceCanonical": "Diário do Nordeste",
-      "sourceDomain": "diariodonordeste.verdesmares.com.br",
-      "publishedAt": "2026-12-08T21:06:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
     },
     {
       "id": "article_f7cb88758377",
@@ -276,7 +268,7 @@
     {
       "id": "article_bf0adaf28a8e",
       "title": "Herdeiro do jogo do bicho no Rio, Vinicius Drumond é morto a tiros em shopping",
-      "description": "O bicheiro Vinicius Pereira Drumond, de 38 anos, foi assassinado a tiros, na manhã desta terça-feira (8), no estacionamento subterrâneo do...",
+      "description": "Vinicius Drumond era apontado como um dos integrantes da nova cúpula do jogo do bicho e já havia sobrevivido a um atentado em 2025.",
       "url": "https://www.gazetadopovo.com.br/brasil/herdeiro-do-jogo-do-bicho-no-rio-vinicius-drumond-e-morto-a-tiros-em-shopping/",
       "source": "Gazeta do Povo",
       "sourceCanonical": "Gazeta do Povo",
@@ -286,6 +278,20 @@
       "imageUrl": null,
       "spectrumScore": 8,
       "bucket": "centerRight"
+    },
+    {
+      "id": "article_6df89077c9dc",
+      "title": "Máfia do jogo do bicho acumula assassinatos no Rio desde o século passado",
+      "description": "Execuções de contraventores e familiares atravessam décadas e envolvem disputas por territórios, pontos de jogo ilegal e heranças.",
+      "url": "https://www.metropoles.com/brasil/mafia-do-jogo-do-bicho-acumula-assassinatos-no-rio-desde-o-seculo-passado",
+      "source": "Metrópoles",
+      "sourceCanonical": "Metrópoles",
+      "sourceDomain": "metropoles.com",
+      "publishedAt": "2026-12-09T07:30:00+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_6cc1d3ad559e",
@@ -302,30 +308,30 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_8dcb49c27a84",
-      "title": "O detalhe que intriga a polícia do Rio na execução do bicheiro Vinícius Drumond",
-      "description": "Herdeiro de Luizinho Drumond foi assassinado na tarde desta terça (8), no estacionamento de um luxuoso shopping na Barra da Tijuca.",
-      "url": "https://revistaforum.com.br/brasil/detalhe-intriga-policia-bicheiro-vinicius-drumond/",
-      "source": "Revista Fórum",
-      "sourceCanonical": "Revista Fórum",
-      "sourceDomain": "revistaforum.com.br",
-      "publishedAt": "2026-12-08T21:33:35+00:00",
+      "id": "article_9e1c0a29f782",
+      "title": "Polícia investiga por que Vinicius Drumond estava sem escolta e utilizava carro sem blindagem",
+      "description": "Morto nesta terça-feira, 8, o contraventor já havia sofrido um atentado na Barra da Tijuca em julho do ano passado.",
+      "url": "https://www.terra.com.br/noticias/policia-investiga-por-que-vinicius-drumond-estava-sem-escolta-e-utilizava-carro-sem-blindagem,42a2a5da063ea060d5d56eaeec66154c286on4uu.html",
+      "source": "Terra",
+      "sourceCanonical": "Terra",
+      "sourceDomain": "terra.com.br",
+      "publishedAt": "2026-12-08T19:22:00+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
+      "spectrumScore": 5,
+      "bucket": "center"
     }
   ],
   "spectrum": {
     "min": 2,
     "max": 9,
-    "average": 5.18,
+    "average": 5.41,
     "knownCount": 17,
     "unknownCount": 3,
     "buckets": {
-      "left": 3,
-      "centerLeft": 2,
-      "center": 8,
+      "left": 2,
+      "centerLeft": 1,
+      "center": 10,
       "centerRight": 3,
       "right": 1,
       "unknown": 3
