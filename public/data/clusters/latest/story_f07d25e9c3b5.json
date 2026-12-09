@@ -3,23 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lheVl1NUVoRUlfWE1oZmpEWHZDZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lheVl1NUVoRUlfWE1oZmpEWHZDZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-3",
-    "topic-5"
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
+      "home": 1,
+      "topstories": 1,
       "topic-3": 1,
       "topic-5": 1
     },
-    "firstSeenSeedPage": "topic-3",
+    "firstSeenSeedPage": "home",
     "firstSeenRank": 1,
     "bestSeedRank": 1,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Câmara e Senado devem votar pacote de ajuste fiscal nesta quarta",
   "summary": "O imposto para big techs integra o ajuste fiscal e prevê alíquota de 5% para gigantes com receita global acima de 750 milhões de euros;...",
@@ -28,13 +34,13 @@
     "fiscal",
     "pacote",
     "ajuste",
+    "senado",
     "lula",
-    "pec",
-    "mercado"
+    "pec"
   ],
   "imageUrl": "https://s2-g1.glbimg.com/0853L-9NU2HGVqKVMHApGBRtA6c=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/B/tGdtF1SYqinxOLeEsFBA/globo-canal-4-20261123-2000-frame-67842.jpeg",
-  "publishedAt": "2026-12-06T08:00:46+00:00",
-  "updatedAt": "2026-12-09T07:25:11.470555+00:00",
+  "publishedAt": "2026-12-07T19:30:00+00:00",
+  "updatedAt": "2026-12-09T09:23:16.954930+00:00",
   "sourceCount": 18,
   "articleCount": 20,
   "articles": [
@@ -47,9 +53,37 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-12-09T03:02:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": "https://s2-g1.glbimg.com/0853L-9NU2HGVqKVMHApGBRtA6c=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/B/tGdtF1SYqinxOLeEsFBA/globo-canal-4-20261123-2000-frame-67842.jpeg",
       "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_eb6e558b185b",
+      "title": "Governo Lula negocia reforço em PEC para cortar despesas, e Congresso quer reduzir trava a 1,5%",
+      "description": "Equipe econômica também discute correção na base de cálculo para evitar salto em gastos quando gatilhos forem desativados.",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-negocia-reforco-em-pec-para-cortar-despesas-e-congresso-quer-reduzir-trava-a-15.shtml",
+      "source": "Folha de S.Paulo",
+      "sourceCanonical": "Folha de S.Paulo",
+      "sourceDomain": "www1.folha.uol.com.br",
+      "publishedAt": "2026-12-09T07:00:00+00:00",
+      "postedLabel": "2 horas atrás",
+      "imageUrl": "https://f.i.uol.com.br/fotografia/2026/12/08/17967826116b18ba1320367_1796782611_3x2_rt.jpg",
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
+    },
+    {
+      "id": "article_f5f17b938cad",
+      "title": "Copom vai fazer preço? O que fazer com renda fixa, Bolsa e dólar após pacote fiscal",
+      "description": "Especialistas indicam pós-fixados como base da carteira; na Bolsa, setores defensivos são os preferidos.",
+      "url": "https://www.infomoney.com.br/onde-investir/pacote-fiscal-copom-o-que-fazer-renda-fixa-bolsa-dolar/",
+      "source": "InfoMoney",
+      "sourceCanonical": "InfoMoney",
+      "sourceDomain": "infomoney.com.br",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2024/11/2024-11-29T114716Z_1_LYNXNPEKAS0GN_RTROPTP_4_BACEN-EXTERNO.jpg?fit=1920%2C1279&quality=70&strip=all",
+      "spectrumScore": 6,
       "bucket": "center"
     },
     {
@@ -61,80 +95,10 @@
       "sourceCanonical": "BBC News Brasil",
       "sourceDomain": "bbc.com",
       "publishedAt": "2026-12-08T09:02:14+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/7dd3/live/55f29fe0-f29c-11f1-918b-51fd73eb36cb.jpg",
       "spectrumScore": 4,
       "bucket": "centerLeft"
-    },
-    {
-      "id": "article_eb6e558b185b",
-      "title": "Governo Lula negocia reforço em PEC para cortar despesas, e Congresso quer reduzir trava a 1,5%",
-      "description": "Equipe econômica também discute correção na base de cálculo para evitar salto em gastos quando gatilhos forem desativados.",
-      "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-negocia-reforco-em-pec-para-cortar-despesas-e-congresso-quer-reduzir-trava-a-15.shtml",
-      "source": "Folha de S.Paulo",
-      "sourceCanonical": "Folha de S.Paulo",
-      "sourceDomain": "www1.folha.uol.com.br",
-      "publishedAt": "2026-12-09T07:00:00+00:00",
-      "postedLabel": "25 minutos atrás",
-      "imageUrl": "https://f.i.uol.com.br/fotografia/2026/12/08/17967826116b18ba1320367_1796782611_3x2_rt.jpg",
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
-    },
-    {
-      "id": "article_f4e408ec4551",
-      "title": "Big techs criticam \"taxa da internet\" e veem efeito sobre consumidores",
-      "description": "Projeto apresentado no âmbito da nova rodada de ajuste fiscal cria cobrança de 5% sobre receita bruta das empresas de tecnologia e busca...",
-      "url": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/politica/big-techs-criticam-taxa-da-internet-e-veem-efeito-sobre-consumidores/",
-      "source": "CNN Brasil",
-      "sourceCanonical": "CNN Brasil",
-      "sourceDomain": "cnnbrasil.com.br",
-      "publishedAt": "2026-12-08T14:17:09+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/Redes-sociais-prejudicam-democracia-ao-espalharem-boatos-diz-pesquisa.jpg?w=1200&h=630&crop=1",
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_c72e98a978dc",
-      "title": "O que o mercado aprovou e o que rejeitou no novo pacote de ajuste fiscal do governo",
-      "description": "O novo pacote fiscal anunciado pelo governo trouxe alguns avanços em relação às expectativas iniciais, especialmente por introduzir...",
-      "url": "https://www.infomoney.com.br/mercados/o-que-o-mercado-aprovou-e-o-que-rejeitou-no-novo-pacote-de-ajuste-fiscal-do-governo/",
-      "source": "InfoMoney",
-      "sourceCanonical": "InfoMoney",
-      "sourceDomain": "infomoney.com.br",
-      "publishedAt": "2026-12-08T08:00:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
-    },
-    {
-      "id": "article_7adee7c107c0",
-      "title": "Pacote fiscal abre caminho para Lula cumprir promessas",
-      "description": "Pobres são os mais beneficiados por controle de juros e inflação. Congresso precisará contribuir com ajustes.",
-      "url": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/pacote-fiscal-abre-caminho-para-lula-cumprir-promessas.ghtml",
-      "source": "O GLOBO",
-      "sourceCanonical": "O Globo",
-      "sourceDomain": "oglobo.globo.com",
-      "publishedAt": "2026-12-07T20:52:12+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
-    },
-    {
-      "id": "article_93bfabed9c59",
-      "title": "O mercado nunca está satisfeito com Lula, mas só a esquerda não pode cobrar",
-      "description": "Da indicação de Trabuco à pressão sobre os direitos sociais, a Faria Lima expõe uma contradição da democracia brasileira: o peso do dinheiro...",
-      "url": "https://iclnoticias.com.br/mercado-nunca-esta-satisfeito-com-lula/",
-      "source": "ICL Notícias",
-      "sourceCanonical": "ICL Notícias",
-      "sourceDomain": "iclnoticias.com.br",
-      "publishedAt": "2026-12-06T08:00:46+00:00",
-      "postedLabel": "2 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
     },
     {
       "id": "article_831ba3560574",
@@ -145,10 +109,24 @@
       "sourceCanonical": "Estadão",
       "sourceDomain": "estadao.com.br",
       "publishedAt": "2026-12-08T08:30:00+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
+    },
+    {
+      "id": "article_8f229a13b11b",
+      "title": "Desidratação do pacote fiscal seria irresponsabilidade",
+      "description": "Como se viu pela reação dos economistas, o novo pacote fiscal apresentado pelo governo ainda é insuficiente para resgatar a confiança no...",
+      "url": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/desidratacao-do-pacote-fiscal-seria-irresponsabilidade.ghtml",
+      "source": "O GLOBO",
+      "sourceCanonical": "O Globo",
+      "sourceDomain": "oglobo.globo.com",
+      "publishedAt": "2026-12-09T03:33:31+00:00",
+      "postedLabel": "5 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 6,
+      "bucket": "center"
     },
     {
       "id": "article_6bc7d008d6fd",
@@ -165,18 +143,18 @@
       "bucket": "left"
     },
     {
-      "id": "article_8c6e76e1abd3",
-      "title": "Novo pacote fiscal avança no Congresso: negociações passam por acordo para reduzir corte de emendas",
-      "description": "Deputados aprovam por 318 a 153 a urgência da proposta que taxa bancos e big techs, que pode ser votada hoje; no Senado, corte nas emendas...",
-      "url": "https://oglobo.globo.com/economia/noticia/2026/12/09/novo-pacote-fiscal-avanca-no-congresso-negociacoes-passam-por-acordo-para-reduzir-corte-de-emendas.ghtml",
-      "source": "O GLOBO",
-      "sourceCanonical": "O Globo",
-      "sourceDomain": "oglobo.globo.com",
-      "publishedAt": "2026-12-09T07:02:08+00:00",
-      "postedLabel": "23 minutos atrás",
+      "id": "article_f7d432839e3f",
+      "title": "O que a Folha pensa: Lula desperdiça chance de melhorar as expectativas",
+      "description": "Pacote fiscal mantém gastos em trajetória insustentável; teto de 1,8% não resolve problema fundamental.",
+      "url": "https://www1.folha.uol.com.br/opiniao/2026/12/lula-desperdica-chance-de-melhorar-as-expectativas.shtml",
+      "source": "Folha de S.Paulo",
+      "sourceCanonical": "Folha de S.Paulo",
+      "sourceDomain": "www1.folha.uol.com.br",
+      "publishedAt": "2026-12-09T01:00:00+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
     },
     {
       "id": "article_53ca77a242ba",
@@ -187,10 +165,24 @@
       "sourceCanonical": "Estadão",
       "sourceDomain": "estadao.com.br",
       "publishedAt": "2026-12-09T06:02:00+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
+    },
+    {
+      "id": "article_6c174a0f5c57",
+      "title": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
+      "description": "O plenário da Câmara dos Deputados aprovou, nesta terça-feira (8), o regime de urgência do projeto de lei (PL) 6155/2026, que traz medidas...",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
+      "source": "Agência Brasil",
+      "sourceCanonical": "Agência Brasil",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "publishedAt": "2026-12-09T01:09:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_d8505ccecf00",
@@ -207,14 +199,28 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_bc581b6e4d7a",
-      "title": "Jaques Wagner apresenta PEC de ajuste fiscal com economia anual de R$ 78,4 bi — Senado Notícias",
-      "description": "O senador Jaques Wagner (PT-BA) apresentou nesta terça-feira (8) a proposta de emenda à Constituição com as medidas de ajuste fiscal...",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/jaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi",
-      "source": "Senado Federal",
-      "sourceCanonical": "Senado Federal",
-      "sourceDomain": "www12.senado.leg.br",
-      "publishedAt": "2026-12-08T22:26:36+00:00",
+      "id": "article_555c035b5530",
+      "title": "Congresso e governo fecham acordo por corte de R$ 10,8 bi em emendas",
+      "description": "Os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União Brasil-AP), fecharam acordo com a equipe...",
+      "url": "https://www.poder360.com.br/poder-congresso/congresso-e-governo-fecham-acordo-por-corte-de-r-108-bi-em-emendas/",
+      "source": "Poder360",
+      "sourceCanonical": "Poder360",
+      "sourceDomain": "poder360.com.br",
+      "publishedAt": "2026-12-09T03:11:46+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_ff55f17a7eb3",
+      "title": "Aumento de impostos: Veja setores que vão pagar mais com novo ajuste fiscal",
+      "description": "Novo pacote de ajuste inclui PEC e projeto de lei para elevar arrecadação por meio de taxação de alguns setores e controlar despesas...",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/aumento-de-impostos-veja-setores-que-vao-pagar-mais-com-novo-ajuste-fiscal/",
+      "source": "CNN Brasil",
+      "sourceCanonical": "CNN Brasil",
+      "sourceDomain": "cnnbrasil.com.br",
+      "publishedAt": "2026-12-08T12:29:15+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 5,
@@ -235,18 +241,18 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_6c174a0f5c57",
-      "title": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
-      "description": "O plenário da Câmara dos Deputados aprovou, nesta terça-feira (8), o regime de urgência do projeto de lei (PL) 6155/2026, que traz medidas...",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
-      "source": "Agência Brasil",
-      "sourceCanonical": "Agência Brasil",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "publishedAt": "2026-12-09T01:09:00+00:00",
+      "id": "article_c2d31b883b2e",
+      "title": "Quais brigas o governo compra com seu novo pacote fiscal",
+      "description": "Medidas apresentadas pela equipe econômica incluem corte de emendas parlamentares e taxação de big techs, bancos e agentes do agro.",
+      "url": "https://www.nexojornal.com.br/expresso/2026/12/08/pacote-ajuste-fiscal-governo-imposto-novo-ajuste-fiscal",
+      "source": "Nexo Jornal",
+      "sourceCanonical": "Nexo Jornal",
+      "sourceDomain": "nexojornal.com.br",
+      "publishedAt": "2026-12-09T01:49:26+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
     },
     {
       "id": "article_06dfd41039bd",
@@ -261,34 +267,6 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_b531951dbefc",
-      "title": "Marinho critica pacote fiscal e cobra ajuste de contas dos Três Poderes",
-      "description": "O líder da oposição no Senado, Rogério Marinho (PL-RN), criticou nesta 3ª feira (8.dez.2026) o novo pacote fiscal do governo do presidente...",
-      "url": "https://www.poder360.com.br/poder-congresso/marinho-critica-pacote-fiscal-e-cobra-ajuste-de-contas-dos-tres-poderes/",
-      "source": "Poder360",
-      "sourceCanonical": "Poder360",
-      "sourceDomain": "poder360.com.br",
-      "publishedAt": "2026-12-09T02:26:36+00:00",
-      "postedLabel": "4 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_c2d31b883b2e",
-      "title": "Quais brigas o governo compra com seu novo pacote fiscal",
-      "description": "Medidas apresentadas pela equipe econômica incluem corte de emendas parlamentares e taxação de big techs, bancos e agentes do agro.",
-      "url": "https://www.nexojornal.com.br/expresso/2026/12/08/pacote-ajuste-fiscal-governo-imposto-novo-ajuste-fiscal",
-      "source": "Nexo Jornal",
-      "sourceCanonical": "Nexo Jornal",
-      "sourceDomain": "nexojornal.com.br",
-      "publishedAt": "2026-12-09T01:49:26+00:00",
-      "postedLabel": "5 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
     },
     {
       "id": "article_f01e389f7512",
@@ -317,21 +295,49 @@
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
+    },
+    {
+      "id": "article_bc581b6e4d7a",
+      "title": "Jaques Wagner apresenta PEC de ajuste fiscal com economia anual de R$ 78,4 bi — Senado Notícias",
+      "description": "O senador Jaques Wagner (PT-BA) apresentou nesta terça-feira (8) a proposta de emenda à Constituição com as medidas de ajuste fiscal...",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/jaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi",
+      "source": "Senado Federal",
+      "sourceCanonical": "Senado Federal",
+      "sourceDomain": "www12.senado.leg.br",
+      "publishedAt": "2026-12-08T22:26:36+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_56dbf2344647",
+      "title": "Senado articula fim do fundo eleitoral e retomada do financiamento empresarial de campanhas",
+      "description": "Medida vem sendo discutida por senadores de diversas legendas, com o aval do presidente do Senado, Davi Alcolumbre.",
+      "url": "https://www.jota.info/legislativo/senado-articula-fim-do-fundo-eleitoral-e-retomada-do-financiamento-empresarial-de-campanhas",
+      "source": "JOTA Info",
+      "sourceCanonical": "JOTA Info",
+      "sourceDomain": "jota.info",
+      "publishedAt": "2026-12-09T00:20:45+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 1,
     "max": 7,
-    "average": 4.94,
-    "knownCount": 16,
-    "unknownCount": 4,
+    "average": 5,
+    "knownCount": 15,
+    "unknownCount": 5,
     "buckets": {
-      "left": 2,
-      "centerLeft": 3,
-      "center": 8,
+      "left": 1,
+      "centerLeft": 4,
+      "center": 7,
       "centerRight": 3,
       "right": 0,
-      "unknown": 4
+      "unknown": 5
     }
   },
   "scores": {
