@@ -10,11 +10,11 @@
       "topic-8"
     ],
     "seedRanks": {
-      "topic-8": 24
+      "topic-8": 22
     },
     "firstSeenSeedPage": "topic-8",
-    "firstSeenRank": 24,
-    "bestSeedRank": 24,
+    "firstSeenRank": 22,
+    "bestSeedRank": 22,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -27,11 +27,11 @@
     "rio",
     "renova",
     "energia",
-    "mme"
+    "regras"
   ],
   "imageUrl": "https://s2-oglobo.glbimg.com/uaYHUdL06_81ISWACw83ZAB-hF0=/800x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/5/E/yWSjtCRaGPsq21NYCBKw/getimagecontent.jpg",
   "publishedAt": "2026-12-08T11:26:07+00:00",
-  "updatedAt": "2026-12-09T21:39:27.133668+00:00",
+  "updatedAt": "2026-12-09T22:38:48.728166+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -78,6 +78,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_5e324bd6d46e",
+      "title": "Ministério de Minas e Energia renova concessão da Enel Distribuição Rio por mais 30 anos Por Reuters",
+      "description": "SÃO PAULO, 8 Dez (Reuters) - O ministro de Minas e Energia, Alexandre Silveira, assinou a renovação da concessão de distribuição de energia...",
+      "url": "https://br.investing.com/news/stock-market-news/ministerio-de-minas-e-energia-renova-concessao-da-enel-distribuicao-rio-por-mais-30-anos-2148924",
+      "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "sourceCanonical": "Investing.com Brasil",
+      "sourceDomain": "br.investing.com",
+      "publishedAt": "2026-12-09T00:07:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_9d047dbc0767",
       "title": "O ministro é de Belo Horizonte: Enel Rio seguirá operando até 2056 após renovação do contrato pelo Mini...",
       "description": "O novo acordo estabelece mecanismos para cobrança imediata em casos de instabilidade e reforça a proteção ao consumidor.",
@@ -86,20 +100,6 @@
       "sourceCanonical": "Jornal do Brasil",
       "sourceDomain": "jb.com.br",
       "publishedAt": "2026-12-09T10:41:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_d2d2cdcc590d",
-      "title": "MME renova concessão da Enel Rio por mais 30 anos",
-      "description": "O Ministério de Minas e Energia (MME) informou, nessa terça-feira (08), a renovação da concessão de distribuição de energia elétrica da Ampla Energ...",
-      "url": "https://tribunadepetropolis.com.br/noticias/mme-renova-concessao-da-enel-rio-por-mais-30-anos/",
-      "source": "Tribuna de Petrópolis",
-      "sourceCanonical": "Tribuna de Petrópolis",
-      "sourceDomain": "tribunadepetropolis.com.br",
-      "publishedAt": "2026-12-09T12:00:17+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
@@ -129,7 +129,7 @@
       "sourceDomain": "poder360.com.br",
       "publishedAt": "2026-12-09T06:39:44+00:00",
       "postedLabel": "hoje",
-      "imageUrl": "https://static.poder360.com.br/uploads/2026/09/enel-sp-fachada-1-1200x675.png",
+      "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
     },
@@ -142,7 +142,7 @@
       "sourceCanonical": "A Tribuna RJ",
       "sourceDomain": "atribunarj.com.br",
       "publishedAt": "2026-12-09T17:04:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -226,7 +226,7 @@
       "sourceCanonical": "O Diário de Teresópolis",
       "sourceDomain": "netdiario.com.br",
       "publishedAt": "2026-12-09T19:49:15+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -310,7 +310,7 @@
       "sourceCanonical": "redemrio.com.br",
       "sourceDomain": "redemrio.com.br",
       "publishedAt": "2026-12-09T17:38:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -319,23 +319,23 @@
   "spectrum": {
     "min": 4,
     "max": 6,
-    "average": 5.2,
-    "knownCount": 5,
-    "unknownCount": 15,
+    "average": 5.17,
+    "knownCount": 6,
+    "unknownCount": 14,
     "buckets": {
       "left": 0,
       "centerLeft": 1,
-      "center": 4,
+      "center": 5,
       "centerRight": 0,
       "right": 0,
-      "unknown": 15
+      "unknown": 14
     }
   },
   "scores": {
     "coverageDiversity": 40,
     "spectrumBalance": 38,
     "headlineDivergence": 76,
-    "confidence": 90
+    "confidence": 93
   },
   "flags": [
     "Alta cobertura",
