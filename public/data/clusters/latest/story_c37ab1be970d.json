@@ -3,39 +3,45 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pyazRITEVoRmtDd0JUWk5oWmtDZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pyazRITEVoRmtDd0JUWk5oWmtDZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-3",
-    "topic-5"
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 16,
-      "topic-5": 2
+      "home": 4,
+      "topstories": 4,
+      "topic-3": 14,
+      "topic-5": 3
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 16,
-    "bestSeedRank": 2,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
+    "bestSeedRank": 3,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Prefeito Marcos Abrahão é morto a tiros em Rio Bonito",
   "summary": "Marcos Abrahão era suplente de Valdeci Paiva, morto em 2003; cassado pela Assembleia Legislativa, recuperou o mandato na Justiça e foi...",
-  "topic": "Rio · Prefeito",
+  "topic": "Prefeito · Rio",
   "topicKeywords": [
-    "rio",
     "prefeito",
+    "rio",
     "bonito",
     "marcos",
     "abrahão",
-    "assassinato"
+    "deputado"
   ],
   "imageUrl": "https://s2-oglobo.glbimg.com/xbvFE2HdLFuH2P1nODn1P3yUJgw=/3072x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/A/l/pvDA9PQke9s3SDIA96Iw/39207591-2501.2003-eurico-dantas-ext-po-inhauma-sepultamento-do-pastor-antonio-valdeci-de-pa.jpg",
   "publishedAt": "2026-12-09T10:26:49+00:00",
-  "updatedAt": "2026-12-10T11:22:58.798541+00:00",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-10T12:29:37.167295+00:00",
+  "sourceCount": 20,
   "articleCount": 20,
   "articles": [
     {
@@ -53,6 +59,34 @@
       "bucket": "center"
     },
     {
+      "id": "article_d5ba659570b8",
+      "title": "Novas imagens mostram momento em que criminoso armado corre na direção do prefeito Marcos Abrahão",
+      "description": "Novas imagens de câmeras de segurança mostram, de um ângulo diferente e mais próximo, o segundo criminoso que participou do ataque contra o...",
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/cameras-seguranca-ataque-prefeito-marcos-abrahao.ghtml",
+      "source": "G1",
+      "sourceCanonical": "G1",
+      "sourceDomain": "g1.globo.com",
+      "publishedAt": "2026-12-10T10:23:15+00:00",
+      "postedLabel": "2 horas atrás",
+      "imageUrl": "https://s2-g1.glbimg.com/uHOWHfRiILY9TFyTdf1nayTN2EM=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/V/cRq5ttRSaVnQEvhTRuFw/abrahao.jpeg",
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_4f3caab77f4f",
+      "title": "MPRJ acompanha investigações sobre morte do prefeito de Rio Bonito",
+      "description": "Inquérito ficará a cargo do Grupo de Atuação Especializada de Combate ao Crime Organizado (Gaeco), em conjunto com as autoridades...",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mprj-acompanha-investigacoes-sobre-morte-do-prefeito-de-rio-bonito",
+      "source": "Agência Brasil",
+      "sourceCanonical": "Agência Brasil",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "publishedAt": "2026-12-10T10:48:00+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://imagens.ebc.com.br/b-kb9Xji95p2Uh_qmSLlQU9ZNLw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/07/gaeco-sp_copy.jpg?itok=4lOS1C7_",
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_acbecc9aa0a1",
       "title": "Quem era Marcos Abrahão, prefeito assassinado no Rio de Janeiro",
       "description": "Político foi sargento da Polícia Militar e acumulou cinco mandados seguidos como deputado estadual; Foi o vereador mais votado da história...",
@@ -61,24 +95,10 @@
       "sourceCanonical": "Folha de S.Paulo",
       "sourceDomain": "www1.folha.uol.com.br",
       "publishedAt": "2026-12-09T12:28:00+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": "https://f.i.uol.com.br/fotografia/2026/12/09/17968139336b19346dc8288_1796813933_3x2_lg.jpg",
       "spectrumScore": 4,
       "bucket": "centerLeft"
-    },
-    {
-      "id": "article_9debe562f69d",
-      "title": "Vereador que estava com prefeito de Rio Bonito no momento do assassinato posta homenagem: 'Juntos nos bons e nos maus momentos'",
-      "description": "Parlamentar estava ao lado de Marcos Abrahão quando ele foi assassinado, segundo primo do prefeito; em publicação, Carlos Guarda relembrou...",
-      "url": "https://oglobo.globo.com/rio/noticia/2026/12/10/vereador-que-estava-com-prefeito-de-rio-bonito-no-momento-do-assassinato-posta-homenagem-juntos-nos-bons-e-nos-maus-momentos.ghtml",
-      "source": "O GLOBO",
-      "sourceCanonical": "O Globo",
-      "sourceDomain": "oglobo.globo.com",
-      "publishedAt": "2026-12-10T10:00:01+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": "https://s2-oglobo.glbimg.com/Qz9TrtIEMmjj6JRFR2mm-oCzH-E=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/11/03/15320311",
-      "spectrumScore": 6,
-      "bucket": "center"
     },
     {
       "id": "article_a5bb740c86fc",
@@ -89,20 +109,6 @@
       "sourceCanonical": "Estadão",
       "sourceDomain": "estadao.com.br",
       "publishedAt": "2026-12-09T13:32:41+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": "https://www.estadao.com.br/resizer/v2/M44WNT3AXBBMLLH2ED5ODNFL6A.png?quality=80&auth=1e6dde992a1390a79c6dd7adaf30e27fd9c56a18b654409449f562609f745f62&width=1200&height=630&focal=311,212",
-      "spectrumScore": 7,
-      "bucket": "centerRight"
-    },
-    {
-      "id": "article_a8da97a3c39f",
-      "title": "Prefeito de Rio Bonito é assassinado a tiros durante caminhada na cidade #BalançoGeral #Shorts",
-      "description": "Utilizamos cookies e tecnologia para aprimorar sua experiência de navegação de acordo com oAviso de Privacidade. FECHAR. comscoreComplete.",
-      "url": "https://record.r7.com/balanco-geral/prefeito-de-rio-bonito-e-assassinado-a-tiros-durante-caminhada-na-cidade-balancogeral-shorts-09122026/",
-      "source": "R7",
-      "sourceCanonical": "R7",
-      "sourceDomain": "record.r7.com",
-      "publishedAt": "2026-12-09T16:11:55+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 7,
@@ -117,24 +123,24 @@
       "sourceCanonical": "Extra",
       "sourceDomain": "extra.globo.com",
       "publishedAt": "2026-12-10T10:00:00+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
     },
     {
-      "id": "article_4f3caab77f4f",
-      "title": "MPRJ acompanha investigações sobre morte do prefeito de Rio Bonito",
-      "description": "Inquérito ficará a cargo do Grupo de Atuação Especializada de Combate ao Crime Organizado (Gaeco), em conjunto com as autoridades...",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mprj-acompanha-investigacoes-sobre-morte-do-prefeito-de-rio-bonito",
-      "source": "Agência Brasil",
-      "sourceCanonical": "Agência Brasil",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "publishedAt": "2026-12-10T10:48:00+00:00",
-      "postedLabel": "34 minutos atrás",
+      "id": "article_f54f3b1cd205",
+      "title": "Polícia analisa imagens para identificar atirador que matou prefeito de Rio Bonito (RJ)",
+      "description": "O prefeito de Rio Bonito, Marcos Abrahão, foi assassinado enquanto caminhava com o vereador Carlos Guarda. Um homem saiu de um carro e...",
+      "url": "https://record.r7.com/cidade-alerta-rj/video/policia-analisa-imagens-para-identificar-atirador-que-matou-prefeito-de-rio-bonito-rj-09122026/",
+      "source": "R7",
+      "sourceCanonical": "R7",
+      "sourceDomain": "record.r7.com",
+      "publishedAt": "2026-12-09T22:38:57+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
+      "spectrumScore": 7,
+      "bucket": "centerRight"
     },
     {
       "id": "article_41c24a778953",
@@ -165,20 +171,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_3fc11ac75459",
-      "title": "Filho do prefeito de Rio Bonito é detido após assassinato do pai no RJ",
-      "description": "Marcos Abrahão Filho teria pegado o celular do pai na cena do crime durante um momento de suposto surto.",
-      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/filho-do-prefeito-de-rio-bonito-e-detido-apos-assassinato-do-pai-no-rj",
-      "source": "Metrópoles",
-      "sourceCanonical": "Metrópoles",
-      "sourceDomain": "metropoles.com",
-      "publishedAt": "2026-12-09T17:00:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_3c40093e1d4f",
       "title": "Marcos Abrahão fez postagem de enfrentamento à criminalidade",
       "description": "Marcos Abrahão afirmou, em vídeo publicado nas redes sociais em junho, que não tinha medo de criminosos e prometeu combater o tráfico e a...",
@@ -191,6 +183,20 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_3fc11ac75459",
+      "title": "Filho do prefeito de Rio Bonito é detido após assassinato do pai no RJ",
+      "description": "Marcos Abrahão Filho teria pegado o celular do pai na cena do crime durante um momento de suposto surto.",
+      "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/filho-do-prefeito-de-rio-bonito-e-detido-apos-assassinato-do-pai-no-rj",
+      "source": "Metrópoles",
+      "sourceCanonical": "Metrópoles",
+      "sourceDomain": "metropoles.com",
+      "publishedAt": "2026-12-09T17:00:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_3fa30167fbaf",
@@ -249,6 +255,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_62851f6ab189",
+      "title": "Público detona 'Jornal Nacional' após texto de Renata Vasconcellos: 'Canalhice'",
+      "description": "A abertura do Jornal Nacional da quarta-feira (9) virou assunto nas redes. Ao noticiar três mortes em menos de 24 horas no Rio de Janeiro,...",
+      "url": "https://www.terra.com.br/diversao/tv/publico-detona-jornal-nacional-apos-texto-de-renata-vasconcellos-canalhice,acc05ddcbf2c73cfd6d9ed1f32fe5758y2sgyb8l.html",
+      "source": "Terra",
+      "sourceCanonical": "Terra",
+      "sourceDomain": "terra.com.br",
+      "publishedAt": "2026-12-10T11:24:00+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_e355354af52c",
       "title": "Prefeito de Rio Bonito (RJ), Marcos Abrahão é assassinado a tiros",
       "description": "Político foi morto enquanto caminhava por uma ciclovia; ele enfrentava um processo de cassação na Câmara em meio a uma crise financeira na...",
@@ -271,20 +291,6 @@
       "sourceCanonical": "O Dia",
       "sourceDomain": "odia.ig.com.br",
       "publishedAt": "2026-12-09T22:44:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_36c7b19489c5",
-      "title": "'Jornal Nacional' é detonado após texto polêmico lido por Renata Vasconcellos: 'Que vergonha'",
-      "description": "O QUE ESTÁ ACONTECENDO? Jornal Nacional enfrenta críticas pesadas por causa de texto lido por Renata Vasconcellos.",
-      "url": "https://www.terra.com.br/diversao/tv/jornal-nacional-e-detonado-apos-texto-polemico-lido-por-renata-vasconcellos-que-vergonha,eae68e999652909a73ca1e31d2edb1b4qwk8c0cb.html",
-      "source": "Terra",
-      "sourceCanonical": "Terra",
-      "sourceDomain": "terra.com.br",
-      "publishedAt": "2026-12-10T04:38:00+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 5,
@@ -322,7 +328,7 @@
   "spectrum": {
     "min": 4,
     "max": 7,
-    "average": 5.43,
+    "average": 5.36,
     "knownCount": 14,
     "unknownCount": 6,
     "buckets": {
