@@ -10,15 +10,15 @@
       "topic-9"
     ],
     "seedRanks": {
-      "topic-9": 17
+      "topic-9": 14
     },
     "firstSeenSeedPage": "topic-9",
-    "firstSeenRank": 17,
-    "bestSeedRank": 17,
+    "firstSeenRank": 14,
+    "bestSeedRank": 14,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
-  "title": "Notícias sobre IIS",
+  "title": "Falhas no software Microsoft IIS",
   "summary": "Atualização de segurança de emergência corrige uma falha crítica em um software responsável pela execução de sites e aplicativos web em...",
   "topic": "Falha · Microsoft",
   "topicKeywords": [
@@ -31,7 +31,7 @@
   ],
   "imageUrl": "https://conteudo.imguol.com.br/c/noticias/e9/2026/11/13/vista-interior-do-escritorio-da-microsoft-com-logotipo-em-parede-de-madeira-em-bruxelas-belgica-1794575694109_v2_615x300.jpg",
   "publishedAt": "2026-12-07T13:09:53+00:00",
-  "updatedAt": "2026-12-11T07:46:32.663612+00:00",
+  "updatedAt": "2026-12-11T08:47:08.590044+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -50,20 +50,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_28e1ea471a10",
-      "title": "Exploração automatizada no IIS horas após patch da Microsoft-Alerta de CVEs",
-      "description": "A Kaspersky registrou uma onda de ataques cibernéticos provavelmente automatizados por IA contra organizações em todo o mundo,...",
-      "url": "https://www.cisoadvisor.com.br/ataques-automatizados-falha-iis-patch-microsoft/",
-      "source": "CISO Advisor",
-      "sourceCanonical": "CISO Advisor",
-      "sourceDomain": "cisoadvisor.com.br",
-      "publishedAt": "2026-12-10T18:44:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_61f80a471bee",
       "title": "Falha crítica NemesIIS no ASP.NET registra tentativas de exploração poucas horas após divulgação",
       "description": "Identificada como CVE-2026-142748, com pontuação CVSS de 9,8, a falha permite a execução remota de código (RCE) sem autenticação em servidores Microsoft...",
@@ -74,6 +60,20 @@
       "publishedAt": "2026-12-09T13:35:50+00:00",
       "postedLabel": "ontem",
       "imageUrl": "https://static.wixstatic.com/media/02fa5c_0e5bf31d91374fcea713f7394000a2cb~mv2.png/v1/fill/w_1672,h_941,al_c,q_90/02fa5c_0e5bf31d91374fcea713f7394000a2cb~mv2.png",
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_28e1ea471a10",
+      "title": "Exploração automatizada no IIS horas após patch da Microsoft-Alerta de CVEs",
+      "description": "A Kaspersky registrou uma onda de ataques cibernéticos provavelmente automatizados por IA contra organizações em todo o mundo,...",
+      "url": "https://www.cisoadvisor.com.br/ataques-automatizados-falha-iis-patch-microsoft/",
+      "source": "CISO Advisor",
+      "sourceCanonical": "CISO Advisor",
+      "sourceDomain": "cisoadvisor.com.br",
+      "publishedAt": "2026-12-10T18:44:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
     },
@@ -101,6 +101,20 @@
       "sourceDomain": "br.tradingview.com",
       "publishedAt": "2026-12-09T17:21:50+00:00",
       "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_efbf3cf26891",
+      "title": "Zero-day no IIS CVE-2026-105519, Microsoft lança patch fora do ciclo",
+      "description": "O CVE-2026-105519 é uma vulnerabilidade crítica do IIS, o servidor web do Windows, que a Microsoft corrigiu em 10 de dezembro de 2026 com...",
+      "url": "https://pasqualepillitteri.it/pt/news/41662/zero-day-iis-cve-2026-105519-patch-fora-do-ciclo",
+      "source": "Pasquale Pillitteri",
+      "sourceCanonical": "Pasquale Pillitteri",
+      "sourceDomain": "pasqualepillitteri.it",
+      "publishedAt": "2026-12-11T08:30:43+00:00",
+      "postedLabel": "16 minutos atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -232,20 +246,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_36629d209e3d",
-      "title": "NemesIIS, falha crítica no IIS descoberta com os modelos Daybreak da OpenAI",
-      "description": "NemesIIS (CVE-2026-142748) é uma falha crítica do IIS e do ASP.NET avaliada em 9,8 em 10: basta um pedido HTTP para executar código.",
-      "url": "https://pasqualepillitteri.it/pt/news/41147/nemesiis-falha-iis-descoberta-modelos-daybreak-openai",
-      "source": "Pasquale Pillitteri",
-      "sourceCanonical": "Pasquale Pillitteri",
-      "sourceDomain": "pasqualepillitteri.it",
-      "publishedAt": "2026-12-09T13:48:56+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_f3eac85ad04e",
       "title": "Falha crítica NemesIIS no IIS da Microsoft já é explorada em massa",
       "description": "Uma falha crítica no ASP.NET apelidada de NemesIIS está sendo explorada em ataques em larga escala poucas horas depois de a Microsoft...",
@@ -302,15 +302,15 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_b9c5da459a2c",
-      "title": "Microsoft alerta sobre vulnerabilidade de dia zero CVE-2026-145693 no Exchange com pontuação CVSS de 9.3",
-      "description": "A Microsoft divulgou a vulnerabilidade de dia zero CVE-2026-145693 (CVSS 9.3) no Exchange Server SE, que está sendo explorada ativamente e...",
-      "url": "https://www.notebookcheck.info/Microsoft-alerta-sobre-vulnerabilidade-de-dia-zero-CVE-2026-145693-no-Exchange-com-pontuacao-CVSS-de-9-3.1471042.0.html",
-      "source": "Notebookcheck.info",
-      "sourceCanonical": "Notebookcheck.info",
-      "sourceDomain": "notebookcheck.info",
-      "publishedAt": "2026-12-08T00:19:00+00:00",
-      "postedLabel": "3 dias atrás",
+      "id": "article_eca0c5d9973a",
+      "title": "Falha crítica no software da Microsoft coloca empresas em alerta máximo",
+      "description": "O National Cyber Security Centre alertou que uma vulnerabilidade crítica no .Net Framework da Microsoft pode permitir que criminosos...",
+      "url": "https://www.mthoje.com.br/geral/id-741761/falha_critica_no_software_da_microsoft_coloca_empresas_em_alerta_maximo",
+      "source": "MT HOJE",
+      "sourceCanonical": "MT HOJE",
+      "sourceDomain": "mthoje.com.br",
+      "publishedAt": "2026-12-09T18:00:09+00:00",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
