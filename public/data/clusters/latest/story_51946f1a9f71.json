@@ -10,11 +10,11 @@
       "topic-8"
     ],
     "seedRanks": {
-      "topic-8": 53
+      "topic-8": 51
     },
     "firstSeenSeedPage": "topic-8",
-    "firstSeenRank": 53,
-    "bestSeedRank": 53,
+    "firstSeenRank": 51,
+    "bestSeedRank": 51,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -25,13 +25,13 @@
     "eua",
     "cannabis",
     "medicinal",
-    "thc",
     "pode",
-    "lei"
+    "lei",
+    "thc"
   ],
   "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/094a/live/582919a0-f4e6-11f1-b049-71404b6b1b11.jpg",
   "publishedAt": "2026-12-07T17:12:54+00:00",
-  "updatedAt": "2026-12-12T12:50:31.563326+00:00",
+  "updatedAt": "2026-12-12T13:44:29.483395+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -104,6 +104,20 @@
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_30b21c4256f2",
+      "title": "Nova lei dos EUA ameaça fornecimento de cannabis medicinal ao Brasil",
+      "description": "Imagem: Pfüderi/ Pixabay Uma nova legislação dos Estados Unidos, prevista para entrar em vigor nesta sexta-feira (11), preocupa empresas...",
+      "url": "https://rrmais.com.br/noticia/noticias/nova-lei-dos-eua-ameaca-fornecimento-de-cannabis-medicinal-ao-brasil",
+      "source": "RRMAIS",
+      "sourceCanonical": "RRMAIS",
+      "sourceDomain": "rrmais.com.br",
+      "publishedAt": "2026-12-10T19:45:00+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_70ead23a3cf4",
@@ -300,46 +314,31 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_ee90e54780fe",
-      "title": "Saiba como o novo limite de THC nos EUA afeta quem compra derivados do cânhamo",
-      "description": "247 – Uma lata de bebida com 10 miligramas de THC contém 25 vezes o limite que os Estados Unidos passaram a admitir em uma embalagem de...",
-      "url": "https://www.brasil247.com/politica-de-drogas/saiba-como-o-novo-limite-de-thc-nos-eua-afeta-quem-compra-derivados-do-canhamo/",
-      "source": "Brasil 247",
-      "sourceCanonical": "Brasil 247",
-      "sourceDomain": "brasil247.com",
-      "publishedAt": "2026-12-11T19:08:12+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 1,
-      "bucket": "left"
     }
   ],
   "spectrum": {
-    "min": 1,
+    "min": 4,
     "max": 7,
-    "average": 4.33,
-    "knownCount": 6,
-    "unknownCount": 14,
+    "average": 5,
+    "knownCount": 5,
+    "unknownCount": 15,
     "buckets": {
-      "left": 1,
+      "left": 0,
       "centerLeft": 2,
       "center": 2,
       "centerRight": 1,
       "right": 0,
-      "unknown": 14
+      "unknown": 15
     }
   },
   "scores": {
-    "coverageDiversity": 80,
-    "spectrumBalance": 99,
-    "headlineDivergence": 88,
-    "confidence": 93
+    "coverageDiversity": 60,
+    "spectrumBalance": 57,
+    "headlineDivergence": 79,
+    "confidence": 90
   },
   "flags": [
     "Alta cobertura",
-    "Ampla diversidade editorial",
     "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ]

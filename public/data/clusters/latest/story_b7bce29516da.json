@@ -3,20 +3,26 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lHbmZ6SUVoRnc2cllZcUtycjhTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lHbmZ6SUVoRnc2cllZcUtycjhTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-7"
+    "home",
+    "topic-7",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-7"
     ],
     "seedRanks": {
-      "topic-7": 3
+      "home": 3,
+      "topstories": 3,
+      "topic-7": 2
     },
-    "firstSeenSeedPage": "topic-7",
+    "firstSeenSeedPage": "home",
     "firstSeenRank": 3,
-    "bestSeedRank": 3,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "bestSeedRank": 2,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Congresso dos EUA aprova verba para evitar paralisação",
   "summary": "Proposta aprovada na Câmara dos Representantes, que estende financiamento para agências federais até 19 de março, segue agora para sanção do...",
@@ -31,7 +37,7 @@
   ],
   "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMB821Z-BASEIMAGE.jpg?w=800&h=538&crop=1",
   "publishedAt": "2025-10-02T07:00:00+00:00",
-  "updatedAt": "2026-12-12T12:43:38.843641+00:00",
+  "updatedAt": "2026-12-12T13:19:37.746568+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -58,7 +64,7 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-12-12T12:15:10+00:00",
-      "postedLabel": "28 minutos atrás",
+      "postedLabel": "uma hora atrás",
       "imageUrl": "https://s2-g1.glbimg.com/4IZ4hbgbLE_8lsBrDa5XWpyrmss=/5500x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/z/yPFNeXRhGHx0t90VRz6g/2026-10-20t184914z-1768336824-rc267oa3q3pp-rtrmadp-3-usa-trump.jpg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -86,7 +92,7 @@
       "sourceCanonical": "Jovem Pan",
       "sourceDomain": "jovempan.com.br",
       "publishedAt": "2026-12-12T10:13:28+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/01/donald-trump-3.jpg?w=1000&h=600&crop=1",
       "spectrumScore": 9,
       "bucket": "right"
@@ -128,7 +134,7 @@
       "sourceCanonical": "SBT",
       "sourceDomain": "sbtnews.sbt.com.br",
       "publishedAt": "2026-12-11T13:16:34+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
@@ -148,20 +154,6 @@
       "bucket": "centerRight"
     },
     {
-      "id": "article_7d4eedfa056e",
-      "title": "Derrotado nas urnas, Trump agora enfrenta risco de nova paralisação do governo",
-      "description": "Republicanos ainda controlam o Congresso dos EUA, mas divergem sobre a prorrogação das verbas. Trump ameaça retirar tropas e cortar ajuda...",
-      "url": "https://vermelho.org.br/2026/12/10/derrotado-nas-urnas-trump-agora-enfrenta-risco-de-nova-paralisacao-do-governo/",
-      "source": "Vermelho",
-      "sourceCanonical": "Vermelho",
-      "sourceDomain": "vermelho.org.br",
-      "publishedAt": "2026-12-10T14:28:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 1,
-      "bucket": "left"
-    },
-    {
       "id": "article_1de9fd326858",
       "title": "Senado dos EUA deve aprovar projeto de lei para evitar paralisação do governo",
       "description": "O ⁠Senado dos Estados Unidos, liderado pelos republicanos, ⁠deve votar nesta sexta-feira para prorrogar o financiamento do governo ‌e evitar...",
@@ -176,6 +168,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_7d4eedfa056e",
+      "title": "Derrotado nas urnas, Trump agora enfrenta risco de nova paralisação do governo",
+      "description": "Republicanos ainda controlam o Congresso dos EUA, mas divergem sobre a prorrogação das verbas. Trump ameaça retirar tropas e cortar ajuda...",
+      "url": "https://vermelho.org.br/2026/12/10/derrotado-nas-urnas-trump-agora-enfrenta-risco-de-nova-paralisacao-do-governo/",
+      "source": "Vermelho",
+      "sourceCanonical": "Vermelho",
+      "sourceDomain": "vermelho.org.br",
+      "publishedAt": "2026-12-10T14:28:00+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": 1,
+      "bucket": "left"
+    },
+    {
       "id": "article_ed210a2509a6",
       "title": "Senado dos EUA deve votar projeto para evitar paralisação do governo",
       "description": "Financiamento federal vence à meia-noite desta sexta (11); proposta aprovada pela Câmara prevê recursos até 19 de março de 2027. Para...",
@@ -184,7 +190,7 @@
       "sourceCanonical": "Istoé Dinheiro",
       "sourceDomain": "istoedinheiro.com.br",
       "publishedAt": "2026-12-11T12:51:47+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
@@ -226,7 +232,7 @@
       "sourceCanonical": "Folha de Pernambuco",
       "sourceDomain": "folhape.com.br",
       "publishedAt": "2026-12-12T11:10:00+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 4,
       "bucket": "centerLeft"
@@ -240,7 +246,7 @@
       "sourceCanonical": "Expresso",
       "sourceDomain": "expresso.pt",
       "publishedAt": "2026-12-12T08:04:11+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
