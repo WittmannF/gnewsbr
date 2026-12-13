@@ -10,28 +10,28 @@
       "topic-9"
     ],
     "seedRanks": {
-      "topic-9": 22
+      "topic-9": 23
     },
     "firstSeenSeedPage": "topic-9",
-    "firstSeenRank": 22,
-    "bestSeedRank": 22,
+    "firstSeenRank": 23,
+    "bestSeedRank": 23,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
-  "title": "Microsoft corrige falha crítica identificada como CVE-2026-105519",
+  "title": "Microsoft lança correções para falhas de segurança em servidores IIS",
   "summary": "A Microsoft lançou as atualizações de segurança fora do cronograma KB5143579 e KB5143578 para o Windows 11. Os pacotes corrigem a falha...",
   "topic": "Microsoft · Falha",
   "topicKeywords": [
     "microsoft",
     "falha",
-    "crítica",
     "windows",
     "iis",
-    "emergência"
+    "crítica",
+    "cve"
   ],
   "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTechnologyNews/tagreuters.com2025binary_LYNXMPEL6S15H-BASEIMAGE.jpg?w=800&h=532&crop=1",
   "publishedAt": "2026-08-12T07:00:00+00:00",
-  "updatedAt": "2026-12-13T20:42:18.560756+00:00",
+  "updatedAt": "2026-12-13T21:40:30.769750+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -73,7 +73,7 @@
       "sourceDomain": "cybersecbrazil.com.br",
       "publishedAt": "2026-12-09T13:45:44+00:00",
       "postedLabel": "4 dias atrás",
-      "imageUrl": null,
+      "imageUrl": "https://static.wixstatic.com/media/02fa5c_fc5c4d00d59a4c749a926a2046bf0ccf~mv2.png/v1/fill/w_1672,h_941,al_c,q_90/02fa5c_fc5c4d00d59a4c749a926a2046bf0ccf~mv2.png",
       "spectrumScore": null,
       "bucket": "unknown"
     },
@@ -90,20 +90,6 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_59eb3a0ddc2d",
-      "title": "Microsoft lança correção de emergência para falha alvo de ataques hackers",
-      "description": "Atualização de segurança de emergência corrige uma falha crítica em um software responsável pela execução de sites e aplicativos web em...",
-      "url": "https://www.uol.com.br/tilt/noticias/reuters/2026/12/10/microsoft-lanca-correcao-de-emergencia-para-falha-que-esta-sendo-alvo-de-ataques.htm",
-      "source": "UOL",
-      "sourceCanonical": "UOL Notícias",
-      "sourceDomain": "uol.com.br",
-      "publishedAt": "2026-12-10T21:21:29+00:00",
-      "postedLabel": "2 dias atrás",
-      "imageUrl": "https://conteudo.imguol.com.br/c/noticias/e9/2026/11/13/vista-interior-do-escritorio-da-microsoft-com-logotipo-em-parede-de-madeira-em-bruxelas-belgica-1794575694109_v2_615x300.jpg",
-      "spectrumScore": 5,
-      "bucket": "center"
     },
     {
       "id": "article_67787cd5fbe3",
@@ -204,20 +190,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_7fc2a64d1373",
-      "title": "Nova vulnerabilidade crítica do Windows está sendo explorada por hackers em onda massiva de ataques",
-      "description": "Apelidada de NemesIIS, vulnerabilidade permite roubar credenciais, instalar malwares e manter acesso aos servidores mesmo após a aplicação...",
-      "url": "https://www.hardware.com.br/tecnologia/vulnerabilidade-critica-windows-sendo-explorada-por-hackers/",
-      "source": "Hardware.com.br",
-      "sourceCanonical": "Hardware.com.br",
-      "sourceDomain": "hardware.com.br",
-      "publishedAt": "2026-12-11T14:38:26+00:00",
-      "postedLabel": "2 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_e16039abf628",
       "title": "OpenAI detalha resposta com auxílio de IA a falha crítica no NemesIIS",
       "description": "Pontos-chave NemesIIS é uma falha de execução remota de código pré-autenticação explorável com uma… Ver mais. NemesIIS é uma falha de...",
@@ -227,6 +199,20 @@
       "sourceDomain": "unite.ai",
       "publishedAt": "2026-12-09T02:57:04+00:00",
       "postedLabel": "4 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_7fc2a64d1373",
+      "title": "Nova vulnerabilidade crítica do Windows está sendo explorada por hackers em onda massiva de ataques",
+      "description": "Apelidada de NemesIIS, vulnerabilidade permite roubar credenciais, instalar malwares e manter acesso aos servidores mesmo após a aplicação...",
+      "url": "https://www.hardware.com.br/tecnologia/vulnerabilidade-critica-windows-sendo-explorada-por-hackers/",
+      "source": "Hardware.com.br",
+      "sourceCanonical": "Hardware.com.br",
+      "sourceDomain": "hardware.com.br",
+      "publishedAt": "2026-12-11T14:38:26+00:00",
+      "postedLabel": "2 dias atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -314,28 +300,42 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_f77292ae6086",
+      "title": "Falha no http.sys do Windows expõe machineKey de sites IIS (CVE-2026-145705)",
+      "description": "Pesquisadores da HWG Sababa e da Equixly publicaram em 8 de dezembro de 2026 os detalhes da CVE-2026-145705, apelidada de iis2bleed: uma...",
+      "url": "https://imasters.com.br/noticia/falha-no-http-sys-do-windows-expoe-machinekey-de-sites-iis-cve-2026-145705",
+      "source": "iMasters",
+      "sourceCanonical": "iMasters",
+      "sourceDomain": "imasters.com.br",
+      "publishedAt": "2026-12-09T12:23:00+00:00",
+      "postedLabel": "4 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 5,
     "max": 5,
     "average": 5,
-    "knownCount": 3,
-    "unknownCount": 17,
+    "knownCount": 2,
+    "unknownCount": 18,
     "buckets": {
       "left": 0,
       "centerLeft": 0,
-      "center": 3,
+      "center": 2,
       "centerRight": 0,
       "right": 0,
-      "unknown": 17
+      "unknown": 18
     }
   },
   "scores": {
     "coverageDiversity": 20,
     "spectrumBalance": 8,
     "headlineDivergence": 70,
-    "confidence": 84
+    "confidence": 81
   },
   "flags": [
     "Alta cobertura",
