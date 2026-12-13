@@ -3,18 +3,21 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pFbVpQTEVoRi1VV0xJZUlxVE1DZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pFbVpQTEVoRi1VV0xJZUlxVE1DZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-4"
+    "topic-4",
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "topic-4"
+      "topic-4",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-4": 3
+      "topic-4": 4,
+      "topic-5": 62
     },
     "firstSeenSeedPage": "topic-4",
-    "firstSeenRank": 3,
-    "bestSeedRank": 3,
+    "firstSeenRank": 4,
+    "bestSeedRank": 4,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -31,7 +34,7 @@
   ],
   "imageUrl": "https://s2-oglobo.glbimg.com/vUGzWxqQ06-WBC81ZxJ14c-ZmlA=/1800x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/t/I/xbpA0jSM21UJ87mUml4g/savefast.app-839691783-18638494627031014-4979538864950568279-n-1-.jpg",
   "publishedAt": "2026-12-01T08:00:00+00:00",
-  "updatedAt": "2026-12-13T10:24:50.953839+00:00",
+  "updatedAt": "2026-12-13T11:23:44.208153+00:00",
   "sourceCount": 19,
   "articleCount": 20,
   "articles": [
@@ -58,7 +61,7 @@
       "sourceCanonical": "GZH",
       "sourceDomain": "gauchazh.clicrbs.com.br",
       "publishedAt": "2026-12-13T05:06:58+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": "https://www.rbsdirect.com.br/filestore/0/7/1/7/7/1/6_5c4cea332e1814e/6177170_65115620a476730.jpg?w=1200&h=675",
       "spectrumScore": 5,
       "bucket": "center"
@@ -90,6 +93,20 @@
       "imageUrl": "https://p2.trrsf.com/image/fget/cf/950/534/images.terra.com/2026/12/12/mila-sem-txt-(1)-1huzxhzle0oxi.jpg",
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_5f775d2c8924",
+      "title": "Mila Seidl perde o pai pouco mais de dois meses após a morte de Lito Sousa: ‘Tomei outra pedrada’",
+      "description": "Em vídeo publicado nas redes sociais, Mila refletiu sobre o luto, agradeceu às mensagens de apoio e afirmou que ficará alguns dias afastada...",
+      "url": "https://www.estadao.com.br/brasil/mila-seidl-viuva-de-lito-sousa-perde-o-pai-pouco-mais-de-dois-meses-apos-a-morte-do-marido-npr/",
+      "source": "Estadão",
+      "sourceCanonical": "Estadão",
+      "sourceDomain": "estadao.com.br",
+      "publishedAt": "2026-12-13T11:04:50+00:00",
+      "postedLabel": "18 minutos atrás",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
     },
     {
       "id": "article_12ce109652b8",
@@ -300,41 +317,27 @@
       "imageUrl": null,
       "spectrumScore": 1,
       "bucket": "left"
-    },
-    {
-      "id": "article_453d609d77ea",
-      "title": "Viúva de Lito Sousa lamenta morte do pai: \"2026 levou meu coração\"",
-      "description": "Mila Seidl, viúva de Lito Sousa, anunciou nesta sexta-feira (11) a morte do pai e lamentou enfrentar mais uma perda em um intervalo de pouco...",
-      "url": "https://www.portaldoholanda.com.br/famosos-tv/viuva-de-lito-sousa-lamenta-morte-do-pai-2026-levou-meu-coracao",
-      "source": "Portal do Holanda",
-      "sourceCanonical": "Portal do Holanda",
-      "sourceDomain": "portaldoholanda.com.br",
-      "publishedAt": "2026-12-12T10:45:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 1,
-    "max": 6,
-    "average": 4.73,
-    "knownCount": 11,
-    "unknownCount": 9,
+    "max": 7,
+    "average": 4.92,
+    "knownCount": 12,
+    "unknownCount": 8,
     "buckets": {
       "left": 1,
       "centerLeft": 0,
       "center": 10,
-      "centerRight": 0,
+      "centerRight": 1,
       "right": 0,
-      "unknown": 9
+      "unknown": 8
     }
   },
   "scores": {
-    "coverageDiversity": 40,
-    "spectrumBalance": 72,
-    "headlineDivergence": 85,
+    "coverageDiversity": 60,
+    "spectrumBalance": 91,
+    "headlineDivergence": 88,
     "confidence": 95
   },
   "flags": [
