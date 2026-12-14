@@ -3,29 +3,23 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pDdkxYT0VoRUZqSkFCU0dSM09DZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pDdkxYT0VoRUZqSkFCU0dSM09DZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "home",
     "topic-5",
-    "topic-7",
-    "topstories"
+    "topic-7"
   ],
   "discovery": {
     "seedPages": [
-      "home",
-      "topstories",
       "topic-5",
       "topic-7"
     ],
     "seedRanks": {
-      "home": 4,
-      "topstories": 4,
-      "topic-5": 6,
+      "topic-5": 7,
       "topic-7": 5
     },
-    "firstSeenSeedPage": "home",
-    "firstSeenRank": 4,
-    "bestSeedRank": 4,
-    "isHomeTop": true,
-    "isTopStoriesTop": true
+    "firstSeenSeedPage": "topic-5",
+    "firstSeenRank": 7,
+    "bestSeedRank": 5,
+    "isHomeTop": false,
+    "isTopStoriesTop": false
   },
   "title": "Novo chanceler de Israel promete mudanças drásticas em primeira declaração",
   "summary": "Yair Lapid prevê alteração na política externa e na interação com a comunidade internacional, por exemplo, com o retorno de embaixadores à...",
@@ -40,7 +34,7 @@
   ],
   "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2024binary_LYNXMPEK670HA-FILEDIMAGE-e1797182867388.jpg?w=1200&h=630&crop=1",
   "publishedAt": "2026-12-13T12:48:00+00:00",
-  "updatedAt": "2026-12-13T23:18:52.170688+00:00",
+  "updatedAt": "2026-12-14T00:53:19.000996+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -52,8 +46,8 @@
       "source": "CNN Brasil",
       "sourceCanonical": "CNN Brasil",
       "sourceDomain": "cnnbrasil.com.br",
-      "publishedAt": "2026-12-13T17:28:12+00:00",
-      "postedLabel": "5 horas atrás",
+      "publishedAt": "2026-12-13T14:28:12+00:00",
+      "postedLabel": "hoje",
       "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2024binary_LYNXMPEK670HA-FILEDIMAGE-e1797182867388.jpg?w=1200&h=630&crop=1",
       "spectrumScore": 5,
       "bucket": "center"
@@ -81,7 +75,7 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-12-13T18:10:18+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": "https://s2-g1.glbimg.com/8kFMPy2cevliNyNAUxD4b9bY9Tg=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/z/zdsGhUQv2nE33xgjGC0A/montagem-horizontal-1280x720px-46-.jpg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -109,24 +103,10 @@
       "sourceCanonical": "Poder360",
       "sourceDomain": "poder360.com.br",
       "publishedAt": "2026-12-13T18:41:02+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
-    },
-    {
-      "id": "article_a115dcf2c9d6",
-      "title": "Novo governo de Israel critica \"tragédia humana\" em Gaza e colonos \"terroristas\" na Cisjordânia",
-      "description": "Ministro do Exterior Yair Lapid diz que situação de palestinos \"não contribui em nada para a segurança de Israel\" e critica \"colonos...",
-      "url": "https://www.dw.com/pt-br/novo-governo-de-israel-critica-trag%C3%A9dia-humana-em-gaza/a-80213922",
-      "source": "DW.com",
-      "sourceCanonical": "DW (Brasil)",
-      "sourceDomain": "dw.com",
-      "publishedAt": "2026-12-13T19:26:55+00:00",
-      "postedLabel": "3 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
     },
     {
       "id": "article_a2a13a4ae3e7",
@@ -137,18 +117,32 @@
       "sourceCanonical": "Gazeta do Povo",
       "sourceDomain": "gazetadopovo.com.br",
       "publishedAt": "2026-12-13T17:50:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 8,
       "bucket": "centerRight"
+    },
+    {
+      "id": "article_a115dcf2c9d6",
+      "title": "Novo governo de Israel critica \"tragédia humana\" em Gaza e colonos \"terroristas\" na Cisjordânia",
+      "description": "Ministro do Exterior Yair Lapid diz que situação de palestinos \"não contribui em nada para a segurança de Israel\" e critica \"colonos...",
+      "url": "https://www.dw.com/pt-br/novo-governo-de-israel-critica-trag%C3%A9dia-humana-em-gaza/a-80213922",
+      "source": "DW.com",
+      "sourceCanonical": "DW (Brasil)",
+      "sourceDomain": "dw.com",
+      "publishedAt": "2026-12-13T19:26:55+00:00",
+      "postedLabel": "5 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
     },
     {
       "id": "article_7ac1ccdccd12",
       "title": "Israel anuncia regresso do embaixador a Madrid e tenta recompor relações com Espanha",
       "description": "O novo Governo de Gadi Eisenkot anuncia o regresso da embaixadora israelita a Madrid e a reabertura da embaixada em Dublin, após anos de...",
       "url": "https://pt.euronews.com/2026/12/13/israel-anuncia-regresso-do-embaixador-a-madrid-e-tenta-recompor-relacoes-com-espanha",
-      "source": "Euronews",
-      "sourceCanonical": "Euronews",
+      "source": "Euronews.com",
+      "sourceCanonical": "Euronews.com",
       "sourceDomain": "pt.euronews.com",
       "publishedAt": "2026-12-13T15:54:33+00:00",
       "postedLabel": "hoje",
@@ -179,9 +173,37 @@
       "sourceCanonical": "Metrópoles",
       "sourceDomain": "metropoles.com",
       "publishedAt": "2026-12-13T19:11:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_93171711793d",
+      "title": "Jordânia diz a Israel que mudança positiva exige rever as políticas do governo anterior Por Reuters",
+      "description": "13 Dez (Reuters) - O ministro das Relações Exteriores da Jordânia afirmou ao seu novo homólogo israelense que, para alcançar uma mudança...",
+      "url": "https://br.investing.com/news/commodities-news/jordania-diz-a-israel-que-mudanca-positiva-exige-rever-as-politicas-do-governo-anterior-2152804",
+      "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "sourceCanonical": "Investing.com Brasil",
+      "sourceDomain": "br.investing.com",
+      "publishedAt": "2026-12-13T17:24:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_fad4b6f48532",
+      "title": "Tragédia humana: chanceler de Israel critica violência contra palestinos",
+      "description": "Novo ministro afirma querer mudar rumo de gestão \"catastrófica\" da diplomacia, mas nega criação de Estado palestino \"nos próximos anos\"",
+      "url": "https://sbtnews.sbt.com.br/noticia/mundo/tragedia-humana-chanceler-israel-violencia-palestinos",
+      "source": "SBT News",
+      "sourceCanonical": "SBT",
+      "sourceDomain": "sbtnews.sbt.com.br",
+      "publishedAt": "2026-12-13T13:50:46+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 6,
       "bucket": "center"
     },
     {
@@ -197,20 +219,6 @@
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
-    },
-    {
-      "id": "article_fad4b6f48532",
-      "title": "Tragédia humana: chanceler de Israel critica violência contra palestinos",
-      "description": "Novo ministro afirma querer mudar rumo de gestão \"catastrófica\" da diplomacia, mas nega criação de Estado palestino \"nos próximos anos\"",
-      "url": "https://sbtnews.sbt.com.br/noticia/mundo/tragedia-humana-chanceler-israel-violencia-palestinos",
-      "source": "SBT News",
-      "sourceCanonical": "SBT",
-      "sourceDomain": "sbtnews.sbt.com.br",
-      "publishedAt": "2026-12-13T13:50:46+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
     },
     {
       "id": "article_7ad4023e382a",
@@ -235,7 +243,7 @@
       "sourceCanonical": "Jornal do Comércio",
       "sourceDomain": "jornaldocomercio.com",
       "publishedAt": "2026-12-13T21:02:12+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -255,20 +263,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_93171711793d",
-      "title": "Jordânia diz a Israel que mudança positiva exige rever as políticas do governo anterior Por Reuters",
-      "description": "13 Dez (Reuters) - O ministro das Relações Exteriores da Jordânia afirmou ao seu novo homólogo israelense que, para alcançar uma mudança...",
-      "url": "https://br.investing.com/news/commodities-news/jordania-diz-a-israel-que-mudanca-positiva-exige-rever-as-politicas-do-governo-anterior-2152804",
-      "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "sourceCanonical": "Investing.com Brasil",
-      "sourceDomain": "br.investing.com",
-      "publishedAt": "2026-12-13T17:24:00+00:00",
-      "postedLabel": "5 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_db5af3f8f11a",
       "title": "Chanceler de Israel anuncia mudança na política externa e reconhece crise humanitária em Gaza",
       "description": "Em primeiro discurso no cargo, Lapid defendeu diálogo com outros países, mas afirmou que não há condições para a criação de um Estado...",
@@ -277,7 +271,7 @@
       "sourceCanonical": "Rádio Metrópole",
       "sourceDomain": "metro1.com.br",
       "publishedAt": "2026-12-13T20:40:00+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -297,6 +291,20 @@
       "bucket": "unknown"
     },
     {
+      "id": "article_5c1874a3acb0",
+      "title": "Novo chanceler de Israel promete mudanças, mas rejeita criação de Estado palestino",
+      "description": "Yair Lapid defendeu a responsabilização de colonos por ataques na Cisjordânia e anunciou mudanças na política externa após a saída de...",
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/novo-chanceler-de-israel-promete-mudancas-mas-rejeita-criacao-de-estado-palestino-904743/",
+      "source": "Jornal Opção",
+      "sourceCanonical": "Jornal Opção",
+      "sourceDomain": "jornalopcao.com.br",
+      "publishedAt": "2026-12-13T22:31:00+00:00",
+      "postedLabel": "2 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_032f0e7bac6f",
       "title": "Novo chanceler de Israel reconhece crise em Gaza, mas descarta Estado palestino",
       "description": "O novo ministro das Relações Exteriores de Israel, Yair Lapid, classificou a situação humanitária em Gaza como uma “tragédia humana”,...",
@@ -309,20 +317,6 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_5c1874a3acb0",
-      "title": "Novo chanceler de Israel promete mudanças, mas rejeita criação de Estado palestino",
-      "description": "Yair Lapid defendeu a responsabilização de colonos por ataques na Cisjordânia e anunciou mudanças na política externa após a saída de...",
-      "url": "https://www.jornalopcao.com.br/ultimas-noticias/novo-chanceler-de-israel-promete-mudancas-mas-rejeita-criacao-de-estado-palestino-904743/",
-      "source": "Jornal Opção",
-      "sourceCanonical": "Jornal Opção",
-      "sourceDomain": "jornalopcao.com.br",
-      "publishedAt": "2026-12-13T22:31:00+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
     }
   ],
   "spectrum": {
