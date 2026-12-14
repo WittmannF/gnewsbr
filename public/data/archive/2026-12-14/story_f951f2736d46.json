@@ -12,12 +12,12 @@
       "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 45,
-      "topic-5": 48
+      "topic-3": 42,
+      "topic-5": 55
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 45,
-    "bestSeedRank": 45,
+    "firstSeenRank": 42,
+    "bestSeedRank": 42,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -34,9 +34,9 @@
   ],
   "imageUrl": "https://www.estadao.com.br/resizer/v2/IL2HQWYHOJJRRIOYTVHSF5MZG4.jpg?quality=80&auth=23bfd8ef81cca01527ce5b69bb4caf2260dfccd97b736a2608a0c3def97ea6f9&width=1200&height=630&smart=true",
   "publishedAt": "2026-04-28T07:00:00+00:00",
-  "updatedAt": "2026-12-14T12:31:37.235806+00:00",
-  "sourceCount": 11,
-  "articleCount": 12,
+  "updatedAt": "2026-12-14T13:26:29.236359+00:00",
+  "sourceCount": 12,
+  "articleCount": 13,
   "articles": [
     {
       "id": "article_b50e66ae399c",
@@ -67,6 +67,20 @@
       "bucket": "right"
     },
     {
+      "id": "article_b9876774ccdb",
+      "title": "Alessandro Vieira aponta acordão de ‘grande impunidade’ no caso Master",
+      "description": "Senador sustenta que articulação entre Poderes busca blindar autoridades e critica interferência na PF.",
+      "url": "https://www.brasil247.com/brasilia/alessandro-vieira-aponta-acordao-de-grande-impunidade-no-caso-master/",
+      "source": "Brasil 247",
+      "sourceCanonical": "Brasil 247",
+      "sourceDomain": "brasil247.com",
+      "publishedAt": "2026-12-13T15:40:19+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": "https://www.brasil247.com/wp-content/uploads/2026/12/55629681962_4853d893c5_o.jpg?w=1200&quality=88&strip=all",
+      "spectrumScore": 1,
+      "bucket": "left"
+    },
+    {
       "id": "article_999c4cc918ca",
       "title": "Vieira diz que reeleição de Alcolumbre trava investigação do caso Master",
       "description": "Para Alessandro Vieira, novo mandato de Alcolumbre na presidência do Senado bloqueia CPI e pedidos de impeachment contra ministros do STF.",
@@ -89,7 +103,7 @@
       "sourceCanonical": "aGazeta Bahia",
       "sourceDomain": "agazetabahia.com",
       "publishedAt": "2026-12-14T10:39:30+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -107,20 +121,6 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_b9876774ccdb",
-      "title": "Alessandro Vieira aponta acordão de ‘grande impunidade’ no caso Master",
-      "description": "Senador sustenta que articulação entre Poderes busca blindar autoridades e critica interferência na PF.",
-      "url": "https://www.brasil247.com/brasilia/alessandro-vieira-aponta-acordao-de-grande-impunidade-no-caso-master/",
-      "source": "Brasil 247",
-      "sourceCanonical": "Brasil 247",
-      "sourceDomain": "brasil247.com",
-      "publishedAt": "2026-12-13T15:40:19+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": "https://www.brasil247.com/wp-content/uploads/2026/12/55629681962_4853d893c5_o.jpg?w=1200&quality=88&strip=all",
-      "spectrumScore": 1,
-      "bucket": "left"
     },
     {
       "id": "article_3f4930b847a0",
@@ -205,31 +205,46 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_4e6fd1ec2652",
+      "title": "Alessandro Vieira vê acordão entre Poderes para evitar punição no STF no caso Master",
+      "description": "O senador Alessandro Vieira (MDB-SE) afirma que há uma articulação entre setores dos Três Poderes para evitar a responsabilização de...",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/13/alessandro-vieira-ve-acordao-entre-poderes-para-evitar-punicao-no-stf-no-caso-master.htm",
+      "source": "UOL Notícias",
+      "sourceCanonical": "UOL Notícias",
+      "sourceDomain": "noticias.uol.com.br",
+      "publishedAt": "2026-12-13T16:51:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     }
   ],
   "spectrum": {
     "min": 1,
     "max": 10,
-    "average": 5.6,
-    "knownCount": 5,
+    "average": 5.5,
+    "knownCount": 6,
     "unknownCount": 7,
     "buckets": {
       "left": 2,
       "centerLeft": 0,
-      "center": 0,
+      "center": 1,
       "centerRight": 2,
       "right": 1,
       "unknown": 7
     }
   },
   "scores": {
-    "coverageDiversity": 60,
+    "coverageDiversity": 80,
     "spectrumBalance": 100,
     "headlineDivergence": 97,
-    "confidence": 84
+    "confidence": 89
   },
   "flags": [
     "Alta cobertura",
+    "Ampla diversidade editorial",
     "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ]
