@@ -10,11 +10,11 @@
       "topic-7"
     ],
     "seedRanks": {
-      "topic-7": 49
+      "topic-7": 52
     },
     "firstSeenSeedPage": "topic-7",
-    "firstSeenRank": 49,
-    "bestSeedRank": 49,
+    "firstSeenRank": 52,
+    "bestSeedRank": 52,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -25,13 +25,13 @@
     "gaza",
     "ataques",
     "mortos",
-    "israelenses",
     "ataque",
-    "jogador"
+    "jogador",
+    "israelenses"
   ],
   "imageUrl": "https://www.estadao.com.br/resizer/v2/ZKTCIFYMOFHWPEAAZVNGNIF5QI.jpg?quality=80&auth=857a2757845c75da7a30ff60dd6a2464b096391bda7ae233973b9db2183b518d&width=1200&height=630&smart=true",
   "publishedAt": "2026-12-09T16:11:11+00:00",
-  "updatedAt": "2026-12-15T22:36:12.095440+00:00",
+  "updatedAt": "2026-12-15T23:32:53.077758+00:00",
   "sourceCount": 19,
   "articleCount": 20,
   "articles": [
@@ -106,20 +106,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_4b9b7dfb68e0",
-      "title": "Quem foi Abu Jalal, comandante das Brigadas Al-Qassam",
-      "description": "No domingo passado (6), as forças de ocupação israelenses assassinaram Náfed Subeih, o Abu Jalal, comandante-geral das Brigadas Al-Qassam,...",
-      "url": "https://causaoperaria.org.br/2026/quem-foi-abu-jalal-comandante-das-brigadas-al-qassam/",
-      "source": "Diário Causa Operária",
-      "sourceCanonical": "Diário Causa Operária",
-      "sourceDomain": "causaoperaria.org.br",
-      "publishedAt": "2026-12-14T03:00:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_2132d318360d",
       "title": "Ataque de drone israelita contra veículo em Gaza faz pelo menos um morto",
       "description": "Pelo menos um homem morreu e vários ficaram feridos hoje num ataque de drone israelita contra um veículo na entrada de Al Zawaida, no centro...",
@@ -128,21 +114,7 @@
       "sourceCanonical": "Notícias ao Minuto",
       "sourceDomain": "noticiasaominuto.com",
       "publishedAt": "2026-12-15T22:01:00+00:00",
-      "postedLabel": "35 minutos atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_e831a2fdd791",
-      "title": "Nações árabes e muçulmanas condenam os ataques aéreos israelenses em Gaza.",
-      "description": "Em 13 de dezembro, oito países árabes e muçulmanos condenaram veementemente os mais recentes ataques aéreos de Israel em Gaza, que causaram...",
-      "url": "https://www.vietnam.vn/pt/cac-quoc-gia-arab-va-hoi-giao-len-an-cac-cuoc-khong-kich-cua-israel-tai-gaza",
-      "source": "Vietnam.vn",
-      "sourceCanonical": "Vietnam.vn",
-      "sourceDomain": "vietnam.vn",
-      "publishedAt": "2026-12-14T04:03:17+00:00",
-      "postedLabel": "ontem",
+      "postedLabel": "uma hora atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -314,27 +286,55 @@
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
+    },
+    {
+      "id": "article_fd3cc57a2514",
+      "title": "Israel mata menino de 3 anos a tiros na Faixa de Gaza, diz agência",
+      "description": "O Exército de Israel matou a tiros nesta quinta-feira um menino palestino de 3 anos em Beit Lahia, no norte da Faixa de Gaza,...",
+      "url": "https://jovempan.com.br/mundo/israel-mata-menino-de-3-anos-a-tiros-na-faixa-de-gaza-diz-agencia/",
+      "source": "Jovem Pan",
+      "sourceCanonical": "Jovem Pan",
+      "sourceDomain": "jovempan.com.br",
+      "publishedAt": "2026-12-10T12:10:17+00:00",
+      "postedLabel": "5 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": 9,
+      "bucket": "right"
+    },
+    {
+      "id": "article_90fdc7f6eba5",
+      "title": "Ataque israelense mata jogador de basquete palestino e outras 9 pessoas",
+      "description": "Musa Khaled Musa foi atingido no campo de refugiados de Maghazi, na região central da Faixa de Gaza.",
+      "url": "https://sbtnews.sbt.com.br/noticia/mundo/ataque-israelense-mata-jogador-de-basquete-palestino-e-outras-9-pessoas",
+      "source": "SBT News",
+      "sourceCanonical": "SBT",
+      "sourceDomain": "sbtnews.sbt.com.br",
+      "publishedAt": "2026-12-11T22:10:07+00:00",
+      "postedLabel": "4 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": 6,
+      "bucket": "center"
     }
   ],
   "spectrum": {
     "min": 1,
-    "max": 8,
-    "average": 4.8,
-    "knownCount": 10,
-    "unknownCount": 10,
+    "max": 9,
+    "average": 5.25,
+    "knownCount": 12,
+    "unknownCount": 8,
     "buckets": {
       "left": 2,
       "centerLeft": 1,
-      "center": 5,
+      "center": 6,
       "centerRight": 2,
-      "right": 0,
-      "unknown": 10
+      "right": 1,
+      "unknown": 8
     }
   },
   "scores": {
-    "coverageDiversity": 80,
+    "coverageDiversity": 100,
     "spectrumBalance": 100,
-    "headlineDivergence": 91,
+    "headlineDivergence": 94,
     "confidence": 95
   },
   "flags": [
