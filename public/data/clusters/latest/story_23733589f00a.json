@@ -10,11 +10,11 @@
       "topic-4"
     ],
     "seedRanks": {
-      "topic-4": 37
+      "topic-4": 39
     },
     "firstSeenSeedPage": "topic-4",
-    "firstSeenRank": 37,
-    "bestSeedRank": 37,
+    "firstSeenRank": 39,
+    "bestSeedRank": 39,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -24,14 +24,14 @@
   "topicKeywords": [
     "cantora",
     "sertaneja",
-    "morre",
     "bianca",
-    "interior",
-    "almeida"
+    "morre",
+    "almeida",
+    "interior"
   ],
   "imageUrl": "https://s2-oglobo.glbimg.com/ebCzln_EbmYCizKzTQxPYjU76sg=/681x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/2/w/xShBdaQgqeiyEQSt1DuQ/bianc.png",
   "publishedAt": "2026-12-13T05:21:55+00:00",
-  "updatedAt": "2026-12-15T11:29:22.247204+00:00",
+  "updatedAt": "2026-12-15T12:35:23.210922+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -100,7 +100,7 @@
       "sourceCanonical": "SBT",
       "sourceDomain": "sbtnews.sbt.com.br",
       "publishedAt": "2026-12-14T12:27:50+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
@@ -128,7 +128,7 @@
       "sourceCanonical": "Metrópoles",
       "sourceDomain": "metropoles.com",
       "publishedAt": "2026-12-14T11:38:00+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -184,7 +184,7 @@
       "sourceCanonical": "Diário Goianiense",
       "sourceDomain": "diariogoianiense.com.br",
       "publishedAt": "2026-12-14T11:59:00+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -268,7 +268,7 @@
       "sourceCanonical": "Gazeta de São Paulo",
       "sourceDomain": "gazetasp.com.br",
       "publishedAt": "2026-12-14T12:01:45+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -282,24 +282,10 @@
       "sourceCanonical": "TV Paraguaçu",
       "sourceDomain": "tvparaguacu.com.br",
       "publishedAt": "2026-12-14T11:46:30+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_619bb72c96c7",
-      "title": "Cantora sertaneja morre aos 25 anos, em São Paulo",
-      "description": "A cantora sertaneja Bianca Stephany Almeida Rodrigues, de 25 anos, morreu na noite do último sábado, 12, no interior de São Paulo.",
-      "url": "https://www.opovo.com.br/noticias/brasil/2026/12/13/cantora-sertaneja-morre-aos-25-anos-em-sao-paulo.html",
-      "source": "O POVO",
-      "sourceCanonical": "O POVO",
-      "sourceDomain": "opovo.com.br",
-      "publishedAt": "2026-12-14T00:18:31+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
     },
     {
       "id": "article_27ba8dbeb9fe",
@@ -314,32 +300,45 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_962819cd45b1",
+      "title": "Sertaneja Bianca Almeida morre aos 25 anos após ser encontrada inconsciente em Lupércio",
+      "description": "Cantora foi levada ao Hospital das Clínicas de Marília, mas não resistiu; polícia investiga o caso como morte suspeita e aguarda resultado...",
+      "url": "https://jornaldovale.com/sertaneja-bianca-almeida-morre-aos-25-anos-apos-ser-encontrada-inconsciente-em-lupercio/",
+      "source": "JORNAL DO VALE",
+      "sourceCanonical": "JORNAL DO VALE",
+      "sourceDomain": "jornaldovale.com",
+      "publishedAt": "2026-12-15T11:03:34+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     }
   ],
   "spectrum": {
-    "min": 4,
+    "min": 5,
     "max": 10,
-    "average": 6,
-    "knownCount": 10,
-    "unknownCount": 10,
+    "average": 6.22,
+    "knownCount": 9,
+    "unknownCount": 11,
     "buckets": {
       "left": 0,
-      "centerLeft": 1,
+      "centerLeft": 0,
       "center": 6,
       "centerRight": 2,
       "right": 1,
-      "unknown": 10
+      "unknown": 11
     }
   },
   "scores": {
-    "coverageDiversity": 80,
-    "spectrumBalance": 99,
-    "headlineDivergence": 88,
+    "coverageDiversity": 60,
+    "spectrumBalance": 80,
+    "headlineDivergence": 85,
     "confidence": 95
   },
   "flags": [
     "Alta cobertura",
-    "Ampla diversidade editorial",
     "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ]
