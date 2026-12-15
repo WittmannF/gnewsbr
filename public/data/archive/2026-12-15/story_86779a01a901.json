@@ -3,23 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lHaGEzTkVoRVpkbm1SSllmbVBDZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lHaGEzTkVoRVpkbm1SSllmbVBDZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-3",
-    "topic-5"
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 7,
+      "home": 3,
+      "topstories": 3,
+      "topic-3": 6,
       "topic-5": 2
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 7,
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 3,
     "bestSeedRank": 2,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Motta e Alcolumbre se reúnem com Alckmin para discutir texto do supersalários",
   "summary": "Os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União Brasil-AP), se reúnem nesta segunda-feira com o...",
@@ -28,13 +34,13 @@
     "supersalários",
     "projeto",
     "lula",
-    "alckmin",
     "congresso",
+    "alckmin",
     "discutir"
   ],
   "imageUrl": "https://s2-oglobo.glbimg.com/DHw31eAtu-vPrYdlOlu_p8UtexM=/4068x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/D/S/K2LaCzQ7mwO2Xzv3vTNw/bre-0666.jpg",
   "publishedAt": "2026-12-12T15:40:39+00:00",
-  "updatedAt": "2026-12-15T06:34:37.750787+00:00",
+  "updatedAt": "2026-12-15T07:25:09.637587+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -53,6 +59,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_0aa47076613d",
+      "title": "Paulo Pimenta: Alckmin vai conversar com Lula sobre encaminhamento de PL dos supersalários",
+      "description": "Os líderes do Governo na Câmara, Paulo Pimenta (PT-RS), e no Congresso, Randolfe Rodrigues (PT-AP), afirmaram nesta segunda-feira, 14, que o...",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/14/paulo-pimenta-alckmin-vai-conversar-com-lula-sobre-encaminhamento-de-pl-dos-supersalarios.htm",
+      "source": "UOL Notícias",
+      "sourceCanonical": "UOL Notícias",
+      "sourceDomain": "noticias.uol.com.br",
+      "publishedAt": "2026-12-15T00:45:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_1a7e7620a0ab",
       "title": "Governo avalia adiar projeto do fim dos supersalários para 2027",
       "description": "Decisão sobre o calendário da proposta caberá a Lula após conversas de Geraldo Alckmin com os presidentes da Câmara, do Senado e do STF.",
@@ -65,20 +85,6 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_0aa47076613d",
-      "title": "Paulo Pimenta: Alckmin vai conversar com Lula sobre encaminhamento de PL dos supersalários",
-      "description": "Os líderes do Governo na Câmara, Paulo Pimenta (PT-RS), e no Congresso, Randolfe Rodrigues (PT-AP), afirmaram nesta segunda-feira, 14, que o...",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/14/paulo-pimenta-alckmin-vai-conversar-com-lula-sobre-encaminhamento-de-pl-dos-supersalarios.htm",
-      "source": "UOL Notícias",
-      "sourceCanonical": "UOL Notícias",
-      "sourceDomain": "noticias.uol.com.br",
-      "publishedAt": "2026-12-15T00:45:00+00:00",
-      "postedLabel": "5 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
     },
     {
       "id": "article_1c189abe3b1f",
@@ -159,7 +165,7 @@
       "sourceCanonical": "Metrópoles",
       "sourceDomain": "metropoles.com",
       "publishedAt": "2026-12-15T00:56:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -179,6 +185,20 @@
       "bucket": "left"
     },
     {
+      "id": "article_3311aa7ca626",
+      "title": "Pauta cheia no Congresso ameaça avanço do projeto dos supersalários em 2026",
+      "description": "Presidente Lula decidirá sobre o envio da medidas fiscais após consultas ao vice Geraldo Alckmin e a outras lideranças, informaram os...",
+      "url": "https://www.brasil247.com/brasilia/pauta-cheia-no-congresso-ameaca-avanco-do-projeto-dos-supersalarios-em-2026/",
+      "source": "Brasil 247",
+      "sourceCanonical": "Brasil 247",
+      "sourceDomain": "brasil247.com",
+      "publishedAt": "2026-12-15T01:49:00+00:00",
+      "postedLabel": "5 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 1,
+      "bucket": "left"
+    },
+    {
       "id": "article_2689431d01ad",
       "title": "Projeto do governo contra supersalários deve ser enviado ao Congresso nesta segunda-feira",
       "description": "O governo do presidente Luiz Inácio Lula da Silva (PT) pretende enviar ao Congresso ainda nesta segunda-feira (14) um projeto de lei para...",
@@ -191,20 +211,6 @@
       "imageUrl": null,
       "spectrumScore": 8,
       "bucket": "centerRight"
-    },
-    {
-      "id": "article_3311aa7ca626",
-      "title": "Pauta cheia no Congresso ameaça avanço do projeto dos supersalários em 2026",
-      "description": "Presidente Lula decidirá sobre o envio da medidas fiscais após consultas ao vice Geraldo Alckmin e a outras lideranças, informaram os...",
-      "url": "https://www.brasil247.com/brasilia/pauta-cheia-no-congresso-ameaca-avanco-do-projeto-dos-supersalarios-em-2026/",
-      "source": "Brasil 247",
-      "sourceCanonical": "Brasil 247",
-      "sourceDomain": "brasil247.com",
-      "publishedAt": "2026-12-15T01:49:00+00:00",
-      "postedLabel": "4 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 1,
-      "bucket": "left"
     },
     {
       "id": "article_5c718a94c836",
@@ -257,7 +263,7 @@
       "sourceCanonical": "R7",
       "sourceDomain": "noticias.r7.com",
       "publishedAt": "2026-12-15T03:50:23+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
@@ -272,6 +278,20 @@
       "sourceDomain": "eusoulivres.org",
       "publishedAt": "2026-12-14T15:49:12+00:00",
       "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_b15097eb07d8",
+      "title": "Governo apresenta projeto ao Congresso para barrar supersalários",
+      "description": "Proposta busca limitar remunerações de servidores ao teto constitucional de R$ 46 mil e reequilibrar as contas públicas.",
+      "url": "https://www.acritica.com/politica/governo-apresenta-projeto-ao-congresso-para-barrar-supersalarios/",
+      "source": "A Crítica",
+      "sourceCanonical": "A Crítica",
+      "sourceDomain": "acritica.com",
+      "publishedAt": "2026-12-15T01:41:35+00:00",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -303,35 +323,21 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_10cbb50a2bc1",
-      "title": "Elite jurídica concentra 94% dos supersalários: quanto custa ao Brasil o topo do funcionalismo público",
-      "description": "Os números dão a dimensão do desafio que o presidente Luiz Inácio Lula da Silva (PT) terá pela frente com o projeto de lei para restringir...",
-      "url": "https://revistaforum.com.br/politica/supersalarios-quanto-custa-ao-brasil/",
-      "source": "Revista Fórum",
-      "sourceCanonical": "Revista Fórum",
-      "sourceDomain": "revistaforum.com.br",
-      "publishedAt": "2026-12-14T10:27:10+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
     }
   ],
   "spectrum": {
     "min": 1,
     "max": 8,
-    "average": 5,
-    "knownCount": 13,
-    "unknownCount": 7,
+    "average": 5.25,
+    "knownCount": 12,
+    "unknownCount": 8,
     "buckets": {
-      "left": 3,
+      "left": 2,
       "centerLeft": 0,
       "center": 7,
       "centerRight": 3,
       "right": 0,
-      "unknown": 7
+      "unknown": 8
     }
   },
   "scores": {
