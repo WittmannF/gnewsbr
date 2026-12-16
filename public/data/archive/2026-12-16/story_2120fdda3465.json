@@ -3,23 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lFOWMyOEVoRjJLdXc5cDRDMDRDZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lFOWMyOEVoRjJLdXc5cDRDMDRDZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-3",
-    "topic-5"
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 5,
-      "topic-5": 21
+      "home": 4,
+      "topstories": 4,
+      "topic-3": 6,
+      "topic-5": 12
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 5,
-    "bestSeedRank": 5,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
+    "bestSeedRank": 4,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Davi Alcolumbre sinaliza votação da PEC do fim da reeleição",
   "summary": "O presidente do Senado, Davi Alcolumbre (União Brasil-AP), sinalizou, nesta 3ª feira (15.dez.2026), a possibilidade de pautar ainda nesta...",
@@ -28,13 +34,13 @@
     "reeleição",
     "fim",
     "pec",
-    "alcolumbre",
+    "nesta",
     "votar",
-    "nesta"
+    "senado"
   ],
   "imageUrl": "https://static.poder360.com.br/uploads/2026/10/Disurso-de-Alcolumbre-16-out-2026-1200x675.jpg",
   "publishedAt": "2026-12-15T20:48:00+00:00",
-  "updatedAt": "2026-12-16T19:17:33.206076+00:00",
+  "updatedAt": "2026-12-16T20:18:45.823022+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -53,20 +59,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_1ed4df9533f9",
-      "title": "Senadores tentam emplacar PEC que acaba com reeleição e prevê mandatos de 5 anos",
-      "description": "Os senadores defenderam nesta terça-feira (15) a votação, ainda nesta semana, da proposta que acaba com a reeleição para presidente,...",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/16/senadores-tentam-emplacar-pec-que-acaba-com-reeleicao-e-preve-mandatos-de-5-anos.ghtml",
-      "source": "G1",
-      "sourceCanonical": "G1",
-      "sourceDomain": "g1.globo.com",
-      "publishedAt": "2026-12-16T05:00:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": "https://s2-g1.glbimg.com/KZtVxoA-m1DyBoQk1DjzpM0C4-I=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/C/35vIuWTwCsD9Waj1tOfw/55632629966-f41d9bc94c-k.jpg",
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_b41d67aee09c",
       "title": "Emenda à PEC da reeleição abre caminho para mandatos de 14 anos",
       "description": "Texto com apoio de 30 senadores prevê regra de transição, com a possibilidade de prefeitos já reeleitos concorrerem novamente em 2028 para...",
@@ -75,24 +67,80 @@
       "sourceCanonical": "CNN Brasil",
       "sourceDomain": "cnnbrasil.com.br",
       "publishedAt": "2026-12-16T14:52:20+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMB928S-BASEIMAGE.jpg?w=800&h=533&crop=1",
       "spectrumScore": 5,
       "bucket": "center"
     },
     {
-      "id": "article_aa0515440df0",
-      "title": "Mandato de dez anos para senadores é principal impasse em votação do fim da reeleição",
-      "description": "Proibição de um segundo mandato consecutivo para presidente, governadores e prefeitos tem amplo apoio no Senado.",
-      "url": "https://noticias.r7.com/brasilia/mandato-de-dez-anos-para-senadores-e-principal-impasse-em-votacao-do-fim-da-reeleicao-16122026/",
-      "source": "R7",
-      "sourceCanonical": "R7",
-      "sourceDomain": "noticias.r7.com",
-      "publishedAt": "2026-12-16T17:53:06+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/LIAQE3UGANENPIRCFTSUNWL4OM.jpg?smart=true&auth=54a05cc3da230e8663ce704ac225caa15430067283f6e3bbc9ce7b87d78d985c&width=1200&height=630",
+      "id": "article_9f89ecd07ea5",
+      "title": "Motta diz que Câmara não deve votar fim da reeleição neste ano",
+      "description": "O presidente da Câmara, Hugo Motta (Republicanos-PB), disse nesta quarta-feira que a Casa Legislativa não deve votar a proposta de emenda à...",
+      "url": "https://oglobo.globo.com/politica/noticia/2026/12/16/motta-diz-que-camara-nao-deve-votar-fim-da-reeleicao-neste-ano.ghtml",
+      "source": "O GLOBO",
+      "sourceCanonical": "O Globo",
+      "sourceDomain": "oglobo.globo.com",
+      "publishedAt": "2026-12-16T19:51:54+00:00",
+      "postedLabel": "26 minutos atrás",
+      "imageUrl": "https://s2-oglobo.glbimg.com/Z-iJDxOQzcpqowG3gMESWi-CwpQ=/4809x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/a/A/TA056BSXGwddlTqFEMhw/117213926.jpg",
+      "spectrumScore": 6,
+      "bucket": "center"
+    },
+    {
+      "id": "article_a47413df4636",
+      "title": "PEC do fim da reeleição pode elevar mandato de senadores a dez anos",
+      "description": "Texto aprovado na CCJ reduz de oito para cinco anos o mandato dos senadores e amplia de quatro para cinco o dos demais cargos eletivos.",
+      "url": "https://www.congressoemfoco.com.br/noticia/132518/pec-do-fim-da-reeleicao-pode-elevar-mandato-de-senadores-a-dez-anos",
+      "source": "Congresso em Foco",
+      "sourceCanonical": "Congresso em Foco",
+      "sourceDomain": "congressoemfoco.com.br",
+      "publishedAt": "2026-12-16T14:12:48+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_682b75f5f809",
+      "title": "Resistência do governo deve adiar planos de Alcolumbre votar PEC do fim da reeleição",
+      "description": "Os planos do presidente do Senado, Davi Alcolumbre, de votar ainda neste ano a PEC do fim da eleição podem ser adiados pela resistência do...",
+      "url": "https://veja.abril.com.br/politica/resistencia-do-governo-deve-adiar-planos-de-alcolumbre-votar-pec-do-fim-da-reeleicao/",
+      "source": "VEJA",
+      "sourceCanonical": "VEJA",
+      "sourceDomain": "veja.abril.com.br",
+      "publishedAt": "2026-12-16T17:01:21+00:00",
+      "postedLabel": "3 horas atrás",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/09/AFP__20260907__C7L33DX__v1__HighRes__BrazilIndependenceDayParade.jpg?quality=70&strip=info&resize=1200,630&crop=1",
       "spectrumScore": 7,
       "bucket": "centerRight"
+    },
+    {
+      "id": "article_26d3f88d08ae",
+      "title": "Prefeitos podem ocupar cargos por 14 anos com emenda à PEC que acaba com reeleição",
+      "description": "Proposta do senador Ciro Nogueira estende reeleição a prefeitos em segunda gestão e prevê mandato de seis anos para eleitos em 2028.",
+      "url": "https://www.estadao.com.br/politica/prefeitos-podem-ocupar-cargos-por-14-anos-com-emenda-a-pec-que-acaba-com-reeleicao-nprp/",
+      "source": "Estadão",
+      "sourceCanonical": "Estadão",
+      "sourceDomain": "estadao.com.br",
+      "publishedAt": "2026-12-16T19:35:02+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
+      "id": "article_567c7fc626e7",
+      "title": "PEC do fim da reeleição pode ser votada nesta quinta, diz relator",
+      "description": "Ao SBT News, senador Marcelo Castro (MDB-PI) afirmou que discutiu a votação com Davi Alcolumbre e defendeu mandatos de dez anos para...",
+      "url": "https://sbtnews.sbt.com.br/colunas/coluna-do-iander/pec-do-fim-da-reeleicao-pode-ser-votada-nesta-quinta-diz-relator",
+      "source": "SBT News",
+      "sourceCanonical": "SBT",
+      "sourceDomain": "sbtnews.sbt.com.br",
+      "publishedAt": "2026-12-16T19:54:26+00:00",
+      "postedLabel": "24 minutos atrás",
+      "imageUrl": null,
+      "spectrumScore": 6,
+      "bucket": "center"
     },
     {
       "id": "article_6f4f418602bf",
@@ -109,34 +157,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_682b75f5f809",
-      "title": "Resistência do governo deve adiar planos de Alcolumbre votar PEC do fim da reeleição",
-      "description": "Os planos do presidente do Senado, Davi Alcolumbre, de votar ainda neste ano a PEC do fim da eleição podem ser adiados pela resistência do...",
-      "url": "https://veja.abril.com.br/politica/resistencia-do-governo-deve-adiar-planos-de-alcolumbre-votar-pec-do-fim-da-reeleicao/",
-      "source": "VEJA",
-      "sourceCanonical": "VEJA",
-      "sourceDomain": "veja.abril.com.br",
-      "publishedAt": "2026-12-16T17:01:21+00:00",
-      "postedLabel": "2 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
-    },
-    {
-      "id": "article_a47413df4636",
-      "title": "PEC do fim da reeleição pode elevar mandato de senadores a dez anos",
-      "description": "Texto aprovado na CCJ reduz de oito para cinco anos o mandato dos senadores e amplia de quatro para cinco o dos demais cargos eletivos.",
-      "url": "https://www.congressoemfoco.com.br/noticia/132518/pec-do-fim-da-reeleicao-pode-elevar-mandato-de-senadores-a-dez-anos",
-      "source": "Congresso em Foco",
-      "sourceCanonical": "Congresso em Foco",
-      "sourceDomain": "congressoemfoco.com.br",
-      "publishedAt": "2026-12-16T14:12:48+00:00",
-      "postedLabel": "5 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_d6478640f5dd",
       "title": "Senado votará nesta semana PEC do fim da reeleição para o Executivo a partir de 2028, indica Alcolumbre",
       "description": "Proposta proíbe reeleição de prefeitos, governadores e presidentes e estabelece mandatos de cinco anos; Mandatos de senadores e deputados...",
@@ -151,15 +171,15 @@
       "bucket": "centerLeft"
     },
     {
-      "id": "article_1fae2121febb",
-      "title": "Alcolumbre sinaliza votação de PEC que acaba com reeleição de presidente e fixa mandatos de 5 anos",
-      "description": "Proposta relatada pelo senador Marcelo Castro (MDB-PI) estabelece mandatos de cinco anos para todos os cargos eletivos e prevê a unificação...",
-      "url": "https://www.estadao.com.br/politica/alcolumbre-sinaliza-votacao-de-pec-que-acaba-com-reeleicao-de-presidente-e-fixa-mandatos-de-5-anos/",
-      "source": "Estadão",
-      "sourceCanonical": "Estadão",
-      "sourceDomain": "estadao.com.br",
-      "publishedAt": "2026-12-15T21:19:04+00:00",
-      "postedLabel": "hoje",
+      "id": "article_aa0515440df0",
+      "title": "Mandato de dez anos para senadores é principal impasse em votação do fim da reeleição",
+      "description": "Proibição de um segundo mandato consecutivo para presidente, governadores e prefeitos tem amplo apoio no Senado.",
+      "url": "https://noticias.r7.com/brasilia/mandato-de-dez-anos-para-senadores-e-principal-impasse-em-votacao-do-fim-da-reeleicao-16122026/",
+      "source": "R7",
+      "sourceCanonical": "R7",
+      "sourceDomain": "noticias.r7.com",
+      "publishedAt": "2026-12-16T17:53:06+00:00",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
@@ -187,7 +207,7 @@
       "sourceCanonical": "Brasil 247",
       "sourceDomain": "brasil247.com",
       "publishedAt": "2026-12-16T16:19:19+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": 1,
       "bucket": "left"
@@ -207,6 +227,20 @@
       "bucket": "left"
     },
     {
+      "id": "article_5312971d21d7",
+      "title": "Proposta que prevê fim da reeleição deve ser discutida no Senado nesta semana",
+      "description": "PEC impede segundo mandato consecutivo para prefeitos, governadores e presidente, além de propor a unificação das eleições.",
+      "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/proposta-que-preve-fim-da-reeleicao-deve-ser-discuta-no-senado-nesta-semana-1.3812245",
+      "source": "Diário do Nordeste",
+      "sourceCanonical": "Diário do Nordeste",
+      "sourceDomain": "diariodonordeste.verdesmares.com.br",
+      "publishedAt": "2026-12-16T12:43:25+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
+    },
+    {
       "id": "article_41a5ca2af4b3",
       "title": "PEC do fim da reeleição prevê 6 anos para prefeitos de 2028",
       "description": "PEC 12/2022 acaba com a reeleição e dá seis anos de mandato a prefeitos eleitos em 2028. Alcolumbre admite votar nesta quarta. Leia no Blog...",
@@ -219,20 +253,6 @@
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
-    },
-    {
-      "id": "article_1f12b175c47f",
-      "title": "STF valida Lei da Dosimetria e abre caminho para reduzir pena de Bolsonaro",
-      "description": "Com o aval do Supremo Tribunal Federal (STF) à Lei da Dosimetria, as defesas dos condenados pelos atos golpistas em 8 de janeiro de 2023...",
-      "url": "https://blogdomagno.com.br/stf-valida-lei-da-dosimetria-e-abre-caminho-para-reduzir-pena-de-bolsonaro/",
-      "source": "Blog do Magno",
-      "sourceCanonical": "Blog do Magno",
-      "sourceDomain": "blogdomagno.com.br",
-      "publishedAt": "2026-12-16T14:09:00+00:00",
-      "postedLabel": "5 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     },
     {
       "id": "article_1e700a210025",
@@ -257,7 +277,7 @@
       "sourceCanonical": "DiviNews",
       "sourceDomain": "divinews.com",
       "publishedAt": "2026-12-16T18:06:31+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -275,20 +295,6 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_b0af4c7368d1",
-      "title": "Alcolumbre sinaliza votar PEC que acaba com reeleição ainda neste ano",
-      "description": "O presidente do Senado, Davi Alcolumbre (União-AP), sinalizou nesta terça-feira (15) a intenção de acelerar a votação da Proposta de Emenda...",
-      "url": "https://sbtnews.sbt.com.br/noticia/politica/alcolumbre-sinaliza-votar-pec-que-acaba-com-reeleicao-ainda-neste-ano",
-      "source": "SBT News",
-      "sourceCanonical": "SBT",
-      "sourceDomain": "sbtnews.sbt.com.br",
-      "publishedAt": "2026-12-15T21:13:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
     },
     {
       "id": "article_356de1966db8",
@@ -322,16 +328,16 @@
   "spectrum": {
     "min": 1,
     "max": 7,
-    "average": 4.87,
-    "knownCount": 15,
-    "unknownCount": 5,
+    "average": 4.88,
+    "knownCount": 16,
+    "unknownCount": 4,
     "buckets": {
       "left": 3,
-      "centerLeft": 1,
+      "centerLeft": 2,
       "center": 8,
       "centerRight": 3,
       "right": 0,
-      "unknown": 5
+      "unknown": 4
     }
   },
   "scores": {
