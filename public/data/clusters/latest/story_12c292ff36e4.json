@@ -3,18 +3,21 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2o2MzhQVEVoR28yd256YnJSbldDZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2o2MzhQVEVoR28yd256YnJSbldDZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "topic-3",
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "topic-3",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 48
+      "topic-3": 55,
+      "topic-5": 70
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 48,
-    "bestSeedRank": 48,
+    "firstSeenRank": 55,
+    "bestSeedRank": 55,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -27,13 +30,13 @@
     "eduardo",
     "fux",
     "stf",
-    "mônica"
+    "fez"
   ],
   "imageUrl": "https://f.i.uol.com.br/fotografia/2026/10/24/17928599086adcdf040b0a0_1792859908_3x2_rt.jpg",
   "publishedAt": "2026-12-12T14:36:00+00:00",
-  "updatedAt": "2026-12-17T03:22:32.552267+00:00",
-  "sourceCount": 4,
-  "articleCount": 4,
+  "updatedAt": "2026-12-17T12:25:03.287211+00:00",
+  "sourceCount": 5,
+  "articleCount": 5,
   "articles": [
     {
       "id": "article_2daffeefc773",
@@ -64,6 +67,20 @@
       "bucket": "centerRight"
     },
     {
+      "id": "article_1b781bbecbaf",
+      "title": "Carlos Bolsonaro diz que Eduardo 'fez Fux se movimentar de um jeito diferente' no STF",
+      "description": "O senador Carlos Bolsonaro (PL-SC) afirmou em seu perfil no X que o irmão, Eduardo, fez com que o ministro do STF (Supremo Tribunal Federal)...",
+      "url": "https://www.reporterpb.com.br/noticia-extra/2026/12/16/carlos-bolsonaro-diz-que-eduardo-fez-fux-se-movimentar-de-um-jeito-diferente-no-stf/151034.html",
+      "source": "Repórter PB",
+      "sourceCanonical": "Repórter PB",
+      "sourceDomain": "reporterpb.com.br",
+      "publishedAt": "2026-12-16T18:58:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": "https://res.cloudinary.com/jmultimidia/image/upload/v1643491095/reporterpb/reporter-pb-bg.png",
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
       "id": "article_c5fc44615a77",
       "title": "Carlos Bolsonaro expõe suposta influência de Eduardo sobre Fux após decisão favorável a Dallagnol e irrita aliados do pai",
       "description": "O senador eleito Carlos Bolsonaro (PL-SC) afirmou, em publicação nas redes sociais nesta quarta-feira (16), que o irmão, ex-deputado federal...",
@@ -72,7 +89,7 @@
       "sourceCanonical": "NSC Total",
       "sourceDomain": "nsctotal.com.br",
       "publishedAt": "2026-12-16T21:38:51+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": "https://img.nsctotal.com.br/wp-content/uploads/2026/02/Eduardo-Bolsonaro-cita-pressoes-e-acusacoes-ao-elogiar-escolha-de-Carlos-e-Carol-de-Toni-em-SC.jpg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -87,7 +104,7 @@
       "sourceDomain": "expresso222.com.br",
       "publishedAt": "2026-12-16T20:45:39+00:00",
       "postedLabel": "hoje",
-      "imageUrl": "http://expresso222.com.br/wp-content/uploads/2026/12/Carlos-Bolsonaro-atribui-a-Eduardo-mudanca-de-postura-de-Fux.jpg",
+      "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
     }
@@ -97,21 +114,21 @@
     "max": 8,
     "average": 5.67,
     "knownCount": 3,
-    "unknownCount": 1,
+    "unknownCount": 2,
     "buckets": {
       "left": 0,
       "centerLeft": 1,
       "center": 1,
       "centerRight": 1,
       "right": 0,
-      "unknown": 1
+      "unknown": 2
     }
   },
   "scores": {
     "coverageDiversity": 60,
     "spectrumBalance": 68,
     "headlineDivergence": 82,
-    "confidence": 62
+    "confidence": 64
   },
   "flags": [
     "Manchetes divergentes"
