@@ -62,7 +62,9 @@ Push e republicação manual apenas restauram o cache.
 
 Configure o secret `OPENROUTER_API_KEY` no GitHub Actions. O modelo é fixo em
 `openrouter/free`, sem fallback pago. Cada pedido inclui até cinco clusters,
-com um campo por ID e links vinculados pelo código. O script consulta
+com um campo por ID e links vinculados pelo código. O pedido desativa o
+raciocínio estendido e reserva até 4.096 tokens para o lote. Resumos interrompidos
+ou que apenas repetem o título com créditos são descartados. O script consulta
 `GET /api/v1/key` e distribui a cota restante pelas horas até meia-noite UTC,
 com teto de 20 pedidos por coleta. Sem informação de cota, tenta no máximo dois.
 Para de iniciar pedidos após três minutos ou ao encontrar erro de rede/HTTP.

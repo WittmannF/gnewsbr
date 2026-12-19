@@ -217,6 +217,8 @@ class Top15BriefTests(unittest.TestCase):
 
             def reply(url, headers, json, timeout):
                 self.assertEqual(json["model"], "openrouter/free")
+                self.assertEqual(json["reasoning"], {"enabled": False})
+                self.assertEqual(json["max_tokens"], 4096)
                 schema = json["response_format"]["json_schema"]["schema"]
                 self.assertFalse(schema["additionalProperties"])
                 keys = schema["required"]
@@ -260,7 +262,8 @@ class Top15BriefTests(unittest.TestCase):
             ids = self.make_home(root, count=6)
             valid = "Os veículos noticiaram o evento na tarde desta sexta-feira."
             replies = [self.response({ids[0]: "  ", ids[1]: valid, ids[2]: ["bad"],
-                                      ids[3]: valid + " https://example.com", "bogus": valid}),
+                                      ids[3]: valid + " https://example.com.",
+                                      ids[4]: valid + " O presidente prometeu", "bogus": valid}),
                        self.response({ids[5]: valid}, "length")]
             with patch("free_briefs.call_budget", return_value=2), \
                  patch("free_briefs.requests.post", side_effect=replies), patch("free_briefs.time.sleep"):
@@ -271,6 +274,17 @@ class Top15BriefTests(unittest.TestCase):
             self.assertEqual(read_json(briefs[0])["model"], "sample:free")
             self.assertEqual(read_json(root / "public/data/latest.json")["clusters"][0]["summary"],
                              "Resumo original 0")
+
+    def test_free_does_not_cache_a_headline_followed_by_a_list_of_publishers(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            ids = self.make_home(root, count=1)
+            repeated = "Evento 0, conforme Jornal 0, Jornal 1 e Jornal 2."
+            with patch("free_briefs.call_budget", return_value=1), \
+                 patch("free_briefs.requests.post", return_value=self.response({ids[0]: repeated})):
+                result = run(root, api_key="key", free=True)
+            self.assertEqual(result["generated"], 0)
+            self.assertFalse((root / "public/data/enrichment/briefs").exists())
 
     def test_free_no_quota_no_key_and_dry_run_never_pay(self):
         with tempfile.TemporaryDirectory() as tmp:
