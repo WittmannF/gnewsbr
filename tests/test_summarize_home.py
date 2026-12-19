@@ -188,6 +188,13 @@ class Top15BriefTests(unittest.TestCase):
         self.assertEqual(len(selected), 5)
         self.assertEqual(len({s["url"].split("/")[2] for s in selected}), 5)
 
+    def test_keep_lead_and_prefer_complete_snippets_for_remaining_slots(self):
+        articles = [{"title": str(i), "url": f"https://{i}.example/news",
+                     "description": "O jornal informou novos detalhes sobre o acontecimento" +
+                     ("..." if i < 3 else ".")} for i in range(7)]
+        selected = sources_for({"articles": articles})
+        self.assertEqual([s["title"] for s in selected], ["0", "3", "4", "5", "6"])
+
     def test_insufficient_sources_preserves_original_summary(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -201,6 +208,124 @@ class Top15BriefTests(unittest.TestCase):
             self.assertEqual(report["reasons"][ids[0]], "insufficient_sources")
             self.assertNotIn("aiSummary", read_json(root / "public/data/latest.json")["clusters"][0])
             model.assert_not_called()
+
+
+    def test_free_batches_ranked_and_restored_beyond_top_15(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            ids = self.make_home(root, count=17)
+
+            def reply(url, headers, json, timeout):
+                self.assertEqual(json["model"], "openrouter/free")
+                self.assertEqual(json["reasoning"], {"enabled": False})
+                self.assertEqual(json["max_tokens"], 4096)
+                schema = json["response_format"]["json_schema"]["schema"]
+                self.assertFalse(schema["additionalProperties"])
+                keys = schema["required"]
+                self.assertLessEqual(len(keys), 5)
+                self.assertNotIn("https://", json["messages"][1]["content"])
+                self.assertNotIn('"source":', json["messages"][1]["content"])
+                return self.response({cid: f"Resumo de teste para o evento de número {ids.index(cid)} com fontes."
+                                      for cid in reversed(keys)})
+
+            with patch("free_briefs.call_budget", return_value=4), \
+                 patch("free_briefs.requests.post", side_effect=reply) as post, \
+                 patch("free_briefs.time.sleep"), patch("summarize_home.call_model") as paid:
+                result = run(root, api_key="key", max_new=17, free=True)
+                self.assertEqual(post.call_count, 4)
+                self.assertEqual(result["generated"], 17)
+                self.assertFalse((root / "data/enrichment/cost-ledger").exists())
+                self.make_home(root, count=17)
+                restored = run(root, max_new=0)
+                self.assertEqual(restored["covered"], 17)
+                self.assertEqual(restored["top15Covered"], 15)
+                self.assertEqual(post.call_count, 4)
+                paid.assert_not_called()
+            home = read_json(root / "public/data/latest.json")
+            for i, item in enumerate(home["clusters"]):
+                self.assertIn(f"número {i} com fontes", item["aiSummary"])
+                self.assertTrue(item["aiSources"][0]["url"].endswith(f"noticia{i}"))
+                detail = read_json(root / "public" / item["detailPath"])
+                self.assertEqual(item["aiSummary"], detail["aiSummary"])
+
+    @staticmethod
+    def response(values, finish="stop"):
+        from unittest.mock import Mock
+        response = Mock()
+        response.json.return_value = {"model": "sample:free", "choices": [{
+            "finish_reason": finish, "message": {"content": json.dumps(values)},
+        }]}
+        return response
+
+    def test_free_partial_and_truncated_batches_keep_only_valid_matching_ids(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            ids = self.make_home(root, count=6)
+            valid = "Os veículos noticiaram o evento na tarde desta sexta-feira."
+            replies = [self.response({ids[0]: "  ", ids[1]: valid + " A mensagem termina com ponto final.", ids[2]: ["bad"],
+                                      ids[3]: valid + " https://example.com.",
+                                      ids[4]: valid + " O presidente prometeu", "bogus": valid}),
+                       self.response({ids[5]: valid}, "length")]
+            with patch("free_briefs.call_budget", return_value=2), \
+                 patch("free_briefs.requests.post", side_effect=replies), patch("free_briefs.time.sleep"):
+                result = run(root, api_key="key", free=True)
+            self.assertEqual(result["generated"], 1)
+            briefs = list((root / "public/data/enrichment/briefs").glob("*.json"))
+            self.assertEqual([p.stem for p in briefs], [ids[1]])
+            self.assertEqual(read_json(briefs[0])["model"], "sample:free")
+            self.assertEqual(read_json(briefs[0])["summary"], valid)
+            self.assertEqual(read_json(root / "public/data/latest.json")["clusters"][0]["summary"],
+                             "Resumo original 0")
+
+    def test_free_does_not_cache_a_headline_followed_by_a_list_of_publishers(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            ids = self.make_home(root, count=1)
+            repeated = "Evento 0, conforme Jornal 0, Jornal 1 e Jornal 2."
+            with patch("free_briefs.call_budget", return_value=1), \
+                 patch("free_briefs.requests.post", return_value=self.response({ids[0]: repeated})):
+                result = run(root, api_key="key", free=True)
+            self.assertEqual(result["generated"], 0)
+            self.assertFalse((root / "public/data/enrichment/briefs").exists())
+
+    def test_free_no_quota_no_key_and_dry_run_never_pay(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.make_home(root, count=2)
+            with patch("free_briefs.requests.get") as get, patch("free_briefs.requests.post") as post:
+                get.return_value.json.return_value = {"data": {"free_model_daily_requests": {"remaining": 0}}}
+                run(root, api_key="key", free=True, dry_run=True)
+                run(root, free=True)
+                get.assert_not_called()
+                run(root, api_key="key", free=True)
+                get.assert_called_once()
+                post.assert_not_called()
+                with self.assertRaises(ValueError):
+                    run(root, api_key="key", free=True, reserve_only=True, batch_id="batch")
+
+    def test_free_rate_limit_stops_and_preserves_prior_batch(self):
+        from requests.exceptions import HTTPError
+        from requests import Response
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            ids = self.make_home(root, count=15)
+            limited = Response()
+            limited.status_code = 429
+            replies = [self.response({ids[0]: "Resumo fundamentado nas manchetes das três fontes."}),
+                       HTTPError(response=limited)]
+            with patch("free_briefs.call_budget", return_value=3), \
+                 patch("free_briefs.requests.post", side_effect=replies) as post, patch("free_briefs.time.sleep"):
+                result = run(root, api_key="key", free=True)
+                self.assertEqual(result["generated"], 1)
+                self.assertEqual(post.call_count, 2)
+
+    def test_free_budget_spreads_daily_quota_and_caps_hourly_work(self):
+        from free_briefs import call_budget
+        with patch("free_briefs.datetime") as clock, patch("free_briefs.requests.get") as get:
+            clock.now.return_value.hour = 0
+            for remaining, expected in [(50, 3), (1000, 20), (0, 0)]:
+                get.return_value.json.return_value = {"data": {"free_model_daily_requests": {"remaining": remaining}}}
+                self.assertEqual(call_budget({}), expected)
 
 
 if __name__ == "__main__":

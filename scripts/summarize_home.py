@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add one short AI summary to each eligible top-home cluster, once per story ID.
+"""Add one short AI summary to each eligible homepage cluster, once per story ID.
 
 Uses only the metadata already collected for the SAME homepage snapshot.
 No article downloads, Jev, updates, or second news index to synchronize.
@@ -14,7 +14,9 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 import requests
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, ValidationError
+
+import free_briefs
 
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = os.getenv("OPENROUTER_MODEL", "z-ai/glm-5.3-flash")
@@ -43,10 +45,15 @@ def write_json(path: Path, value: dict) -> None:
 
 def sources_for(cluster: dict) -> list[dict[str, str]]:
     """Prefer informative snippets and distinct publishers; use at most five."""
-    candidates = sorted(
-        cluster.get("articles", []),
-        key=lambda a: (not bool((a.get("description") or "").strip()),),
-    )
+    def priority(article: dict) -> int:
+        snippet = (article.get("description") or "").strip()
+        if not snippet:
+            return 0
+        return 2 if len(snippet) >= 50 and not snippet.endswith(("...", "…")) else 1
+
+    # Keep the lead, then prefer substantial snippets without visible truncation.
+    articles = cluster.get("articles", [])
+    candidates = articles[:1] + sorted(articles[1:], key=priority, reverse=True)
     chosen: list[dict[str, str]] = []
     domains: set[str] = set()
     for article in candidates:
@@ -107,13 +114,23 @@ def call_model(key: str, title: str, sources: list[dict[str, str]]) -> str:
         timeout=90,
     )
     response.raise_for_status()
-    content = response.json()["choices"][0]["message"]["content"]
-    return Brief.model_validate_json(content).summary.strip()
+    data = response.json()
+    choice = data["choices"][0]
+    content = choice["message"]["content"]
+    try:
+        return Brief.model_validate_json(content).summary.strip()
+    except ValidationError as exc:
+        print(json.dumps({
+            "model": data.get("model"), "finish": choice.get("finish_reason"),
+            "tokens": (data.get("usage") or {}).get("completion_tokens"),
+            "validation": [e["type"] for e in exc.errors(include_input=False)],
+        }))
+        raise
 
 
 def run(
     root: Path = ROOT, *, max_new: int = 15, api_key: str = "",
-    dry_run: bool = False, reserve_only: bool = False,
+    dry_run: bool = False, free: bool = False, reserve_only: bool = False,
     reserved_batch: str = "", batch_id: str = "", ledger_date: str = "",
 ) -> dict:
     """Reserve a batch before paying for inference, or execute only that batch.
@@ -121,6 +138,8 @@ def run(
     In CI, call reserve_only, commit the ledger to main, then execute with
     reserved_batch. Direct runs remain supported for local use/testing.
     """
+    if free and (reserve_only or reserved_batch or batch_id):
+        raise ValueError("free mode cannot reserve or execute a paid batch")
     if reserve_only and (not batch_id or reserved_batch):
         raise ValueError("reserve_only requires batch_id and cannot execute a batch")
     if reserved_batch and not ledger_date:
@@ -128,8 +147,8 @@ def run(
 
     home_path = root / "public/data/latest.json"
     home = read_json(home_path)
-    top = home.get("clusters", [])[:15]
-    if not top:
+    clusters = home.get("clusters", [])
+    if not clusters:
         raise ValueError("No homepage clusters; refusing to publish summaries")
     cache = root / "public/data/enrichment/briefs"
     today = ledger_date or datetime.now(timezone.utc).date().isoformat()
@@ -164,7 +183,16 @@ def run(
     reasons: dict[str, str] = {}
     staged: list[tuple[Path, dict]] = []
 
-    for item in top:
+    pending = {}
+    targets = {}
+
+    def stage(item, detail_path, detail, brief):
+        for record in (item, detail):
+            record["aiSummary"] = brief["summary"]
+            record["aiSources"] = brief.get("sources", [])
+        staged.append((detail_path, detail))
+
+    for rank, item in enumerate(clusters, 1):
         cid = item["id"]
         detail_path = root / "public" / item["detailPath"]
         detail = read_json(detail_path)
@@ -196,9 +224,23 @@ def run(
             # otherwise the next hourly collection could lose them.
             write_json(cache / f"{cid}.json", cached)
         if not cached.get("summary"):
+            if not free and (rank > 15 or max_new == 0):
+                continue  # Cache applies everywhere. Paid generation stays top-15 only.
             sources = sources_for(detail)
             if len(sources) < 2:
                 reasons[cid] = "insufficient_sources"
+                continue
+            if free:
+                if not api_key and not dry_run:
+                    reasons[cid] = "missing_api_key"
+                elif len(pending) < max_new:
+                    pending[cid] = {
+                        "title": item["title"],
+                        "sources": [{k: a[k] for k in ("source", "title", "description")}
+                                    for a in sources],
+                    }
+                    targets[cid] = (item, detail_path, detail, sources)
+                    reasons[cid] = "would_generate" if dry_run else "deferred_or_invalid"
                 continue
             if not api_key:
                 reasons[cid] = "missing_api_key"
@@ -244,7 +286,7 @@ def run(
                 continue
             try:
                 summary = call_model(api_key, item["title"], sources)
-            except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
+            except (requests.RequestException, ValueError, KeyError, TypeError, IndexError) as exc:
                 reasons[cid] = "llm_error"
                 failed = {
                     "kind": "brief_failed", "clusterId": cid,
@@ -275,20 +317,29 @@ def run(
             batch_completed.add(cid)
             write_json(ledger_path, ledger)
             count += 1
-        if dry_run:
-            continue
-        item["aiSummary"] = cached["summary"]
-        item["aiSources"] = cached.get("sources", [])
-        detail["aiSummary"] = cached["summary"]
-        detail["aiSources"] = cached.get("sources", [])
-        staged.append((detail_path, detail))
+        if not dry_run:
+            stage(item, detail_path, detail, cached)
 
     if not dry_run:
+        if free:
+            for cid, (summary, model) in free_briefs.generate(api_key, pending).items():
+                item, detail_path, detail, sources = targets[cid]
+                brief = {
+                    "clusterId": cid, "summary": summary, "model": model,
+                    "sources": [{"source": s["source"], "url": s["url"]} for s in sources],
+                    "generatedAt": datetime.now(timezone.utc).isoformat(),
+                }
+                write_json(cache / f"{cid}.json", brief)
+                stage(item, detail_path, detail, brief)
+                reasons.pop(cid)
+                count += 1
         for path, detail in staged:
             write_json(path, detail)
         write_json(home_path, home)
+    top = clusters[:15]
     covered = sum(bool(c.get("aiSummary")) for c in top)
     result = {"top15Covered": covered, "target": len(top), "generated": count,
+              "covered": sum(bool(c.get("aiSummary")) for c in clusters), "total": len(clusters),
               "reserved": reserved_count, "reasons": reasons,
               "reservedDailyUsd": round(daily, 5)}
     print(json.dumps(result, ensure_ascii=False))
@@ -298,6 +349,7 @@ def run(
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--max-new", type=int, default=15)
+    parser.add_argument("--free", action="store_true", help="Only openrouter/free, ranked across the full snapshot")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--reserve-only", action="store_true")
     parser.add_argument("--reserved-batch", default="")
@@ -306,7 +358,7 @@ def main() -> None:
     args = parser.parse_args()
     run(
         max_new=args.max_new, api_key=os.getenv("OPENROUTER_API_KEY", ""),
-        dry_run=args.dry_run, reserve_only=args.reserve_only,
+        dry_run=args.dry_run, free=args.free, reserve_only=args.reserve_only,
         reserved_batch=args.reserved_batch, batch_id=args.batch_id,
         ledger_date=args.ledger_date,
     )
