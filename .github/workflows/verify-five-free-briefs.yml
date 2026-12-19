@@ -1,4 +1,4 @@
-name: Verify five free briefs for PR 39
+name: Verify ten free briefs for PR 39
 on:
   push:
     branches: [validation/free-briefs-pr39]
@@ -18,6 +18,11 @@ jobs:
             /scripts/free_briefs.py
             /requirements.txt
             /public/data/latest.json
+            /public/data/clusters/latest/story_4094c2c914d7.json
+            /public/data/clusters/latest/story_7733627f3472.json
+            /public/data/clusters/latest/story_98608d1e4bc8.json
+            /public/data/clusters/latest/story_fd0367832e22.json
+            /public/data/clusters/latest/story_41043d78bdee.json
             /public/data/clusters/latest/story_fe08517147b2.json
             /public/data/clusters/latest/story_d80093a908e4.json
             /public/data/clusters/latest/story_4313298ffb34.json
@@ -26,7 +31,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Prepare the five public clusters
+      - name: Prepare the ten public clusters
         run: |
           pip install -q -r requirements.txt
           python - <<'PY'
@@ -35,16 +40,16 @@ jobs:
           index = Path('public/data/latest.json')
           data = json.loads(index.read_text())
           data['clusters'] = [c for c in data['clusters'] if (Path('public') / c['detailPath']).exists()]
-          assert len(data['clusters']) == 5
+          assert len(data['clusters']) == 10
           index.write_text(json.dumps(data))
           PY
-      - name: Run one free batch with no publication
+      - name: Run two free batches with no publication
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: |
           test -n "$OPENROUTER_API_KEY"
-          python scripts/summarize_home.py --free --max-new 5
-      - name: Check links and preview the five summaries
+          python scripts/summarize_home.py --free --max-new 10
+      - name: Check links and preview the ten summaries
         run: |
           python - <<'PY'
           import json
