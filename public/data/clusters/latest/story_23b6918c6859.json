@@ -3,20 +3,26 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pnMTkzSkVoRl9KQUpKYl9xbXpTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pnMTkzSkVoRl9KQUpKYl9xbXpTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-5"
+    "home",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-5": 9
+      "home": 2,
+      "topstories": 2,
+      "topic-5": 4
     },
-    "firstSeenSeedPage": "topic-5",
-    "firstSeenRank": 9,
-    "bestSeedRank": 9,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 2,
+    "bestSeedRank": 2,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "EUA avaliam planejamento militar para possível operação em Cuba",
   "summary": "Comentários do presidente americano acontecem em meio ao planejamento militar de alto nível para uma possível operação dos EUA na ilha...",
@@ -25,13 +31,13 @@
     "cuba",
     "eua",
     "trump",
-    "não",
     "militar",
-    "algo"
+    "não",
+    "operação"
   ],
   "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/Donald-Trump-helicoptero.jpg?w=1200&h=630&crop=1",
   "publishedAt": "2026-12-16T11:33:58+00:00",
-  "updatedAt": "2026-12-19T00:39:52.287021+00:00",
+  "updatedAt": "2026-12-19T02:20:02.324458+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -44,7 +50,7 @@
       "sourceCanonical": "CNN Brasil",
       "sourceDomain": "cnnbrasil.com.br",
       "publishedAt": "2026-12-18T19:20:36+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/Donald-Trump-helicoptero.jpg?w=1200&h=630&crop=1",
       "spectrumScore": 5,
       "bucket": "center"
@@ -64,6 +70,20 @@
       "bucket": "unknown"
     },
     {
+      "id": "article_c081a9d174d8",
+      "title": "Pentágono diz estar pronto para cumprir qualquer missão de Trump em Cuba",
+      "description": "Metrópoles apurou que o Pentágono está preparado para executar determinações de Donald Trump, em meio a receio de operação em Cuba.",
+      "url": "https://www.metropoles.com/mundo/pentagono-diz-estar-pronto-para-cumprir-qualquer-missao-de-trump-em-cuba",
+      "source": "Metrópoles",
+      "sourceCanonical": "Metrópoles",
+      "sourceDomain": "metropoles.com",
+      "publishedAt": "2026-12-18T21:03:00+00:00",
+      "postedLabel": "5 horas atrás",
+      "imageUrl": "https://i.metroimg.com/xozc-j7an-DWrdSCZj2lB0YLO5ttERKLB8QmgyRmiEs/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/03/25135749/foto-trump-e-Pete-Hegseth.jpg",
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_5500a352c6f7",
       "title": "Integrantes do governo cubano pedem ajuda aos EUA para deixar o país, diz agência",
       "description": "Integrantes do governo de Cuba procuraram os Estados Unidos para pedir ajuda para sair da ilha, afirmou um funcionário americano à agência...",
@@ -78,20 +98,6 @@
       "bucket": "centerRight"
     },
     {
-      "id": "article_c081a9d174d8",
-      "title": "Pentágono diz estar pronto para cumprir qualquer missão de Trump em Cuba",
-      "description": "Metrópoles apurou que o Pentágono está preparado para executar determinações de Donald Trump, em meio a receio de operação em Cuba.",
-      "url": "https://www.metropoles.com/mundo/pentagono-diz-estar-pronto-para-cumprir-qualquer-missao-de-trump-em-cuba",
-      "source": "Metrópoles",
-      "sourceCanonical": "Metrópoles",
-      "sourceDomain": "metropoles.com",
-      "publishedAt": "2026-12-18T21:03:00+00:00",
-      "postedLabel": "3 horas atrás",
-      "imageUrl": "https://i.metroimg.com/xozc-j7an-DWrdSCZj2lB0YLO5ttERKLB8QmgyRmiEs/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/03/25135749/foto-trump-e-Pete-Hegseth.jpg",
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_3c2a9284a1cc",
       "title": "Trump prevê algo 'dramático e positivo' em Cuba em menos de dois anos",
       "description": "O presidente dos EUA, Donald Trump, disse que algo 'dramático e positivo' vai acontecer em Cuba em menos de dois anos.O que disse TrumpTrump...",
@@ -100,10 +106,24 @@
       "sourceCanonical": "UOL Notícias",
       "sourceDomain": "noticias.uol.com.br",
       "publishedAt": "2026-12-18T23:22:41+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_8ef092f67f51",
+      "title": "Trump prevê que ‘algo muito dramático e positivo’ acontecerá em Cuba nos próximos dois anos",
+      "description": "Presidente dos EUA fez a declaração a jornalistas, ao ser questionado sobre a possibilidade de derrubar os dirigentes cubanos.",
+      "url": "https://www.estadao.com.br/internacional/trump-preve-acontecera-algo-muito-dramatico-positivo-cuba-proximos-dois-anos-npr/",
+      "source": "Estadão",
+      "sourceCanonical": "Estadão",
+      "sourceDomain": "estadao.com.br",
+      "publishedAt": "2026-12-19T00:37:37+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
     },
     {
       "id": "article_eb89fec3a455",
@@ -117,20 +137,6 @@
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 8,
-      "bucket": "centerRight"
-    },
-    {
-      "id": "article_8ef092f67f51",
-      "title": "Trump prevê que acontecerá ‘algo muito dramático e positivo’ em Cuba nos próximos dois anos",
-      "description": "Presidente dos EUA fez a declaração a jornalistas, ao ser questionado sobre a possibilidade de derrubar os dirigentes cubanos.",
-      "url": "https://www.estadao.com.br/internacional/trump-preve-acontecera-algo-muito-dramatico-positivo-cuba-proximos-dois-anos-npr/",
-      "source": "Estadão",
-      "sourceCanonical": "Estadão",
-      "sourceDomain": "estadao.com.br",
-      "publishedAt": "2026-12-18T22:30:45+00:00",
-      "postedLabel": "2 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 7,
       "bucket": "centerRight"
     },
     {
@@ -170,7 +176,7 @@
       "sourceCanonical": "InfoMoney",
       "sourceDomain": "infomoney.com.br",
       "publishedAt": "2026-12-17T01:11:31+00:00",
-      "postedLabel": "ontem",
+      "postedLabel": "2 dias atrás",
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
@@ -232,20 +238,6 @@
       "bucket": "left"
     },
     {
-      "id": "article_a00aa7e2a101",
-      "title": "CNN: EUA avaliam possível operação militar contra Cuba",
-      "description": "Autoridades militares discutiram possível intervenção na ilha; negociações diplomáticas e pressão econômica também integram estratégia.",
-      "url": "https://jornalggn.com.br/geopolitica/eua-planejam-possivel-operacao-militar-cuba/",
-      "source": "Jornal GGN",
-      "sourceCanonical": "Jornal GGN",
-      "sourceDomain": "jornalggn.com.br",
-      "publishedAt": "2026-12-18T23:09:00+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_9d806c46a2a1",
       "title": "EUA decidem mandar centenas de militares a Guantánamo em meio à pressão sobre ditadura cubana",
       "description": "Os Estados Unidos preparam o envio de centenas de militares à base naval de Guantánamo, em Cuba, nas próximas semanas. A informação é de...",
@@ -260,6 +252,20 @@
       "bucket": "right"
     },
     {
+      "id": "article_a00aa7e2a101",
+      "title": "CNN: EUA avaliam possível operação militar contra Cuba",
+      "description": "Autoridades militares discutiram possível intervenção na ilha; negociações diplomáticas e pressão econômica também integram estratégia.",
+      "url": "https://jornalggn.com.br/geopolitica/eua-planejam-possivel-operacao-militar-cuba/",
+      "source": "Jornal GGN",
+      "sourceCanonical": "Jornal GGN",
+      "sourceDomain": "jornalggn.com.br",
+      "publishedAt": "2026-12-18T23:09:00+00:00",
+      "postedLabel": "3 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
       "id": "article_ab3ae64c83cd",
       "title": "Trump diz que acontecerá ‘algo muito dramático’ em Cuba",
       "description": "Os Estados Unidos aumentaram sua pressão sobre Cuba no início de 2026.",
@@ -268,7 +274,7 @@
       "sourceCanonical": "CartaCapital",
       "sourceDomain": "cartacapital.com.br",
       "publishedAt": "2026-12-19T00:16:00+00:00",
-      "postedLabel": "23 minutos atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
@@ -302,31 +308,31 @@
       "bucket": "centerRight"
     },
     {
-      "id": "article_4f11fa215f16",
-      "title": "A história da base dos Estados Unidos em Guantánamo e o embate com Cuba",
-      "description": "Saiba como o enclave militar norte-americano em território cubano funciona desde 1903 e por que o local gera divergência entre os países.",
-      "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7556261-a-historia-da-base-dos-estados-unidos-em-guantanamo-e-o-embate-com-cuba.html",
-      "source": "Correio Braziliense",
-      "sourceCanonical": "Correio Braziliense",
-      "sourceDomain": "correiobraziliense.com.br",
-      "publishedAt": "2026-12-17T20:01:15+00:00",
-      "postedLabel": "ontem",
+      "id": "article_2485a889567e",
+      "title": "EUA realizam planejamento militar de alto nível para possível operação em Cuba, diz TV",
+      "description": "Os Estados Unidos estão conduzindo um planejamento militar de alto nível para uma possível operação em Cuba, segundo a rede americana CNN...",
+      "url": "https://noticias.r7.com/internacional/eua-realizam-planejamento-militar-de-alto-nivel-para-possivel-operacao-em-cuba-diz-tv-18122026/",
+      "source": "R7",
+      "sourceCanonical": "R7",
+      "sourceDomain": "noticias.r7.com",
+      "publishedAt": "2026-12-18T23:00:18+00:00",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
+      "spectrumScore": 7,
+      "bucket": "centerRight"
     }
   ],
   "spectrum": {
     "min": 1,
     "max": 9,
-    "average": 5.56,
+    "average": 5.75,
     "knownCount": 16,
     "unknownCount": 4,
     "buckets": {
       "left": 2,
-      "centerLeft": 2,
+      "centerLeft": 1,
       "center": 6,
-      "centerRight": 4,
+      "centerRight": 5,
       "right": 2,
       "unknown": 4
     }
