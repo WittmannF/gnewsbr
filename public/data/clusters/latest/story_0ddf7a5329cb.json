@@ -25,13 +25,13 @@
     "ônibus",
     "motoristas",
     "greve",
-    "paralisação",
     "justiça",
-    "determina"
+    "acordo",
+    "paralisação"
   ],
   "imageUrl": "https://s2-g1.glbimg.com/HUAEeu6ChX9A6qVuF-ulnaQEflE=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/I/BZ0FgQTru5PNe2G0BRtA/manifesta-bh.jpg",
   "publishedAt": "2026-12-16T14:23:00+00:00",
-  "updatedAt": "2026-12-19T17:16:05.527932+00:00",
+  "updatedAt": "2026-12-19T18:19:04.053628+00:00",
   "sourceCount": 18,
   "articleCount": 20,
   "articles": [
@@ -50,20 +50,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_ba11c5e549d7",
-      "title": "Justiça determina 60% dos ônibus em circulação em BH",
-      "description": "Audiência terminou sem acordo entre motoristas e empresas de transporte.",
-      "url": "https://g1.globo.com/mg/minas-gerais/mg1/video/justica-determina-60-dos-onibus-em-circulacao-em-bh-15348596.ghtml",
-      "source": "G1",
-      "sourceCanonical": "G1",
-      "sourceDomain": "g1.globo.com",
-      "publishedAt": "2026-12-19T16:26:30+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": "https://s01.video.glbimg.com/x720/15348596.jpg",
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_f37ff935fdb9",
       "title": "Motoristas de ônibus de BH rejeitam proposta patronal após uma semana de paralisações; TRT marca nova audiência",
       "description": "STTRBH terá 48 horas para apresentar oferta de reajuste de 5,6% e vale-alimentação de R$ 1,1 mil à categoria; sindicatos da Região...",
@@ -74,6 +60,20 @@
       "publishedAt": "2026-12-19T16:23:43+00:00",
       "postedLabel": "uma hora atrás",
       "imageUrl": "https://s04.video.glbimg.com/x720/15348603.jpg",
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_ba11c5e549d7",
+      "title": "Justiça determina 60% dos ônibus em circulação em BH",
+      "description": "Audiência terminou sem acordo entre motoristas e empresas de transporte.",
+      "url": "https://g1.globo.com/mg/minas-gerais/mg1/video/justica-determina-60-dos-onibus-em-circulacao-em-bh-15348596.ghtml",
+      "source": "G1",
+      "sourceCanonical": "G1",
+      "sourceDomain": "g1.globo.com",
+      "publishedAt": "2026-12-19T16:26:30+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://s01.video.glbimg.com/x720/15348596.jpg",
       "spectrumScore": 5,
       "bucket": "center"
     },
@@ -190,20 +190,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_cce20992e160",
-      "title": "Paralisação de ônibus: Justiça determina desobstrução de vias em BH",
-      "description": "O Tribunal de Justiça do Estado de Minas Gerais é um órgão brasileiro do poder judiciário do estado de Minas Gerais, com sede na capital...",
-      "url": "https://www.tjmg.jus.br/portal-tjmg/noticias/paralisacao-de-onibus-justica-determina-desobstrucao-de-vias-em-bh.htm",
-      "source": "Portal TJMG",
-      "sourceCanonical": "Portal TJMG",
-      "sourceDomain": "tjmg.jus.br",
-      "publishedAt": "2026-12-16T16:23:52+00:00",
-      "postedLabel": "3 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_a546f7d35b82",
       "title": "Greve dos ônibus: PBH desconta mais de R$ 2 milhões dos repasses às empresas",
       "description": "Pela sexta vez em apenas uma semana, quem depende do transporte público para se deslocar em Belo Horizonte e região metropolitana sofre com...",
@@ -230,6 +216,20 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_0eac2d8fe9af",
+      "title": "Justiça proíbe bloqueios durante greve em BH e fixa multa de R$ 100 mil",
+      "description": "Decisão sobre a paralisação de ônibus em BH proíbe bloqueios e retenção de passageiros após protestos de motoristas. Saiba mais.",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/16/justica-manda-liberar-vias-de-bh-e-fixa-multa-diaria-de-r-100-mil.ghtm",
+      "source": "UOL Notícias",
+      "sourceCanonical": "UOL Notícias",
+      "sourceDomain": "noticias.uol.com.br",
+      "publishedAt": "2026-12-16T19:33:22+00:00",
+      "postedLabel": "2 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_834a56d36447",
@@ -319,16 +319,16 @@
   "spectrum": {
     "min": 1,
     "max": 7,
-    "average": 4.82,
-    "knownCount": 11,
-    "unknownCount": 9,
+    "average": 4.83,
+    "knownCount": 12,
+    "unknownCount": 8,
     "buckets": {
       "left": 1,
       "centerLeft": 0,
-      "center": 9,
+      "center": 10,
       "centerRight": 1,
       "right": 0,
-      "unknown": 9
+      "unknown": 8
     }
   },
   "scores": {
