@@ -3,20 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lvbHBUVEVoR2hEazAzTVdGbk9pZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lvbHBUVEVoR2hEazAzTVdGbk9pZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "home",
+    "topic-3",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "home",
+      "topstories",
+      "topic-3",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 3
+      "home": 4,
+      "topstories": 4,
+      "topic-3": 3,
+      "topic-5": 4
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 3,
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
     "bestSeedRank": 3,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "TRE responde Dino e justifica diplomação de Deltan Dallagnol",
   "summary": "Na véspera, o ministro do STF cobrou o órgão explicações para a realização da cerimônia.",
@@ -25,14 +34,14 @@
     "deltan",
     "dallagnol",
     "tse",
+    "fachin",
     "diplomação",
-    "caso",
-    "stf"
+    "julgamento"
   ],
   "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/08/17002554866557d6fe3470a_1700255486_3x2_xl.jpg",
   "publishedAt": "2026-12-16T22:35:00+00:00",
-  "updatedAt": "2026-12-19T03:19:42.083999+00:00",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-19T04:18:13.792096+00:00",
+  "sourceCount": 20,
   "articleCount": 20,
   "articles": [
     {
@@ -44,10 +53,52 @@
       "sourceCanonical": "CartaCapital",
       "sourceDomain": "cartacapital.com.br",
       "publishedAt": "2026-12-19T02:02:00+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": "https://www.cartacapital.com.br/wp-content/uploads/2026/08/17002554866557d6fe3470a_1700255486_3x2_xl.jpg",
       "spectrumScore": 2,
       "bucket": "left"
+    },
+    {
+      "id": "article_4e47bca55173",
+      "title": "Caso Dallagnol mostra como julgam os oligarcas do Judiciário",
+      "description": "O mais lamentável nesse episódio é a postura de Fachin e de parte da imprensa, que insistem em tratar o caso como uma genérica “guerra de...",
+      "url": "https://www.estadao.com.br/politica/carlos-andreazza/caso-dallagnol-mostra-como-julgam-os-oligarcas-do-judiciario/",
+      "source": "Estadão",
+      "sourceCanonical": "Estadão",
+      "sourceDomain": "estadao.com.br",
+      "publishedAt": "2026-12-18T18:24:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": "https://www.estadao.com.br/resizer/v2/KA2EMIGK3FFYTP2HK7X3HKZGPM.jpg?quality=80&auth=ebd175138894c17c66b0dbb6c76c4ad9aa778eb931a87ca3c8fc05b4668668e2&width=1200&height=630&smart=true",
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
+      "id": "article_5f115292860f",
+      "title": "O que a Folha pensa: TSE e STF tumultuam escolha de Deltan pelos eleitores",
+      "description": "Corte eleitoral endossa precedente persecutório de 2023 e forma maioria contra posse de ex-procurador da Lava Jato.",
+      "url": "https://www1.folha.uol.com.br/opiniao/2026/12/tse-e-stf-tumultuam-escolha-de-deltan-pelos-eleitores.shtml",
+      "source": "Folha de S.Paulo",
+      "sourceCanonical": "Folha de S.Paulo",
+      "sourceDomain": "www1.folha.uol.com.br",
+      "publishedAt": "2026-12-19T01:00:00+00:00",
+      "postedLabel": "3 horas atrás",
+      "imageUrl": "https://f.i.uol.com.br/fotografia/2026/12/18/17976338966b25b76863a17_1797633896_3x2_rt.jpg",
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
+    },
+    {
+      "id": "article_45359a3c83d4",
+      "title": "Fachin cobra fim de decisões conflitantes e conclusão do julgamento de Deltan Dallagnol",
+      "description": "O processo foi suspenso após quatro ministros votarem pela inelegibilidade. Enquanto isso, decisões conflitantes de ministros do STF...",
+      "url": "https://g1.globo.com/pr/parana/videos-boa-noite-parana/video/fachin-cobra-fim-de-decisoes-conflitantes-e-conclusao-do-julgamento-de-deltan-dallagnol-15347858.ghtml",
+      "source": "G1",
+      "sourceCanonical": "G1",
+      "sourceDomain": "g1.globo.com",
+      "publishedAt": "2026-12-19T00:40:15+00:00",
+      "postedLabel": "3 horas atrás",
+      "imageUrl": "https://s03.video.glbimg.com/x720/15347858.jpg",
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_e66dff73bda0",
@@ -62,48 +113,6 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_5f115292860f",
-      "title": "O que a Folha pensa: TSE e STF tumultuam escolha de Deltan pelos eleitores",
-      "description": "Corte eleitoral endossa precedente persecutório de 2023 e forma maioria contra posse de ex-procurador da Lava Jato.",
-      "url": "https://www1.folha.uol.com.br/opiniao/2026/12/tse-e-stf-tumultuam-escolha-de-deltan-pelos-eleitores.shtml",
-      "source": "Folha de S.Paulo",
-      "sourceCanonical": "Folha de S.Paulo",
-      "sourceDomain": "www1.folha.uol.com.br",
-      "publishedAt": "2026-12-19T01:00:00+00:00",
-      "postedLabel": "2 horas atrás",
-      "imageUrl": "https://f.i.uol.com.br/fotografia/2026/12/18/17976338966b25b76863a17_1797633896_3x2_rt.jpg",
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
-    },
-    {
-      "id": "article_45359a3c83d4",
-      "title": "Fachin cobra fim de decisões conflitantes e conclusão do julgamento de Deltan Dallagnol",
-      "description": "O processo foi suspenso após quatro ministros votarem pela inelegibilidade. Enquanto isso, decisões conflitantes de ministros do STF...",
-      "url": "https://g1.globo.com/pr/parana/videos-boa-noite-parana/video/fachin-cobra-fim-de-decisoes-conflitantes-e-conclusao-do-julgamento-de-deltan-dallagnol-15347858.ghtml",
-      "source": "G1",
-      "sourceCanonical": "G1",
-      "sourceDomain": "g1.globo.com",
-      "publishedAt": "2026-12-19T00:40:15+00:00",
-      "postedLabel": "2 horas atrás",
-      "imageUrl": "https://s03.video.glbimg.com/x720/15347858.jpg",
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_4e47bca55173",
-      "title": "Caso Dallagnol mostra como julgam os oligarcas do Judiciário",
-      "description": "Trata-se de julgamento político-partidário contra um inimigo dos donos do Poder.",
-      "url": "https://www.estadao.com.br/politica/carlos-andreazza/caso-dallagnol-mostra-como-julgam-os-oligarcas-do-judiciario/",
-      "source": "Estadão",
-      "sourceCanonical": "Estadão",
-      "sourceDomain": "estadao.com.br",
-      "publishedAt": "2026-12-18T18:24:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": "https://www.estadao.com.br/resizer/v2/KA2EMIGK3FFYTP2HK7X3HKZGPM.jpg?quality=80&auth=ebd175138894c17c66b0dbb6c76c4ad9aa778eb931a87ca3c8fc05b4668668e2&width=1200&height=630&smart=true",
-      "spectrumScore": 7,
-      "bucket": "centerRight"
     },
     {
       "id": "article_b795a79553a0",
@@ -134,20 +143,6 @@
       "bucket": "left"
     },
     {
-      "id": "article_b6b66abcdf71",
-      "title": "Fachin espera solução do caso de Deltan no TSE, mas não descarta intervir",
-      "description": "Presidente do Supremo defende que impasse seja resolvido no âmbito da Justiça Eleitoral e sinaliza que poderá agir caso não haja uma solução...",
-      "url": "https://www.cnnbrasil.com.br/politica/fachin-espera-solucao-do-caso-de-deltan-no-tse-mas-nao-descarta-intervir/",
-      "source": "CNN Brasil",
-      "sourceCanonical": "CNN Brasil",
-      "sourceDomain": "cnnbrasil.com.br",
-      "publishedAt": "2026-12-18T15:25:23+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_416fc4836ef2",
       "title": "Deltan Dallagnol será senador? Entenda o julgamento no TSE e o vaivém de decisões sobre sua diplomação",
       "description": "Ex-procurador chegou a ser diplomado pelo TRE do Paraná nesta quinta-feira (17/12), mas no mesmo dia os efeitos dessa cerimônia foram...",
@@ -162,18 +157,32 @@
       "bucket": "centerLeft"
     },
     {
-      "id": "article_2a048cd8f097",
-      "title": "Reviravoltas no caso de Deltan Dallagnol agravam crise interna no STF e chegam ao TSE",
-      "description": "Uma sucessão de decisões judiciais conflitantes sobre a posse do senador eleito Deltan Dallagnol (Novo-PR), prevista para fevereiro de 2027,...",
-      "url": "https://www.gazetadopovo.com.br/republica/reviravoltas-no-caso-de-deltan-dallagnol-agravam-crise-interna-no-stf-e-chegam-ao-tse/",
-      "source": "Gazeta do Povo",
-      "sourceCanonical": "Gazeta do Povo",
-      "sourceDomain": "gazetadopovo.com.br",
-      "publishedAt": "2026-12-18T00:50:00+00:00",
-      "postedLabel": "ontem",
+      "id": "article_1cbac3f1d448",
+      "title": "Fachin clama TSE por conclusão de julgamento de Deltan antes de adotar providências",
+      "description": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, enviou nesta sexta-feira (18/12) uma mensagem aos colegas clamando para que o...",
+      "url": "https://www.jota.info/stf/do-supremo/fachin-clama-tse-por-conclusao-de-julgamento-de-deltan-antes-de-adotar-providencias",
+      "source": "JOTA Info",
+      "sourceCanonical": "JOTA Info",
+      "sourceDomain": "jota.info",
+      "publishedAt": "2026-12-18T13:29:21+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 8,
-      "bucket": "centerRight"
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_98ead97c8db1",
+      "title": "Fachin pede que ministros evitem novas decisões individuais sobre Deltan",
+      "description": "Presidente do STF criticou \"situação de anomia decisória\" e fez apelo pela conclusão o \"mais breve possível\" do caso do senador eleito.",
+      "url": "https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/fachin-pede-que-ministros-evitem-novas-decisoes-individuais-sobre-deltan/",
+      "source": "CNN Brasil",
+      "sourceCanonical": "CNN Brasil",
+      "sourceDomain": "cnnbrasil.com.br",
+      "publishedAt": "2026-12-18T11:27:46+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_14c75d2be32c",
@@ -218,6 +227,20 @@
       "bucket": "centerLeft"
     },
     {
+      "id": "article_5ba97155acb2",
+      "title": "Fachin ameaça atuar no caso Deltan se TSE não decidir já",
+      "description": "Presidente do STF diz haver um quadro de anomia (ausência de normas e lei) em referência ao pedido de vista de André Mendonça para analisar...",
+      "url": "https://www.poder360.com.br/poder-justica/fachin-ameaca-atuar-no-caso-deltan-se-tse-nao-decidir-ja/",
+      "source": "Poder360",
+      "sourceCanonical": "Poder360",
+      "sourceDomain": "poder360.com.br",
+      "publishedAt": "2026-12-18T14:38:22+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_840de098473d",
       "title": "TSE inicia julgamento de recurso sobre candidatura de Deltan Dallagnol ao Senado",
       "description": "O Tribunal Superior Eleitoral (TSE) iniciou, na sessão desta quinta-feira (17), a análise de recurso contra decisão do Tribunal Regional...",
@@ -226,34 +249,6 @@
       "sourceCanonical": "Tribunal Superior Eleitoral",
       "sourceDomain": "tse.jus.br",
       "publishedAt": "2026-12-17T18:44:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_93fa9140b4b0",
-      "title": "Defesa de Dallagnol compara seu caso com o de Lula",
-      "description": "\"Quem concorreu em 2018 condenado, ganhou em 2026 'descondenado', porque as inelegibilidades são dinâmicas\", disse a advogada. Leia no...",
-      "url": "https://www.poder360.com.br/poder-eleicoes/defesa-de-dallagnol-compara-seu-caso-com-o-de-lula/",
-      "source": "Poder360",
-      "sourceCanonical": "Poder360",
-      "sourceDomain": "poder360.com.br",
-      "publishedAt": "2026-12-17T22:48:16+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_3581e7aba90b",
-      "title": "Fux derruba decisão de Floriano e mantém diplomação de Dallagnol como senador",
-      "description": "Decisão fica mantida até conclusão do julgamento da Justiça eleitoral, tema acirrou conflito entre TSE e STF e entre Fux e Dino.",
-      "url": "https://www.jota.info/stf/do-supremo/fux-derruba-decisao-de-floriano-e-mantem-diplomacao-de-dallagnol-como-senador",
-      "source": "JOTA Info",
-      "sourceCanonical": "JOTA Info",
-      "sourceDomain": "jota.info",
-      "publishedAt": "2026-12-18T00:58:09+00:00",
       "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": null,
@@ -314,19 +309,33 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_1980147dcb66",
+      "title": "Fachin pede fim de guerra de liminares no STF e que TSE conclua caso Deltan",
+      "description": "Presidente do STF pede que ministros não profiram novas decisões individuais e afirma que poderá adotar medidas para solucionar o impasse.",
+      "url": "https://www.metropoles.com/colunas/manoela-alcantara/fachin-pede-fim-de-guerra-de-liminares-no-stf-e-que-tse-conclua-caso-deltan",
+      "source": "Metrópoles",
+      "sourceCanonical": "Metrópoles",
+      "sourceDomain": "metropoles.com",
+      "publishedAt": "2026-12-18T11:33:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     }
   ],
   "spectrum": {
     "min": 2,
     "max": 9,
-    "average": 5.13,
+    "average": 4.93,
     "knownCount": 15,
     "unknownCount": 5,
     "buckets": {
       "left": 3,
       "centerLeft": 3,
-      "center": 4,
-      "centerRight": 4,
+      "center": 5,
+      "centerRight": 3,
       "right": 1,
       "unknown": 5
     }
