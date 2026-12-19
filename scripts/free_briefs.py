@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 import time
 from datetime import datetime, timezone
 
@@ -31,6 +32,8 @@ def payload(batch: dict) -> dict:
         "properties": {cid: {"type": "string"} for cid in batch},
         "required": list(batch),
     }
+    tasks = [{"id": cid, "fontes": item["sources"]} for cid, item in batch.items()]
+    template = {cid: f"Resumo da notícia {i}" for i, cid in enumerate(batch, 1)}
     return {
         "model": "openrouter/free",
         "messages": [
@@ -45,8 +48,11 @@ def payload(batch: dict) -> dict:
                 "nas fontes. Não complete trechos cortados, não invente fatos, não inclua links, IDs ou markdown. "
                 "Se não houver base suficiente, devolva uma string vazia para esse ID."
             )},
-            {"role": "user", "content": json.dumps(
-                {cid: item["sources"] for cid, item in batch.items()}, ensure_ascii=False
+            {"role": "user", "content": (
+                f"Há {len(batch)} notícias distintas. Responda em JSON com um resumo por campo. "
+                "Nunca agrupe vários resumos no mesmo campo. Preencha os campos deste modelo: "
+                + json.dumps(template, ensure_ascii=False) + "\nNotícias:\n"
+                + json.dumps(tasks, ensure_ascii=False, indent=2)
             )},
         ],
         "response_format": {"type": "json_schema", "json_schema": {
@@ -57,6 +63,17 @@ def payload(batch: dict) -> dict:
         "reasoning": {"enabled": False},
         "max_tokens": 4096,
     }
+
+
+def headline_only(summary: str, title: str) -> bool:
+    """Reject a repeated headline with only a credit line added."""
+    title = title.casefold().strip().rstrip(".")
+    text = summary.casefold()
+    if not title or not text.startswith(title):
+        return False
+    tail = text[len(title):].strip(" .,")
+    return not tail or (tail.startswith(("conforme ", "segundo ", "de acordo com "))
+                        and not re.search(r"[.!?]\s", tail))
 
 
 def generate(key: str, pending: dict) -> dict[str, tuple[str, str]]:
@@ -113,7 +130,7 @@ def generate(key: str, pending: dict) -> dict[str, tuple[str, str]]:
         for cid in batch:
             value = summaries.get(cid)
             summary = value.strip() if isinstance(value, str) else ""
-            if not 40 <= len(summary) <= 1000 or any(
+            if not 40 <= len(summary) <= 1000 or headline_only(summary, batch[cid]["title"]) or any(
                 tag in summary.lower() for tag in ("http:", "https:", "story_", "<think>", "```")
             ):
                 print(f"Invalid free summary: id={cid} chars={len(summary)}")
