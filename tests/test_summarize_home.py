@@ -224,6 +224,7 @@ class Top15BriefTests(unittest.TestCase):
                 keys = schema["required"]
                 self.assertLessEqual(len(keys), 5)
                 self.assertNotIn("https://", json["messages"][1]["content"])
+                self.assertNotIn('"source":', json["messages"][1]["content"])
                 return self.response({cid: f"Resumo de teste para o evento de número {ids.index(cid)} com fontes."
                                       for cid in reversed(keys)})
 
@@ -261,7 +262,7 @@ class Top15BriefTests(unittest.TestCase):
             root = Path(tmp)
             ids = self.make_home(root, count=6)
             valid = "Os veículos noticiaram o evento na tarde desta sexta-feira."
-            replies = [self.response({ids[0]: "  ", ids[1]: valid, ids[2]: ["bad"],
+            replies = [self.response({ids[0]: "  ", ids[1]: valid + " A mensagem termina com ponto final.", ids[2]: ["bad"],
                                       ids[3]: valid + " https://example.com.",
                                       ids[4]: valid + " O presidente prometeu", "bogus": valid}),
                        self.response({ids[5]: valid}, "length")]
@@ -272,6 +273,7 @@ class Top15BriefTests(unittest.TestCase):
             briefs = list((root / "public/data/enrichment/briefs").glob("*.json"))
             self.assertEqual([p.stem for p in briefs], [ids[1]])
             self.assertEqual(read_json(briefs[0])["model"], "sample:free")
+            self.assertEqual(read_json(briefs[0])["summary"], valid)
             self.assertEqual(read_json(root / "public/data/latest.json")["clusters"][0]["summary"],
                              "Resumo original 0")
 
