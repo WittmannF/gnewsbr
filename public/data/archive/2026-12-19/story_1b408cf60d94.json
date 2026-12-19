@@ -27,11 +27,11 @@
     "avião",
     "queda",
     "pessoas",
-    "learjet"
+    "jato"
   ],
   "imageUrl": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/IMAGENS-PORTAL-ITATIAIA-5-20.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
   "publishedAt": "2026-12-13T10:00:00+00:00",
-  "updatedAt": "2026-12-19T02:38:56.143913+00:00",
+  "updatedAt": "2026-12-19T03:34:19.673726+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -162,20 +162,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_1986b5ab27b4",
-      "title": "Eventos que antecederam a queda do avião nos EUA, que ocorreu \"como um foguete\".",
-      "description": "(Jornal Dan Tri) - O avião particular Learjet que caiu na Flórida no mês passado havia desviado a rota para evitar o mau tempo, mas o piloto...",
-      "url": "https://www.vietnam.vn/pt/dien-bien-truoc-vu-may-bay-roi-nhu-ten-lua-o-my",
-      "source": "Vietnam.vn",
-      "sourceCanonical": "Vietnam.vn",
-      "sourceDomain": "vietnam.vn",
-      "publishedAt": "2026-12-17T04:53:23+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_546c1f14f69c",
       "title": "Avião que matou brasileira se partiu no ar, aponta NTSB",
       "description": "Relatório preliminar da NTSB divulgado na quarta-feira (16 de dezembro) mostra que o Learjet 60 se desintegrava no ar antes de cair na...",
@@ -184,6 +170,20 @@
       "sourceCanonical": "TV Sim Brasil",
       "sourceDomain": "tvsimbrasil.com.br",
       "publishedAt": "2026-12-17T14:27:11+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_1986b5ab27b4",
+      "title": "Eventos que antecederam a queda do avião nos EUA, que ocorreu \"como um foguete\".",
+      "description": "(Jornal Dan Tri) - O avião particular Learjet que caiu na Flórida no mês passado havia desviado a rota para evitar o mau tempo, mas o piloto...",
+      "url": "https://www.vietnam.vn/pt/dien-bien-truoc-vu-may-bay-roi-nhu-ten-lua-o-my",
+      "source": "Vietnam.vn",
+      "sourceCanonical": "Vietnam.vn",
+      "sourceDomain": "vietnam.vn",
+      "publishedAt": "2026-12-17T04:53:23+00:00",
       "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": null,
@@ -302,43 +302,44 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_2fcbdc6f9d1f",
-      "title": "Learjet na Flórida: NTSB aponta desvio, turbulência e queda",
-      "description": "Relatório preliminar do NTSB detalha desvio de rota, turbulência, gelo e mergulho acima de 50 mil pés por minuto de Learjet que caiu na...",
-      "url": "https://www.spacemoney.com.br/noticias/learjet-florida-ntsb-relatorio-queda/",
-      "source": "SpaceMoney",
-      "sourceCanonical": "SpaceMoney",
-      "sourceDomain": "spacemoney.com.br",
-      "publishedAt": "2026-12-17T10:08:00+00:00",
+      "id": "article_bc504d642fe9",
+      "title": "Relatório revela detalhes de acidente aéreo que matou copiloto brasileira",
+      "description": "Tripulantes de jato executivo enfrentaram mau tempo e emitiram alertas antes de colidir com o solo, na Flórida.",
+      "url": "https://www.correiobraziliense.com.br/mundo/2026/12/7556322-relatorio-detalha-acidente-aereo-que-matou-copiloto-brasileira.html",
+      "source": "Correio Braziliense",
+      "sourceCanonical": "Correio Braziliense",
+      "sourceDomain": "correiobraziliense.com.br",
+      "publishedAt": "2026-12-18T00:22:00+00:00",
       "postedLabel": "ontem",
       "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
     }
   ],
   "spectrum": {
     "min": 1,
     "max": 7,
-    "average": 5,
-    "knownCount": 9,
-    "unknownCount": 11,
+    "average": 4.9,
+    "knownCount": 10,
+    "unknownCount": 10,
     "buckets": {
       "left": 1,
-      "centerLeft": 0,
+      "centerLeft": 1,
       "center": 7,
       "centerRight": 1,
       "right": 0,
-      "unknown": 11
+      "unknown": 10
     }
   },
   "scores": {
-    "coverageDiversity": 60,
-    "spectrumBalance": 91,
+    "coverageDiversity": 80,
+    "spectrumBalance": 99,
     "headlineDivergence": 88,
     "confidence": 95
   },
   "flags": [
     "Alta cobertura",
+    "Ampla diversidade editorial",
     "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ]
