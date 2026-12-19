@@ -1,0 +1,58 @@
+name: Verify five free briefs for PR 39
+on:
+  push:
+    branches: [validation/free-briefs-pr39]
+permissions:
+  contents: read
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/summarize_home.py
+            /scripts/free_briefs.py
+            /requirements.txt
+            /public/data/latest.json
+            /public/data/clusters/latest/story_fe08517147b2.json
+            /public/data/clusters/latest/story_d80093a908e4.json
+            /public/data/clusters/latest/story_4313298ffb34.json
+            /public/data/clusters/latest/story_eb7ca746e1fd.json
+            /public/data/clusters/latest/story_ff2a026fc7f3.json
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Prepare the five public clusters
+        run: |
+          pip install -q -r requirements.txt
+          python - <<'PY'
+          from pathlib import Path
+          import json
+          index = Path('public/data/latest.json')
+          data = json.loads(index.read_text())
+          data['clusters'] = [c for c in data['clusters'] if (Path('public') / c['detailPath']).exists()]
+          assert len(data['clusters']) == 5
+          index.write_text(json.dumps(data))
+          PY
+      - name: Run one free batch with no publication
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          test -n "$OPENROUTER_API_KEY"
+          python scripts/summarize_home.py --free --max-new 5
+      - name: Check links and preview the five summaries
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          for c in json.loads(Path('public/data/latest.json').read_text())['clusters']:
+              detail = json.loads((Path('public') / c['detailPath']).read_text())
+              assert c.get('aiSummary') and c['aiSummary'] == detail['aiSummary']
+              assert c['aiSources'] == detail['aiSources'] and len(c['aiSources']) >= 2
+              assert all(s['url'] in {a['url'] for a in detail['articles']} for s in c['aiSources'])
+              print('PREVIEW', c['id'], json.dumps(c['aiSummary'], ensure_ascii=False))
+          PY
