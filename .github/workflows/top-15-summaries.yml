@@ -22,7 +22,7 @@ env:
 
 jobs:
   summarize:
-    if: github.ref == 'refs/heads/main' && vars.ENABLE_GNEWSBR_SYNTHESIS != 'false'
+    if: github.ref == 'refs/heads/main' && vars.ENABLE_GNEWSBR_SYNTHESIS != 'false' && vars.GNEWSBR_SUMMARY_MODE == 'paid'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout current news snapshot

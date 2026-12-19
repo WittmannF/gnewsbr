@@ -114,7 +114,7 @@ function HomePage({ data, onOpen, onNavigate, syntheses }: { data: NewsPayload; 
   const filtered = useMemo(() => data.clusters.filter((cluster) => {
     const q = query.trim().toLowerCase()
     const searchSources = cluster.topSources ?? (cluster.articles ?? []).map((a) => a.source)
-    const matchesQuery = !q || [cluster.title, cluster.summary, cluster.topic, ...cluster.topicKeywords, ...searchSources].join(' ').toLowerCase().includes(q)
+    const matchesQuery = !q || [cluster.title, cluster.summary, cluster.aiSummary, cluster.topic, ...cluster.topicKeywords, ...searchSources].join(' ').toLowerCase().includes(q)
     const matchesTopic = topic === 'Todos' || cluster.topic.includes(topic)
     return matchesQuery && matchesTopic
   }), [data.clusters, query, topic])
@@ -145,7 +145,7 @@ function HomePage({ data, onOpen, onNavigate, syntheses }: { data: NewsPayload; 
         <div className="topic-tabs"><Filter size={16} />{topics.map((t) => <button key={t} className={topic === t ? 'active' : ''} onClick={() => setTopic(t)}>{t}</button>)}{hiddenTopicCount > 0 ? <span className="topic-hint">+{hiddenTopicCount} temas via busca</span> : null}</div>
       </section>
 
-      <div className="edition-note">Sínteses IA disponíveis no top 15: {data.clusters.slice(0, 15).filter((cluster) => cluster.aiSummary || syntheses[cluster.id]).length}/15 · <button onClick={() => onNavigate('edition')}>Ler edição</button></div>
+      <div className="edition-note">Resumos de IA em {filtered.filter((cluster) => cluster.aiSummary || syntheses[cluster.id]).length} de {filtered.length} notícias · <button onClick={() => onNavigate('edition')}>Ler edição</button></div>
       <section className="cluster-grid">
         {filtered.map((cluster) => <ClusterCard key={cluster.id} cluster={cluster} onOpen={onOpen} synthesis={syntheses[cluster.id]} />)}
       </section>

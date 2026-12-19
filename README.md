@@ -39,7 +39,7 @@ A escala mede linha editorial percebida, não veracidade/credibilidade: `1` = pr
 ## Ideia de arquitetura
 
 ```text
-GitHub Actions diário → coleta editorial → índice leve + detalhes particionados em public/data → GitHub Pages React
+GitHub Actions a cada hora → coleta editorial → índice leve + detalhes particionados em public/data → GitHub Pages React
 
 Formato de saída (particionado):
 
@@ -50,13 +50,35 @@ Formato de saída (particionado):
 ```
 
 
-## Resumos de IA no top 15 (MVP)
+## Resumos por cluster
 
-A página **Hoje** mantém o ranking original (número de artigos e fontes classificadas).
-A coleta e a publicação de notícias continuam **a cada hora**, por meio de
-`.github/workflows/pages.yml`. Após cada coleta, o mesmo workflow **reaplica
-resumos em cache** usando `summarize_home.py --max-new 0`, sem chamadas à API.
+A cada coleta agendada, o Pages restaura os resumos de **todo o índice** por ID e
+prioriza os clusters sem resumo na ordem da página Hoje. Usa até cinco domínios
+distintos por história e exige no mínimo dois. Mantém a matéria principal e
+prioriza descrições de pelo menos 50 caracteres sem reticências nas demais fontes. O site mantém o texto de origem quando falta uma síntese.
+Push e republicação manual apenas restauram o cache.
 
+### Modo gratuito (padrão)
+
+Configure o secret `OPENROUTER_API_KEY` no GitHub Actions. O modelo é fixo em
+`openrouter/free`, sem fallback pago. Cada pedido inclui até cinco clusters,
+com um campo por ID e links vinculados pelo código. O script consulta
+`GET /api/v1/key` e distribui a cota restante pelas horas até meia-noite UTC,
+com teto de 20 pedidos por coleta. Sem informação de cota, tenta no máximo dois.
+Para de iniciar pedidos após três minutos ou ao encontrar erro de rede/HTTP.
+O próximo ciclo pode tentar novamente os IDs sem resumo. Não há reserva em dólar.
+
+Use `ENABLE_GNEWSBR_SYNTHESIS=false` para pausar a geração e manter o cache.
+Para verificar a seleção local sem credenciais nem escrita, execute
+`python scripts/summarize_home.py --free --max-new 100 --dry-run`.
+Para avaliar a qualidade em uma cópia de trabalho, use `--free --max-new 5`
+com a chave no ambiente e confira os textos e fontes antes de publicar.
+Lotes podem misturar fatos mesmo com IDs válidos. O modelo efetivo fica no
+cache e o log informa motivo de término, tokens e cobertura.
+
+### Modo pago anterior (somente com `GNEWSBR_SUMMARY_MODE=paid`)
+
+Esta variável do repositório desativa os lotes gratuitos e reativa o top 15.
 Um workflow separado, `.github/workflows/top-15-summaries.yml`, roda **3 vezes
 por dia** (08:20, 14:20 e 20:20 no horário de Brasília; cron UTC:
 `20 11,17,23 * * *`) ou manualmente. Ele consulta os **15 primeiros IDs do
@@ -84,8 +106,7 @@ A aba **Edição** permanece como acesso secundário às sínteses históricas.
 
 **Configuração:** `OPENROUTER_API_KEY` como secret de GitHub Actions;
 opcionalmente `OPENROUTER_MODEL` como variável (padrão
-`z-ai/glm-5.3-flash`). O workflow dedicado pode ser pausado com a variável
-`ENABLE_GNEWSBR_SYNTHESIS=false`. A chave nunca chega ao cliente React.
+`z-ai/glm-5.3-flash`). A chave nunca chega ao cliente React.
 
 **Custos:** reserva conservadora de US$ 0,01 por tentativa, com máximo de
 US$ 0,25/dia e US$ 5/mês, no ledger de

@@ -84,9 +84,16 @@ jobs:
         if: (github.event_name != 'push' && inputs.republish_only != true) || steps.integrity.outputs.missing == 'true'
         run: npm run collect
 
-      - name: Reapply cached top-15 summaries (no paid calls)
+      - name: Restore all cached briefs and fill gaps on scheduled collections
         id: hydrate
-        run: python3 scripts/summarize_home.py --max-new 0
+        env:
+          OPENROUTER_API_KEY: ${{ github.event_name == 'schedule' && vars.ENABLE_GNEWSBR_SYNTHESIS != 'false' && (vars.GNEWSBR_SUMMARY_MODE || 'free') == 'free' && secrets.OPENROUTER_API_KEY || '' }}
+        run: |
+          if [ -n "$OPENROUTER_API_KEY" ]; then
+            python3 scripts/summarize_home.py --free --max-new 100
+          else
+            python3 scripts/summarize_home.py --max-new 0
+          fi
 
       - name: Commit refreshed data and linked detail files
         if: steps.refresh.outcome == 'success' || steps.hydrate.outcome == 'success'
