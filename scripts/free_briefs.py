@@ -20,6 +20,7 @@ def call_budget(headers: dict) -> int:
     response.raise_for_status()
     quota = response.json()["data"]["free_model_daily_requests"]
     remaining = int(quota["remaining"])
+    print(f"Free quota: daily_limit={quota.get('limit')} remaining={remaining}")
     hours = 24 - datetime.now(timezone.utc).hour
     return min(MAX_CALLS, max(0, math.ceil(remaining / hours)))
 
@@ -48,7 +49,9 @@ def payload(batch: dict) -> dict:
             "name": "Briefs", "strict": True, "schema": schema,
         }},
         "provider": {"require_parameters": True},
-        "max_tokens": 2048,
+        # Reasoning can otherwise consume the entire output budget before JSON starts.
+        "reasoning": {"enabled": False},
+        "max_tokens": 4096,
     }
 
 
@@ -87,8 +90,10 @@ def generate(key: str, pending: dict) -> dict[str, tuple[str, str]]:
             choice = result["choices"][0]
             model = result.get("model") or "openrouter/free"
             finish = choice.get("finish_reason")
-            tokens = (result.get("usage") or {}).get("completion_tokens")
-            print(f"Free briefs: model={model} finish={finish} tokens={tokens}")
+            usage = result.get("usage") or {}
+            reasoning = (usage.get("completion_tokens_details") or {}).get("reasoning_tokens")
+            print(f"Free briefs: model={model} finish={finish} "
+                  f"tokens={usage.get('completion_tokens')} reasoning_tokens={reasoning}")
             if finish != "stop":
                 continue
             summaries = json.loads(choice["message"]["content"])
