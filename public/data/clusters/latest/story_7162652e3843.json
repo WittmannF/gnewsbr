@@ -20,10 +20,10 @@
   },
   "title": "Terremoto atinge área próxima à região de Hokkaido",
   "summary": "Com magnitude 7,2, o terremoto no Japão atingiu a costa leste nesta sexta-feira, provocando alerta de tsunami e tremores sentidos em todo o...",
-  "topic": "Terremoto · Magnitude",
+  "topic": "Magnitude · Terremoto",
   "topicKeywords": [
-    "terremoto",
     "magnitude",
+    "terremoto",
     "japão",
     "atinge",
     "costa",
@@ -31,7 +31,7 @@
   ],
   "imageUrl": "https://s2-g1.glbimg.com/_646qCgLXbdGHA8erbgX-FGtbjE=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/e/8A8d6NQmGf2W9eZ7C2ig/novo-projeto-4-.jpg",
   "publishedAt": "2026-12-18T13:10:57+00:00",
-  "updatedAt": "2026-12-19T20:32:11.161849+00:00",
+  "updatedAt": "2026-12-19T21:26:39.101886+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -190,20 +190,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_2c5b90dfbb58",
-      "title": "Agência de Meteorologia do Japão pede atenção por uma semana após forte terremoto em Hokkaido",
-      "description": "O aviso preventivo permanece por uma semana e não significa que outro grande terremoto ocorrerá necessariamente.",
-      "url": "https://portalmie.com/atualidade/2026/12/japao-pede-atencao-por-uma-semana-apos-forte-terremoto-em-hokkaido/",
-      "source": "Portal Mie",
-      "sourceCanonical": "Portal Mie",
-      "sourceDomain": "portalmie.com",
-      "publishedAt": "2026-12-19T13:05:29+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_4669d3d0f7da",
       "title": "Terremoto de magnitude 7,2 atinge a costa Japão",
       "description": "Epicentro foi em Hokkaido, região japonesa próxima à fronteira com a Rússia. Risco de tsunami foi descartado.",
@@ -216,6 +202,20 @@
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_d2f2f79c989f",
+      "title": "Japão emite aviso de possível grande terremoto de magnitude 8,0 após forte tremor em Hokkaido",
+      "description": "Japão emite aviso de possível grande terremoto de magnitude 8,0 após forte tremor em Hokkaido. Orientação vale por uma semana para 182...",
+      "url": "https://alternativa.co.jp/noticias/japao/203472/japao-emite-aviso-de-possivel-grande-terremoto-de-ate-80-apos-forte-tremor-em-hokkaido/",
+      "source": "Alternativa Online",
+      "sourceCanonical": "Alternativa Online",
+      "sourceDomain": "alternativa.co.jp",
+      "publishedAt": "2026-12-18T16:16:35+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_c8d63061def7",
@@ -302,43 +302,44 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_dc7d394447e1",
-      "title": "Alerta de tsunami é suspenso após terremoto de magnitude 7,1 perto de Hokkaido, no Japão",
-      "description": "‌Um terremoto de magnitude 7,1 atingiu a região de Hokkaido, no Japão, ⁠nesta sexta-feira, informou ‌o Serviço Geológico dos ‌Estados Unidos...",
-      "url": "https://www.terra.com.br/noticias/mundo/alerta-de-tsunami-e-suspenso-apos-terremoto-de-magnitude-71-perto-de-hokkaido-no-japao,b3a1fb929d49f79abf4797cdb857928busmahcts.html",
-      "source": "Terra",
-      "sourceCanonical": "Terra",
-      "sourceDomain": "terra.com.br",
-      "publishedAt": "2026-12-18T14:44:00+00:00",
+      "id": "article_5ad309cf2e3b",
+      "title": "Terremoto de magnitude 7,1 atinge costa do Japão e alerta de tsunami é descartado",
+      "description": "Um terremoto de magnitude 7,1 atingiu a costa leste do Japão nesta sexta-feira (18), por volta das 21h54 no horário local, 9h54 em Brasília.",
+      "url": "https://www.diariodocentrodomundo.com.br/essencial/terremoto-magnitude-71-costa-japao-alerta-tsunami/",
+      "source": "Diário do Centro do Mundo",
+      "sourceCanonical": "Diário do Centro do Mundo",
+      "sourceDomain": "diariodocentrodomundo.com.br",
+      "publishedAt": "2026-12-18T19:24:28+00:00",
       "postedLabel": "ontem",
       "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
+      "spectrumScore": 2,
+      "bucket": "left"
     }
   ],
   "spectrum": {
-    "min": 4,
+    "min": 2,
     "max": 7,
-    "average": 5.11,
+    "average": 4.78,
     "knownCount": 9,
     "unknownCount": 11,
     "buckets": {
-      "left": 0,
+      "left": 1,
       "centerLeft": 1,
-      "center": 7,
+      "center": 6,
       "centerRight": 1,
       "right": 0,
       "unknown": 11
     }
   },
   "scores": {
-    "coverageDiversity": 60,
-    "spectrumBalance": 57,
-    "headlineDivergence": 79,
+    "coverageDiversity": 80,
+    "spectrumBalance": 88,
+    "headlineDivergence": 85,
     "confidence": 95
   },
   "flags": [
     "Alta cobertura",
+    "Ampla diversidade editorial",
     "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ]
