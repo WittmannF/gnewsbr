@@ -3,20 +3,26 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pTNmYzTEVoRjhrLS1BaUZpckV5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pTNmYzTEVoRjhrLS1BaUZpckV5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-5"
+    "home",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-5": 2
+      "home": 4,
+      "topstories": 4,
+      "topic-5": 3
     },
-    "firstSeenSeedPage": "topic-5",
-    "firstSeenRank": 2,
-    "bestSeedRank": 2,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
+    "bestSeedRank": 3,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Governo propõe ao STF adiar reforma tributária para março de 2027",
   "summary": "O Ministério da Fazenda acolheu pedido de associações empresariais para que seja proposto ao STF que o período de testes seja prorrogado de...",
@@ -25,14 +31,14 @@
     "reforma",
     "tributária",
     "adiamento",
-    "adiar",
     "acordo",
-    "início"
+    "adiar",
+    "stf"
   ],
   "imageUrl": "https://s2-valor.glbimg.com/ySdYiMtyaDWaHu57hu7qIi7FHHc=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/6/b/raZed8QrOZGi2UtnUswg/55684466038-e09a518544-o.jpg",
-  "publishedAt": "2026-12-19T10:01:00+00:00",
-  "updatedAt": "2026-12-20T22:27:56.088058+00:00",
-  "sourceCount": 19,
+  "publishedAt": "2026-12-17T23:15:52+00:00",
+  "updatedAt": "2026-12-20T23:18:39.178255+00:00",
+  "sourceCount": 20,
   "articleCount": 20,
   "articles": [
     {
@@ -50,6 +56,34 @@
       "bucket": "center"
     },
     {
+      "id": "article_dc9c47a1228f",
+      "title": "Governo projeta impacto fiscal de até R$ 11,3 bi com adiamento da reforma tributária",
+      "description": "Acordo entregue ao STF prevê perda de arrecadação de R$ 16,9 bi e repasse menor a fundos no 1º bimestre.",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml",
+      "source": "Folha de S.Paulo",
+      "sourceCanonical": "Folha de S.Paulo",
+      "sourceDomain": "www1.folha.uol.com.br",
+      "publishedAt": "2026-12-20T22:17:00+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://f.i.uol.com.br/fotografia/2026/11/09/17942519696af21cc13c5bb_1794251969_3x2_rt.jpg",
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
+    },
+    {
+      "id": "article_9fecd83f526c",
+      "title": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
+      "description": "Governo anunciou no sábado que aceitou adiar em dois meses o início da reforma tributária, previsto para 1º de janeiro.",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
+      "source": "G1",
+      "sourceCanonical": "G1",
+      "sourceDomain": "g1.globo.com",
+      "publishedAt": "2026-12-20T03:00:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": "https://s2-g1.glbimg.com/HSqYt52nIuyQ319oKngSFG90xI0=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/x/Gwrs1uTAAilUcSJ1JmZA/lula.jpg",
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_c536ab2ce4f5",
       "title": "Governo aceita aumentar período de testes da Reforma Tributária",
       "description": "Caso o acordo seja acolhido pelo STF, o período de testes da reforma será prorrogado em dois meses, até 1º de março de 2027.",
@@ -62,20 +96,6 @@
       "imageUrl": "https://imagens.ebc.com.br/Ca9X2xV2_Vws-2ASRWzhLXmLvQE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/12/_d6a9016.jpg?itok=Pgmo3HEP",
       "spectrumScore": 5,
       "bucket": "center"
-    },
-    {
-      "id": "article_dc9c47a1228f",
-      "title": "Governo projeta impacto fiscal de até R$ 11,3 bi com adiamento da reforma tributária",
-      "description": "Acordo entregue ao STF prevê perda de arrecadação de R$ 16,9 bi e repasse menor a fundos no 1º bimestre.",
-      "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml",
-      "source": "Folha de S.Paulo",
-      "sourceCanonical": "Folha de S.Paulo",
-      "sourceDomain": "www1.folha.uol.com.br",
-      "publishedAt": "2026-12-20T22:17:00+00:00",
-      "postedLabel": "10 minutos atrás",
-      "imageUrl": "https://f.i.uol.com.br/fotografia/2026/11/09/17942519696af21cc13c5bb_1794251969_3x2_rt.jpg",
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
     },
     {
       "id": "article_5f9f1c8a54fa",
@@ -92,20 +112,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_6ac453cbe799",
-      "title": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
-      "description": "Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes será prorrogado até 1º de março de 2027. Até que o STF aceite...",
-      "url": "https://cgibs.gov.br/mni",
-      "source": "Comitê Gestor do IBS",
-      "sourceCanonical": "Comitê Gestor do IBS",
-      "sourceDomain": "cgibs.gov.br",
-      "publishedAt": "2026-12-19T19:04:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_b2e78f3e01fb",
       "title": "Adiamento da reforma tributária: veja o que muda para as empresas",
       "description": "Governo aceitou levar ao Supremo proposta que estende os testes até 1º de março e mantém PIS, Cofins e IPI em janeiro e fevereiro.",
@@ -114,21 +120,7 @@
       "sourceCanonical": "InfoMoney",
       "sourceDomain": "infomoney.com.br",
       "publishedAt": "2026-12-20T19:17:51+00:00",
-      "postedLabel": "3 horas atrás",
-      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Reforma-tributaria.png",
-      "spectrumScore": 6,
-      "bucket": "center"
-    },
-    {
-      "id": "article_8d03c2cccde6",
-      "title": "ABBD, de bebidas destiladas, saúda proposta de adiar reforma tributária e diz que foco agora é regulamentar Imposto Seletivo",
-      "description": "A Associação Brasileira de Bebidas Destiladas (ABBD) disse acompanhar a proposta do governo de prorrogar a entrada em vigor da reforma...",
-      "url": "https://valor.globo.com/empresas/noticia/2026/12/20/abbd-de-bebidas-destiladas-sada-proposta-de-adiar-reforma-tributria-e-diz-que-foco-agora-regulamentar-imposto-seletivo.ghtml",
-      "source": "Valor Econômico",
-      "sourceCanonical": "Valor Econômico",
-      "sourceDomain": "valor.globo.com",
-      "publishedAt": "2026-12-20T19:38:14+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
@@ -162,20 +154,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_da3dc821da9f",
-      "title": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
-      "description": "Proposta de acordo entre Fazenda e empresários estende período de testes sem comprometer a arrecadação do governo.",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-vai-ajudar-a-organizar-transicao-diz-tributarista/",
-      "source": "CNN Brasil",
-      "sourceCanonical": "CNN Brasil",
-      "sourceDomain": "cnnbrasil.com.br",
-      "publishedAt": "2026-12-19T23:51:46+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_fb35a53fc40c",
       "title": "Governo pede a Toffoli homologação de acordo para adiar reforma tributária",
       "description": "O governo federal pediu ao ministro Dias Toffoli, do Supremo Tribunal Federal (STF), que homologue, por decisão monocrática, um acordo para...",
@@ -190,18 +168,18 @@
       "bucket": "centerRight"
     },
     {
-      "id": "article_90ff941f0585",
-      "title": "CFC e Fenacon reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária - ::Conselho Federal de Contabilidade::",
-      "description": "Home · Noticia em Destaque; CFC e Fenacon reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma...",
-      "url": "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/",
-      "source": "::Conselho Federal de Contabilidade:: |",
-      "sourceCanonical": "::Conselho Federal de Contabilidade:: |",
-      "sourceDomain": "cfc.org.br",
-      "publishedAt": "2026-12-19T19:56:10+00:00",
-      "postedLabel": "ontem",
+      "id": "article_da3dc821da9f",
+      "title": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
+      "description": "Proposta de acordo entre Fazenda e empresários estende período de testes sem comprometer a arrecadação do governo.",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-vai-ajudar-a-organizar-transicao-diz-tributarista/",
+      "source": "CNN Brasil",
+      "sourceCanonical": "CNN Brasil",
+      "sourceDomain": "cnnbrasil.com.br",
+      "publishedAt": "2026-12-19T23:51:46+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_37ce3e46180e",
@@ -218,46 +196,32 @@
       "bucket": "centerRight"
     },
     {
-      "id": "article_62f879ad9f32",
-      "title": "Supremo na Semana comenta validade do início da cobrança da CBS e do IBS em janeiro de 2027",
-      "description": "O último episódio de 2026 do podcast Supremo na Semana fala sobre a decisão que manteve o início da cobrança da Contribuição sobre Bens e...",
-      "url": "https://noticias.stf.jus.br/postsnoticias/168752/",
+      "id": "article_e4a131e19b41",
+      "title": "STF confirma início da cobrança de CBS e IBS em janeiro de 2027",
+      "description": "O Supremo Tribunal Federal (STF) confirmou, por maioria de votos, o início da cobrança da Contribuição sobre Bens e Serviços (CBS) e do...",
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/",
       "source": "STF",
       "sourceCanonical": "STF",
       "sourceDomain": "noticias.stf.jus.br",
-      "publishedAt": "2026-12-19T15:00:00+00:00",
-      "postedLabel": "ontem",
+      "publishedAt": "2026-12-18T21:22:00+00:00",
+      "postedLabel": "2 dias atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
     },
     {
-      "id": "article_5972483008f0",
-      "title": "Governo protocola acordo no STF para adiar início da Reforma Tributária em dois meses",
-      "description": "A pedido de entidades, a AGU solicitou que cobrança da CBS, do IBS e do Imposto Seletivo comece em 1º de março.",
-      "url": "https://noticias.r7.com/brasilia/governo-protocola-acordo-no-stf-para-adiar-inicio-da-reforma-tributaria-em-dois-meses-20122026/",
-      "source": "R7",
-      "sourceCanonical": "R7",
-      "sourceDomain": "noticias.r7.com",
-      "publishedAt": "2026-12-20T20:50:59+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
-    },
-    {
-      "id": "article_939c280571d3",
-      "title": "STF mantém início da reforma tributária para janeiro de 2027",
-      "description": "Ministros do STF acompanharam a decisão de Dias Toffoli de manutenção do cronograma da reforma tributária, com início em 1º de janeiro.",
-      "url": "https://www.metropoles.com/brasil/stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de-2027",
-      "source": "Metrópoles",
-      "sourceCanonical": "Metrópoles",
-      "sourceDomain": "metropoles.com",
-      "publishedAt": "2026-12-19T10:01:00+00:00",
+      "id": "article_6ac453cbe799",
+      "title": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
+      "description": "Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes será prorrogado até 1º de março de 2027. Até que o STF aceite...",
+      "url": "https://cgibs.gov.br/mni",
+      "source": "Comitê Gestor do IBS",
+      "sourceCanonical": "Comitê Gestor do IBS",
+      "sourceDomain": "cgibs.gov.br",
+      "publishedAt": "2026-12-19T19:04:00+00:00",
       "postedLabel": "ontem",
       "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_0f87b4988c70",
@@ -274,18 +238,32 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_29c232e89cc8",
-      "title": "Governo propõe adiar cobrança da reforma tributária para março",
-      "description": "Acordo depende de homologação do STF e visa a estender testes por 2 meses, mantendo os tributos atuais até fevereiro. Leia no Poder360.",
-      "url": "https://www.poder360.com.br/poder-economia/governo-propoe-adiar-cobranca-da-reforma-tributaria-para-marco/",
-      "source": "Poder360",
-      "sourceCanonical": "Poder360",
-      "sourceDomain": "poder360.com.br",
-      "publishedAt": "2026-12-19T18:54:38+00:00",
+      "id": "article_472a097fcfeb",
+      "title": "Governo pede ao STF para adiar início da reforma tributária",
+      "description": "O Ministério da Fazenda anunciou, neste sábado (19/12), que vai propor, junto com a Advocacia-Geral da União e o Comitê Gestor do Imposto...",
+      "url": "https://www.metropoles.com/brasil/governo-anuncia-acordo-para-adiar-reforma-tributaria-para-marco",
+      "source": "Metrópoles",
+      "sourceCanonical": "Metrópoles",
+      "sourceDomain": "metropoles.com",
+      "publishedAt": "2026-12-19T19:12:00+00:00",
       "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_90ff941f0585",
+      "title": "CFC e Fenacon reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária - ::Conselho Federal de Contabilidade::",
+      "description": "Home · Noticia em Destaque; CFC e Fenacon reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma...",
+      "url": "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/",
+      "source": "::Conselho Federal de Contabilidade:: |",
+      "sourceCanonical": "::Conselho Federal de Contabilidade:: |",
+      "sourceDomain": "cfc.org.br",
+      "publishedAt": "2026-12-19T19:56:10+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_f11ef1cef945",
@@ -314,21 +292,49 @@
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
+    },
+    {
+      "id": "article_d09abe78e9ce",
+      "title": "STF mantém início da reforma tributária em janeiro de 2027",
+      "description": "Flávio Dino, Cristiano Zanin, Cármen Lúcia, Alexandre de Moraes, Gilmar Mendes e Edson Fachin acompanharam o voto de Toffoli. Leia no...",
+      "url": "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-manter-cronograma-da-reforma-tributaria/",
+      "source": "Poder360",
+      "sourceCanonical": "Poder360",
+      "sourceDomain": "poder360.com.br",
+      "publishedAt": "2026-12-17T23:15:52+00:00",
+      "postedLabel": "3 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_53a5cd1ea3ec",
+      "title": "Reforma tributária: acordo adia CBS e IBS por dois meses, para 1º de março de 2027",
+      "description": "Um acordo nas ações diretas de inconstitucionalidade (ADIs) 8.053 e 8.071, que tramitam no Supremo Tribunal Federal (STF), adia em dois...",
+      "url": "https://acritica.net/economia/reforma-tributaria-acordo-adiar-cbs-ibs-1-marco-2027/",
+      "source": "A Crítica de Campo Grande",
+      "sourceCanonical": "A Crítica de Campo Grande",
+      "sourceDomain": "acritica.net",
+      "publishedAt": "2026-12-19T15:00:36+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 4,
     "max": 9,
-    "average": 6.14,
-    "knownCount": 14,
-    "unknownCount": 6,
+    "average": 6,
+    "knownCount": 13,
+    "unknownCount": 7,
     "buckets": {
       "left": 0,
       "centerLeft": 1,
       "center": 8,
-      "centerRight": 4,
+      "centerRight": 3,
       "right": 1,
-      "unknown": 6
+      "unknown": 7
     }
   },
   "scores": {
