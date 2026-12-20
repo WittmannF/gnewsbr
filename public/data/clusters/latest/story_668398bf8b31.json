@@ -3,20 +3,26 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pnMTkzSkVoRVA0a1Y1bkFCbTF5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pnMTkzSkVoRVA0a1Y1bkFCbTF5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-7"
+    "home",
+    "topic-7",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-7"
     ],
     "seedRanks": {
+      "home": 2,
+      "topstories": 2,
       "topic-7": 1
     },
-    "firstSeenSeedPage": "topic-7",
-    "firstSeenRank": 1,
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 2,
     "bestSeedRank": 1,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Analistas avaliam riscos de operação militar americana em Cuba",
   "summary": "Presidente cubano disse que não deseja confronto, mas prometeu resistir a uma eventual agressão. Tensão entre os países aumentou nos últimos...",
@@ -26,12 +32,12 @@
     "eua",
     "trump",
     "militar",
-    "operação",
-    "possível"
+    "possível",
+    "operação"
   ],
   "imageUrl": "https://s2-g1.glbimg.com/FxeDqDqd0MBG0HBX04aLwvd2LFI=/6500x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/5/fMdEmDSPGDwetbmsBQqQ/2026-03-13t090033z-1380595140-rc2d2jafqprm-rtrmadp-3-usa-cuba.jpg",
   "publishedAt": "2026-12-16T19:44:00+00:00",
-  "updatedAt": "2026-12-20T06:35:02.288058+00:00",
+  "updatedAt": "2026-12-20T07:18:00.359658+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -44,7 +50,7 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-12-20T04:06:21+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": "https://s2-g1.glbimg.com/FxeDqDqd0MBG0HBX04aLwvd2LFI=/6500x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/5/fMdEmDSPGDwetbmsBQqQ/2026-03-13t090033z-1380595140-rc2d2jafqprm-rtrmadp-3-usa-cuba.jpg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -190,20 +196,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_a00aa7e2a101",
-      "title": "CNN: EUA avaliam possível operação militar contra Cuba",
-      "description": "Autoridades militares discutiram possível intervenção na ilha; negociações diplomáticas e pressão econômica também integram estratégia.",
-      "url": "https://jornalggn.com.br/geopolitica/eua-planejam-possivel-operacao-militar-cuba/",
-      "source": "Jornal GGN",
-      "sourceCanonical": "Jornal GGN",
-      "sourceDomain": "jornalggn.com.br",
-      "publishedAt": "2026-12-18T23:09:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_01411d7edaba",
       "title": "Trump de olho em Cuba",
       "description": "Primeiro, a asfixia econômica. Depois, uma incitação velada e subjacente ao levante social. Por fim, uma operação militar para remover o...",
@@ -216,6 +208,20 @@
       "imageUrl": null,
       "spectrumScore": 4,
       "bucket": "centerLeft"
+    },
+    {
+      "id": "article_a00aa7e2a101",
+      "title": "CNN: EUA avaliam possível operação militar contra Cuba",
+      "description": "Autoridades militares discutiram possível intervenção na ilha; negociações diplomáticas e pressão econômica também integram estratégia.",
+      "url": "https://jornalggn.com.br/geopolitica/eua-planejam-possivel-operacao-militar-cuba/",
+      "source": "Jornal GGN",
+      "sourceCanonical": "Jornal GGN",
+      "sourceDomain": "jornalggn.com.br",
+      "publishedAt": "2026-12-18T23:09:00+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_2ae0ace7493a",
@@ -288,18 +294,18 @@
       "bucket": "left"
     },
     {
-      "id": "article_95065091fa8e",
-      "title": "Trump diz que regimes 'cairão' enquanto EUA planejam operação em Cuba",
-      "description": "Donald Trump falou sobre a queda de regimes enquanto os EUA planejam uma possível operação militar em Cuba, sem confirmar intervenção direta...",
-      "url": "https://www.itatiaia.com.br/mundo/trump-regimes-cairao-eua-cuba-operacao/",
-      "source": "Rádio Itatiaia",
-      "sourceCanonical": "Itatiaia",
-      "sourceDomain": "itatiaia.com.br",
-      "publishedAt": "2026-12-18T23:59:10+00:00",
-      "postedLabel": "ontem",
+      "id": "article_f9772a2d7262",
+      "title": "Futuro porta-voz de Trump defende possível intervenção militar dos EUA em Cuba",
+      "description": "O futuro porta-voz da Casa Branca, Mike Waltz, afirmou que a população cubana poderia se beneficiar de uma eventual intervenção militar dos...",
+      "url": "https://veronoticias.com/mundo/futuro-porta-voz-de-trump-defende-possivel-intervencao-militar-dos-eua-em-cuba/",
+      "source": "Vero Notícias",
+      "sourceCanonical": "Vero Notícias",
+      "sourceDomain": "veronoticias.com",
+      "publishedAt": "2026-12-19T18:00:00+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_7b2509a4802a",
@@ -319,16 +325,16 @@
   "spectrum": {
     "min": 1,
     "max": 8,
-    "average": 4.67,
-    "knownCount": 15,
-    "unknownCount": 5,
+    "average": 4.64,
+    "knownCount": 14,
+    "unknownCount": 6,
     "buckets": {
       "left": 3,
       "centerLeft": 2,
-      "center": 7,
+      "center": 6,
       "centerRight": 3,
       "right": 0,
-      "unknown": 5
+      "unknown": 6
     }
   },
   "scores": {
@@ -340,6 +346,7 @@
   "flags": [
     "Alta cobertura",
     "Ampla diversidade editorial",
+    "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ],
   "aiSummary": "Cuba promete resistir a uma eventual invasão dos Estados Unidos, enquanto Washington realiza planejamento militar para uma possível operação na ilha. Um general cubano afirmou que o país está mobilizando reservistas e revisando planos de defesa.",
