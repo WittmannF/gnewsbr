@@ -95,6 +95,23 @@ jobs:
             python3 scripts/summarize_home.py --max-new 0
           fi
 
+      - name: Restore source-linked details
+        continue-on-error: true
+        run: python3 scripts/cluster_details.py
+
+      - name: Install optional article extractor
+        id: extractor
+        if: github.event_name == 'schedule' && vars.ENABLE_GNEWSBR_DETAILS != 'false' && vars.ENABLE_GNEWSBR_SYNTHESIS != 'false' && (vars.GNEWSBR_SUMMARY_MODE || 'free') == 'free'
+        continue-on-error: true
+        run: timeout 60s python3 -m pip install trafilatura==2.4.0
+
+      - name: Add free source-linked details to the top 15
+        if: steps.extractor.outcome == 'success'
+        continue-on-error: true
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: timeout -k 10s 240s python3 -u scripts/cluster_details.py --generate
+
       - name: Commit refreshed data and linked detail files
         if: steps.refresh.outcome == 'success' || steps.hydrate.outcome == 'success'
         run: |
@@ -102,6 +119,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A public/data/latest.json public/data/clusters/latest/ public/data/archive/ public/data/source-spectrum.json
           git add -A public/data/enrichment/briefs/ 2>/dev/null || true
+          if [ -d data/enrichment/details ]; then
+            git add -- 'data/enrichment/details/*.json'
+          fi
           git add -A data/enrichment/cost-ledger/ 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "No data changes to commit."
