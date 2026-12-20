@@ -318,6 +318,9 @@ function ClusterDetail({ cluster, fallback, loading, error, onRetry, onBack, syn
 
   const brief = cluster.aiSummary || fallback?.aiSummary
   const briefSources = cluster.aiSources?.length ? cluster.aiSources : (fallback?.aiSources ?? [])
+  const details = (cluster.aiDetails ?? []).filter((item) =>
+    /^https?:\/\//i.test(item.url) && cluster.articles.some((a) => a.url === item.url && a.source === item.source)
+  )
   const byBucket = bucketOrder.map((bucket) => ({ bucket, articles: cluster.articles.filter((a) => a.bucket === bucket) })).filter((g) => g.articles.length)
   return (
     <main className="detail-page">
@@ -328,11 +331,24 @@ function ClusterDetail({ cluster, fallback, loading, error, onRetry, onBack, syn
           <h1>{cluster.title}</h1>
           <p>{brief ? cleanReaderText(brief) : synthesis ? cleanReaderText(synthesis.news.subtitle) : cluster.summary}</p>
           {brief ? <div className="synthesis-label"><Sparkles size={15} /> Resumo por IA · {briefSources.length} fontes</div> : synthesis ? <div className="synthesis-label"><Sparkles size={15} /> Síntese por IA · {synthesis.sourceArticles.length} fontes</div> : null}
+          {details.length >= 2 && <a className="jump-details" href="#source-details-title">Ler detalhes por fonte ↓</a>}
           <div className="flag-row large">{cluster.flags.map((flag) => <span key={flag}>{flag}</span>)}</div>
         </div>
         <img src={cluster.imageUrl || FALLBACK_CLUSTER_IMAGE} alt="" referrerPolicy="no-referrer" onError={onImageError} />
       </section>
       {brief ? <section className="synthesis-article"><h2>Fontes do resumo</h2><p>{briefSources.map((source, i) => <span key={source.url}>{i ? ' · ' : ''}<a href={source.url} target="_blank" rel="noreferrer">{source.source}</a></span>)}</p></section> : synthesis ? <SynthesisArticle synthesis={synthesis} /> : null}
+      {details.length >= 2 && (
+        <section className="synthesis-article source-details" aria-labelledby="source-details-title">
+          <h2 id="source-details-title">Em detalhes</h2>
+          <div className="synthesis-label"><Sparkles size={15} /> Destaques por IA com base no texto das matérias</div>
+          {details.map(({ url, source, text }) => (
+            <div className="source-highlight" key={url}>
+              <a href={url} target="_blank" rel="noreferrer">{source} <ExternalLink size={14} /></a>
+              <p>{text}</p>
+            </div>
+          ))}
+        </section>
+      )}
       <section className="analysis-grid">
         <div className="analysis-card wide"><h3>Distribuição editorial estimada</h3><SpectrumBar cluster={cluster} /><div className="metric-row"><ScorePill label="Média" value={cluster.spectrum.average?.toFixed(1) ?? '—'} icon={Gauge} /><ScorePill label="Amplitude" value={`${cluster.spectrum.min ?? '—'}–${cluster.spectrum.max ?? '—'}`} icon={BarChart3} /><ScorePill label="Divergência" value={`${cluster.scores.headlineDivergence}%`} icon={TrendingUp} /></div></div>
         <div className="analysis-card"><h3>Confiança do cluster</h3><div className="radial"><span>{cluster.scores.confidence}%</span></div><p>Baseado em fontes conhecidas, quantidade de artigos e completude de metadados.</p></div>

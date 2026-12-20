@@ -76,6 +76,7 @@ export type Cluster = {
 
 export type ClusterDetail = Omit<Cluster, 'detailPath'> & {
   articles: Article[]
+  aiDetails?: { text: string; source: string; url: string }[]
 }
 
 export type NewsPayload = {

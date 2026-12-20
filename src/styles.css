@@ -53,6 +53,16 @@
 /* Optional, source-grounded AI synthesis. Existing cards and detail remain unchanged without data. */
 .synthesis-label{display:inline-flex;align-items:center;gap:6px;margin:8px 0;color:#2853b6;font-size:12px;font-weight:700}
 .synthesis-article{background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(22px,4vw,40px);box-shadow:var(--shadow);margin:18px 0;max-width:100%}
+.jump-details{display:block;width:fit-content;padding:8px 0;color:#2446a7;font-size:14px;font-weight:700;text-underline-offset:3px}
+.source-details h2{scroll-margin-top:150px;margin:0;font-size:24px;letter-spacing:-.025em}
+.source-details .synthesis-label{line-height:1.5}
+.source-details svg{flex-shrink:0}
+.source-highlight{padding:18px 0;overflow-wrap:anywhere}
+.source-highlight+.source-highlight{border-top:1px solid var(--line)}
+.source-highlight:last-child{padding-bottom:0}
+.source-highlight a{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:#2446a7;text-decoration:none}
+.source-highlight a:hover{text-decoration:underline}
+.source-highlight p{max-width:78ch;line-height:1.7;margin:6px 0 0}
 .synthesis-disclaimer{display:flex;align-items:flex-start;gap:10px;background:#f1f5ff;border-radius:16px;color:#345174;font-size:13px;line-height:1.5;padding:15px}
 .synthesis-section{margin-top:26px}
 .synthesis-section h2{font-size:23px;letter-spacing:-.025em}
