@@ -1,0 +1,49 @@
+name: Check source-linked highlights
+on:
+  push:
+    branches: [validation/source-details-dec20]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/
+            /requirements.txt
+            /public/data/latest.json
+            /public/data/clusters/latest/story_774bf72784e3.json
+            /public/data/clusters/latest/story_597254417b76.json
+            /public/data/clusters/latest/story_06d20608b99d.json
+            /public/data/clusters/latest/story_dfda5344832b.json
+            /public/data/clusters/latest/story_8eae953fe51a.json
+            /public/data/clusters/latest/story_ff2a026fc7f3.json
+            /public/data/clusters/latest/story_0651460d4897.json
+            /public/data/clusters/latest/story_27714732be03.json
+            /public/data/clusters/latest/story_ac58e5854b49.json
+            /public/data/clusters/latest/story_1c864d435c32.json
+            /public/data/clusters/latest/story_aacca38f5676.json
+            /public/data/clusters/latest/story_468be600e9fe.json
+            /public/data/clusters/latest/story_16a9c60c832e.json
+            /public/data/clusters/latest/story_5161e7f94255.json
+            /public/data/clusters/latest/story_83e3c4fb3067.json
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -q -r requirements.txt trafilatura==2.4.0
+      - run: python -u scripts/cluster_details.py --generate
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      - run: |
+          git diff --exit-code -- public/data/latest.json
+          python - <<'PYTHON'
+          from pathlib import Path
+          import json
+          for path in sorted(Path('data/enrichment/details').glob('*.json')):
+              print('PREVIEW',json.dumps([path.stem,json.loads(path.read_text())['highlights']], ensure_ascii=False))
+          PYTHON
