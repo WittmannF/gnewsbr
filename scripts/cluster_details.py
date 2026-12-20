@@ -28,18 +28,33 @@ def budget(headers):
     return min(TOP, max(0, (remaining - (hours - 1) * MAX_CALLS) // hours))
 
 
-def candidates(cluster):
-    seen = set()
+def articles_for_details(cluster):
     for a in cluster["articles"]:
         try:
-            host = parse_url(a["url"]).hostname.removeprefix("www.")
+            parsed = parse_url(a["url"])
+            host = parsed.hostname.removeprefix("www.")
         except (ValueError, KeyError, TypeError):
             continue
         domain = (a.get("sourceDomain") or host).lower().removeprefix("www.")
-        if domain in seen or not a.get("source") or not a.get("title"):
+        if not a.get("source") or not a.get("title"):
             continue
-        seen.add(domain)
-        yield dict(url=a["url"], title=a["title"], source=a["source"], domain=domain)
+        if re.search(
+            r"/(?:opinioes|opiniao|opinion|editorial|editoriais|colunas?|blogs?)(?:[-/]|$)",
+            parsed.path,
+            re.IGNORECASE,
+        ):
+            continue
+        if re.match(r"^(?:opinião|editorial|coluna|análise)\s*[:|–-]", a["title"], re.IGNORECASE):
+            continue
+        yield {"url": a["url"], "title": a["title"], "source": a["source"], "domain": domain}
+
+
+def candidates(articles):
+    seen = set()
+    for a in articles:
+        if a["domain"] not in seen:
+            seen.add(a["domain"])
+            yield a
 
 
 def select(articles, fetched):
@@ -182,8 +197,7 @@ def restore(root):
         cluster = read_json(path)
         if cluster.get("id") != cid:
             continue
-        articles = list(candidates(cluster))
-        by_url = {a["url"]: a for a in articles}
+        by_url = {a["url"]: a for a in articles_for_details(cluster)}
         cached = read_json(cache).get("highlights", [])
         valid = [
             h for h in cached if h.get("url") in by_url and by_url[h["url"]]["source"] == h.get("source")
@@ -196,6 +210,7 @@ def restore(root):
         else:
             if cluster.pop("aiDetails", None) is not None:
                 write_json(path, cluster)
+            articles = list(candidates(by_url.values()))
             if rank <= TOP and cluster.get("aiSummary") and len(articles) >= 2:
                 pending.append((path, cache, cluster, articles[:8]))
     print(f"Details restored={hits} eligible={len(pending)}", flush=True)

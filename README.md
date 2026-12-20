@@ -84,7 +84,8 @@ O resumo curto continua usando títulos e descrições. Ao abrir um cluster, o l
 ver de dois a três destaques adicionais, cada um com o link da matéria original.
 A etapa opcional roda depois dos resumos gratuitos, nos clusters com
 posição de 1 a 15. Ela consulta até oito domínios distintos por cluster sem detalhes,
-respeita robots.txt, descarta restrições de acesso detectadas e extrai o corpo da matéria
+respeita robots.txt, descarta restrições de acesso detectadas, filtra seções identificadas
+como opinião, blogs ou colunas e extrai o corpo da matéria
 com Trafilatura. Páginas cortadas, desatualizadas ou com ruído ainda podem passar.
 Só entram textos de 120 a 5.000 palavras, até cinco por pedido e 12.000 palavras no total.
 O texto extraído é enviado ao OpenRouter e não é gravado no repositório.

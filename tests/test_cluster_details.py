@@ -59,7 +59,16 @@ class DetailsTests(unittest.TestCase):
                 dict(ARTICLES[1], url="javascript:alert(1)"),
             ]
         }
-        self.assertEqual(2, len(list(details.candidates(cluster))))
+        self.assertEqual(2, len(list(details.candidates(details.articles_for_details(cluster)))))
+
+    def test_skip_opinion_sections(self):
+        for url in [
+            "https://jornal.com/opiniao/story",
+            "https://jornal.com/blogs/autor/post",
+            "https://jornal.com/editoriais/foo",
+        ]:
+            articles = [dict(ARTICLES[0], url=url), ARTICLES[1]]
+            self.assertEqual(1, len(list(details.articles_for_details({"articles": articles}))))
 
     def test_restore_and_generate_only_first_fifteen(self):
         index = self.index.read_bytes()
@@ -84,7 +93,8 @@ class DetailsTests(unittest.TestCase):
         self.assertEqual(self.index.read_bytes(), index)
         self.assertEqual(details.read_json(self.path)["aiSummary"], BRIEF)
         self.assertFalse(any("PRIVATE_BODY" in p.read_text() for p in self.root.rglob("*.json")))
-        details.write_json(self.path, self.cluster)
+        reordered = [dict(ARTICLES[0], url="https://jornal.com/another"), *ARTICLES]
+        details.write_json(self.path, {**self.cluster, "articles": reordered})
         details.write_json(
             self.index, {"clusters": [{"id": f"story_{i}"} for i in range(15)] + [self.entry]}
         )
