@@ -3,18 +3,21 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2kza3A3S0VoRjBDdEVnNHlWR0lpZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2kza3A3S0VoRjBDdEVnNHlWR0lpZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-5"
+    "topic-5",
+    "topic-8"
   ],
   "discovery": {
     "seedPages": [
-      "topic-5"
+      "topic-5",
+      "topic-8"
     ],
     "seedRanks": {
-      "topic-5": 50
+      "topic-5": 45,
+      "topic-8": 11
     },
     "firstSeenSeedPage": "topic-5",
-    "firstSeenRank": 50,
-    "bestSeedRank": 50,
+    "firstSeenRank": 45,
+    "bestSeedRank": 11,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -31,7 +34,7 @@
   ],
   "imageUrl": "https://s2-g1.glbimg.com/2qTUSUpWrhkLvIc-oln_uHEOZ6U=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/V/6hFQlST0iVMfWZDEN3tg/raizen-1200px-v2-1773240962.jpg",
   "publishedAt": "2026-12-16T19:20:01+00:00",
-  "updatedAt": "2026-12-20T00:44:18.792814+00:00",
+  "updatedAt": "2026-12-20T01:26:25.517528+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -204,20 +207,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_d56ba71d0bbd",
-      "title": "‘Nova Raízen’ estreia na B3: o que muda para quem tem ações, debêntures e CRAs",
-      "description": "Credores que converteram dívida em ações recebem os novos papéis nesta sexta, enquanto antigos acionistas sofrem uma diluição de 93%",
-      "url": "https://investnews.com.br/investimentos/nova-raizen-estreia-na-bolsa-o-que-muda-para-quem-tem-acoes-debentures-e-cras/",
-      "source": "InvestNews",
-      "sourceCanonical": "InvestNews",
-      "sourceDomain": "investnews.com.br",
-      "publishedAt": "2026-12-16T19:20:01+00:00",
-      "postedLabel": "3 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_8a2bf1819cba",
       "title": "Raízen terá dívidas com vencimentos até 2035; entenda como serão os pagamentos",
       "description": "KEY POINTS. A Raízen detalhou o pagamento de cerca de R$ 40 bilhões em dívidas, com vencimentos entre 2032 e 2035. A Raízen S.A. pagará o...",
@@ -227,6 +216,20 @@
       "sourceDomain": "timesbrasil.com.br",
       "publishedAt": "2026-12-19T12:00:00+00:00",
       "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_d56ba71d0bbd",
+      "title": "‘Nova Raízen’ estreia na B3: o que muda para quem tem ações, debêntures e CRAs",
+      "description": "Credores que converteram dívida em ações recebem os novos papéis nesta sexta, enquanto antigos acionistas sofrem uma diluição de 93%",
+      "url": "https://investnews.com.br/investimentos/nova-raizen-estreia-na-bolsa-o-que-muda-para-quem-tem-acoes-debentures-e-cras/",
+      "source": "InvestNews",
+      "sourceCanonical": "InvestNews",
+      "sourceDomain": "investnews.com.br",
+      "publishedAt": "2026-12-16T19:20:01+00:00",
+      "postedLabel": "3 dias atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -341,5 +344,28 @@
     "Alta cobertura",
     "Muitas fontes não classificadas",
     "Manchetes divergentes"
+  ],
+  "aiSummary": "A Raízen concluiu a maior recuperação extrajudicial do país, reduzindo a dívida para R$ 42 bilhões após reorganizar passivos e aumentar o capital. A companhia agora se prepara para dividir o negócio em duas e iniciou a negociação de novas units e ADSs.",
+  "aiSources": [
+    {
+      "source": "Pipeline",
+      "url": "https://pipelinevalor.globo.com/negocios/noticia/raizen-conclui-maior-recuperacao-extrajudicial-do-pais.ghtml"
+    },
+    {
+      "source": "G1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml"
+    },
+    {
+      "source": "Seu Dinheiro",
+      "url": "https://www.seudinheiro.com/2026/empresas/o-pior-ja-passou-para-a-raizen-raiz55-companhia-anuncia-conclusao-da-recuperacao-extrajudicial-e-mira-nova-fase-lmrs/"
+    },
+    {
+      "source": "Money Times",
+      "url": "https://www.moneytimes.com.br/raizen-raiz55-inicia-negociacao-de-novas-units-e-adss-apos-aumento-de-capital-lmrs/"
+    },
+    {
+      "source": "AgFeed",
+      "url": "https://agfeed.com.br/negocios/os-novos-homens-fortes-das-duas-raizens-e-seus-multiplos-poderes/"
+    }
   ]
 }
