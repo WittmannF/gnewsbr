@@ -1,0 +1,48 @@
+name: Measure news depth on 20 clusters
+on:
+  push:
+    branches: [experiment/article-depth-20]
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/benchmark_article_depth.py
+            /public/data/latest.json
+            /public/data/clusters/latest/story_bdb0af6a1a5a.json
+            /public/data/clusters/latest/story_9a9af0f4f9dd.json
+            /public/data/clusters/latest/story_d80093a908e4.json
+            /public/data/clusters/latest/story_1efd927667be.json
+            /public/data/clusters/latest/story_ff2a026fc7f3.json
+            /public/data/clusters/latest/story_d4e61db10efa.json
+            /public/data/clusters/latest/story_9a987d70178c.json
+            /public/data/clusters/latest/story_5161e7f94255.json
+            /public/data/clusters/latest/story_f5e376f10c06.json
+            /public/data/clusters/latest/story_8d0062e3e0e7.json
+            /public/data/clusters/latest/story_569c20151807.json
+            /public/data/clusters/latest/story_fe93eb399ad7.json
+            /public/data/clusters/latest/story_4dee203ce986.json
+            /public/data/clusters/latest/story_14fd5adad0cc.json
+            /public/data/clusters/latest/story_3eb5d53dd8d2.json
+            /public/data/clusters/latest/story_7c4e437fbffb.json
+            /public/data/clusters/latest/story_b315b6e0d458.json
+            /public/data/clusters/latest/story_eca45ea9b8da.json
+            /public/data/clusters/latest/story_e2ec3b98fa28.json
+            /public/data/clusters/latest/story_0fda0ba2c0b3.json
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install -q requests trafilatura==2.4.0
+      - name: Measure public page extraction
+        run: python -u scripts/benchmark_article_depth.py crawl
+      - name: Compare matched inputs via free models only
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python -u scripts/benchmark_article_depth.py infer
