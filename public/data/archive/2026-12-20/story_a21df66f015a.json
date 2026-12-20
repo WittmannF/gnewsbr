@@ -10,11 +10,11 @@
       "topic-5"
     ],
     "seedRanks": {
-      "topic-5": 9
+      "topic-5": 13
     },
     "firstSeenSeedPage": "topic-5",
-    "firstSeenRank": 9,
-    "bestSeedRank": 9,
+    "firstSeenRank": 13,
+    "bestSeedRank": 13,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -25,13 +25,13 @@
     "escala",
     "fim",
     "5×2",
-    "trabalho",
     "5x2",
+    "trabalho",
     "jornada"
   ],
   "imageUrl": "https://static.poder360.com.br/uploads/2026/12/restaurante-AB-1200x675.jpg",
   "publishedAt": "2026-12-15T19:17:57+00:00",
-  "updatedAt": "2026-12-20T04:26:31.040160+00:00",
+  "updatedAt": "2026-12-20T05:25:02.300140+00:00",
   "sourceCount": 19,
   "articleCount": 20,
   "articles": [
@@ -204,6 +204,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_37a3c07a0d7b",
+      "title": "Escala 5x2: veja o que muda nas férias, horas extras e jornadas especiais",
+      "description": "Com mudança na jornada, trabalhador deve se atentar à data de início das férias e ao limite de 8 horas diárias.",
+      "url": "https://noticias.r7.com/brasilia/escala-5x2-veja-o-que-muda-nas-ferias-horas-extras-e-jornadas-especiais-18122026/",
+      "source": "R7",
+      "sourceCanonical": "R7",
+      "sourceDomain": "noticias.r7.com",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
       "id": "article_e8f87f0a5e77",
       "title": "Calculadora gratuita da Doméstica Legal simula custos da nova jornada 5×2",
       "description": "A redução da jornada de trabalho e a adoção da escala 5×2 no emprego doméstico exigirão mudanças na organização do trabalho e no...",
@@ -274,34 +288,6 @@
       "bucket": "left"
     },
     {
-      "id": "article_4ea0c3e97fce",
-      "title": "Jornada de trabalho com escala 5x2 e limite de 40 horas semanais tem início",
-      "description": "Mudança reduz a jornada máxima semanal e garante dois dias de descanso aos trabalhadores com carteira assinada, com implementação gradual.",
-      "url": "https://www.almg.gov.br/comunicacao/tv-assembleia/videos/video?id=2699060",
-      "source": "Portal da Assembleia Legislativa de Minas Gerais",
-      "sourceCanonical": "Portal da Assembleia Legislativa de Minas Gerais",
-      "sourceDomain": "almg.gov.br",
-      "publishedAt": "2026-12-16T21:09:00+00:00",
-      "postedLabel": "3 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_7a6a8325ec37",
-      "title": "Marinho fala em punir empresas que descumprirem 5×2: ‘É mais barato fazer o certo’",
-      "description": "O ministro do Trabalho e Emprego, Luiz Marinho, afirmou, nesta quarta-feira, 16, que a Pasta vai monitorar e mediar categorias que tenham...",
-      "url": "https://jovempan.com.br/politica/marinho-fala-em-punir-empresas-que-descumprirem-5x2-e-mais-barato-fazer-o-certo/",
-      "source": "Jovem Pan",
-      "sourceCanonical": "Jovem Pan",
-      "sourceDomain": "jovempan.com.br",
-      "publishedAt": "2026-12-16T16:49:33+00:00",
-      "postedLabel": "3 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": 9,
-      "bucket": "right"
-    },
-    {
       "id": "article_a9a9617779a7",
       "title": "Escala 5x2 já era realidade em muitos setores antes mesmo da nova lei",
       "description": "Mesmo antes de a legislação entrar em vigor, a escala 5x2 já era realidade para muita gente. Enquanto parte do setor empresarial ainda...",
@@ -314,27 +300,41 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_4ea0c3e97fce",
+      "title": "Jornada de trabalho com escala 5x2 e limite de 40 horas semanais tem início",
+      "description": "Mudança reduz a jornada máxima semanal e garante dois dias de descanso aos trabalhadores com carteira assinada, com implementação gradual.",
+      "url": "https://www.almg.gov.br/comunicacao/tv-assembleia/videos/video?id=2699060",
+      "source": "Portal da Assembleia Legislativa de Minas Gerais",
+      "sourceCanonical": "Portal da Assembleia Legislativa de Minas Gerais",
+      "sourceDomain": "almg.gov.br",
+      "publishedAt": "2026-12-16T21:09:00+00:00",
+      "postedLabel": "3 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 2,
-    "max": 9,
-    "average": 6.09,
+    "max": 8,
+    "average": 5.91,
     "knownCount": 11,
     "unknownCount": 9,
     "buckets": {
       "left": 1,
       "centerLeft": 1,
       "center": 4,
-      "centerRight": 4,
-      "right": 1,
+      "centerRight": 5,
+      "right": 0,
       "unknown": 9
     }
   },
   "scores": {
-    "coverageDiversity": 100,
-    "spectrumBalance": 100,
-    "headlineDivergence": 91,
+    "coverageDiversity": 80,
+    "spectrumBalance": 99,
+    "headlineDivergence": 88,
     "confidence": 95
   },
   "flags": [
