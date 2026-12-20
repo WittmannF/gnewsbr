@@ -1,12 +1,12 @@
 """Read public articles into memory, grouped and paced by host."""
 
 import collections
-import concurrent.futures as futures
 import ipaddress
 import re
 import socket
 import time
-from urllib.parse import urlsplit, urljoin
+from concurrent import futures
+from urllib.parse import urljoin, urlsplit
 from urllib.robotparser import RobotFileParser
 
 import urllib3
@@ -88,11 +88,11 @@ def norm(s):
 
 
 def extract(raw, title):
-    from lxml import html
     import trafilatura
+    from lxml import html
 
     tree = html.fromstring(raw)
-    if re.search(rb'["\']isAccessibleForFree["\']\s*:\s*["\']?false', raw, re.I):
+    if re.search(rb'["\']isAccessibleForFree["\']\s*:\s*["\']?false', raw, re.IGNORECASE):
         return "restricted", ""
     text = (
         trafilatura.extract(
@@ -107,14 +107,14 @@ def extract(raw, title):
         and not re.search(
             r"^(publicidade|leia (também|mais)|assine |siga (o|a) |compartilhe|receba |clique aqui|veja (ainda|também)|inscreva-se)",
             l,
-            re.I,
+            re.IGNORECASE,
         )
     ]
     text = "\n".join(lines)
     if re.search(
         r"exclusiv[oa] para assinantes|assine para (ler|continuar)|faça login para continuar|acesso exclusivo aos assinantes",
         text,
-        re.I,
+        re.IGNORECASE,
     ):
         return "restricted", ""
     if len(text.split()) < 120:
@@ -146,11 +146,10 @@ def host_group(items):
                     break
                 origin = f"{p.scheme}://{p.netloc}"
                 if origin not in rules:
-                    rules[origin] = False
                     try:
                         rules[origin] = robots(origin)
                     except Exception:
-                        pass
+                        rules[origin] = False
                 rp = rules[origin]
                 if rp is False or (rp and not rp.can_fetch(BOT, url)):
                     status = "robots_unavailable" if rp is False else "robots_disallow"

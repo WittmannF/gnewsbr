@@ -1,16 +1,14 @@
 """Optional source-linked details, separate from the homepage summary."""
 
 import argparse
-from collections import Counter
-from datetime import datetime, timezone
 import json
 import os
-from pathlib import Path
 import re
 import time
+from collections import Counter
+from datetime import datetime, timezone
 
 import requests
-
 from free_briefs import API, MAX_CALLS
 from public_articles import crawl, norm, parse_url
 from summarize_home import ROOT, read_json, write_json
@@ -82,7 +80,10 @@ def payload(brief, selected):
         "Para cada fonte F1, F2 etc. escolha um detalhe NOVO, concreto e diferente dos demais "
         "sobre o assunto central. Informe em ref o número do parágrafo daquela fonte "
         "que contém o fato completo. Em text escreva uma ou duas frases independentes e neutras, "
-        "com sujeito explícito, entre 20 e 45 palavras. Parafraseie mantendo ao menos três "
+        "com sujeito explícito, entre 20 e 35 palavras. Use a ordem direta e palavras próprias, "
+        "sem copiar frases da matéria. Escolha fatos pontuais, evitando cronologias, "
+        "publicidade, notas de tradução ou edição, adjetivos opinativos e referências vagas. "
+        "Não acrescente relações de causa ou sequência temporal. Conserve ao menos três "
         "termos específicos do parágrafo, números e datas na grafia original, autoria das declarações "
         "e incertezas. Evite citações, transcrições, links, referências no texto, nomes dos veículos, "
         "previsões superadas, opiniões e informações contraditórias. Não combine parágrafos. "
@@ -116,6 +117,24 @@ def numbers(text):
     return set(re.findall(r"\d+(?:[.,:/-]\d+)*%?", text))
 
 
+def unsuitable(text, span):
+    # Prefer a single, standalone fact. Reject timelines (easy to invert),
+    # editorial boilerplate, orphaned references and long verbatim passages.
+    if len(set(re.findall(r"\b(?:19|20)\d{2}\b", text))) > 1:
+        return True
+    if re.search(
+        r"^(?:um[a]? del[ae]s|ele[s]?|ela[s]?|isso|o autor|entre os dois|os dois)\b"
+        r"|\b(?:tradu[zç]\w* (?:por|com)|redação|newsletter|assine|leia também|entre os 2|"
+        r"publicidade|conteúdo patrocinado|clique aqui|siga nosso|opinião do autor)\b",
+        text,
+        re.IGNORECASE,
+    ):
+        return True
+    words = norm(text).split()
+    source = norm(span)
+    return len(words) < 12 or any(" ".join(words[i : i + 16]) in source for i in range(len(words) - 15))
+
+
 def validate(output, selected, brief):
     highlights = []
     previous = [terms(brief)]
@@ -132,14 +151,14 @@ def validate(output, selected, brief):
         if (
             not 55 <= len(text) <= 450
             or not text.endswith((".", "!", "?"))
-            or re.search(r"https?://|www\.|[<>\[\]{}*#]|\bF\d+\b|\.\.\.|[\r\n]", text, re.I)
+            or re.search(r"https?://|www\.|[<>\[\]{}*#]|\bF\d+\b|\.\.\.|[\r\n]", text, re.IGNORECASE)
         ):
             continue
         span = lines[n - 1]
         words = terms(text)
-        if len(words & terms(span)) < 3 or not numbers(text) <= numbers(span):
+        if len(words & terms(span)) < 3 or not numbers(text) <= numbers(span) or unsuitable(text, span):
             continue
-        if any(len(words & other) >= 0.75 * len(words) for other in previous):
+        if any(len(words & other) >= 0.7 * len(words) for other in previous):
             continue
         previous.append(words)
         highlights.append({"text": text, "source": article["source"], "url": article["url"]})
