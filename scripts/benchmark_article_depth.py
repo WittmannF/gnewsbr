@@ -135,6 +135,9 @@ def host_group(items):
         a.update(status=status, text=body, words=len(body.split()), secs=round(time.monotonic()-start, 2))
 
 
+    return items
+
+
 def crawl():
     data = json.loads((ROOT / "latest.json").read_text())
     stories = []
@@ -153,8 +156,12 @@ def crawl():
             groups[urlsplit(a["url"]).hostname].append(a)
         stories.append(dict(rank=rank, articles=articles))
     start = time.monotonic()
-    with futures.ThreadPoolExecutor(12) as pool:
-        list(pool.map(host_group, sorted(groups.values(), key=len, reverse=True)))
+    # Keep the native HTML parser isolated per worker.
+    queue = sorted(groups.values(), key=len, reverse=True)
+    with futures.ProcessPoolExecutor(6) as pool:
+        for original, fetched in zip(queue, pool.map(host_group, queue)):
+            for article, result in zip(original, fetched):
+                article.update(result)
     elapsed = round(time.monotonic()-start, 2)
     for story in stories:
         viable = [a for a in story["articles"] if a["status"] == "usable"]
