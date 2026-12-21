@@ -10,11 +10,11 @@
       "topic-7"
     ],
     "seedRanks": {
-      "topic-7": 53
+      "topic-7": 57
     },
     "firstSeenSeedPage": "topic-7",
-    "firstSeenRank": 53,
-    "bestSeedRank": 53,
+    "firstSeenRank": 57,
+    "bestSeedRank": 57,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -31,7 +31,7 @@
   ],
   "imageUrl": "https://www.estadao.com.br/resizer/v2/F6LK7QVNWVEZ7DITE5ONORNJ3Q.jpg?quality=80&auth=9d67a98ac45615249a2c9722bab91c97545aae32f767f2443500093d1f72d42f&width=1200&height=630&smart=true",
   "publishedAt": "2026-12-12T08:00:00+00:00",
-  "updatedAt": "2026-12-21T20:34:40.228949+00:00",
+  "updatedAt": "2026-12-21T21:34:32.442573+00:00",
   "sourceCount": 18,
   "articleCount": 20,
   "articles": [
@@ -44,7 +44,7 @@
       "sourceCanonical": "Estadão",
       "sourceDomain": "estadao.com.br",
       "publishedAt": "2026-12-20T21:14:37+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": "https://www.estadao.com.br/resizer/v2/F6LK7QVNWVEZ7DITE5ONORNJ3Q.jpg?quality=80&auth=9d67a98ac45615249a2c9722bab91c97545aae32f767f2443500093d1f72d42f&width=1200&height=630&smart=true",
       "spectrumScore": 7,
       "bucket": "centerRight"
@@ -58,7 +58,7 @@
       "sourceCanonical": "Estadão",
       "sourceDomain": "estadao.com.br",
       "publishedAt": "2026-12-20T21:03:10+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": "https://www.estadao.com.br/resizer/v2/F6LK7QVNWVEZ7DITE5ONORNJ3Q.jpg?quality=80&auth=9d67a98ac45615249a2c9722bab91c97545aae32f767f2443500093d1f72d42f&width=1200&height=630&smart=true",
       "spectrumScore": 7,
       "bucket": "centerRight"
@@ -218,20 +218,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_3fd6d110796f",
-      "title": "UKAEA informou que o incidente cibernético foi contido",
-      "description": "A UKAEA confirmou o incidente cibernético e fechou serviços Microsoft por precaução. Em 12 de dezembro, informou contenção e recuperação por...",
-      "url": "https://www.neoteo.com/pt/ukaea-informou-que-o-incidente-cibernetico-foi-contido",
-      "source": "NeoTeo",
-      "sourceCanonical": "NeoTeo",
-      "sourceDomain": "neoteo.com",
-      "publishedAt": "2026-12-13T13:35:33+00:00",
-      "postedLabel": "8 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_6dfe9876b818",
       "title": "Autoridade de Energia Atômica do Reino Unido sofre ataque cibernético",
       "description": "A Autoridade de Energia Atômica do Reino Unido (UKAEA) sofreu um incidente cibernético que levou à suspensão preventiva de serviços da...",
@@ -254,7 +240,7 @@
       "sourceCanonical": "Cyber Security Brazil",
       "sourceDomain": "cybersecbrazil.com.br",
       "publishedAt": "2026-12-14T21:02:11+00:00",
-      "postedLabel": "6 dias atrás",
+      "postedLabel": "7 dias atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -314,27 +300,41 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_223e0c65e5d7",
+      "title": "Autoridade de Energia Atômica do Reino Unido sofre ataque cibernético",
+      "description": "Autoridade de Energia Atômica do Reino Unido suspendeu serviços da Microsoft após detectar violação em seus sistemas operacionais.",
+      "url": "https://www.brasil247.com/tecnologia/autoridade-de-energia-atomica-do-reino-unido-sofre-ataque-cibernetico/",
+      "source": "Brasil 247",
+      "sourceCanonical": "Brasil 247",
+      "sourceDomain": "brasil247.com",
+      "publishedAt": "2026-12-12T08:00:00+00:00",
+      "postedLabel": "9 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": 1,
+      "bucket": "left"
     }
   ],
   "spectrum": {
-    "min": 2,
+    "min": 1,
     "max": 8,
-    "average": 5.25,
-    "knownCount": 8,
-    "unknownCount": 12,
+    "average": 4.78,
+    "knownCount": 9,
+    "unknownCount": 11,
     "buckets": {
-      "left": 1,
+      "left": 2,
       "centerLeft": 2,
       "center": 2,
       "centerRight": 3,
       "right": 0,
-      "unknown": 12
+      "unknown": 11
     }
   },
   "scores": {
     "coverageDiversity": 80,
-    "spectrumBalance": 99,
-    "headlineDivergence": 88,
+    "spectrumBalance": 100,
+    "headlineDivergence": 91,
     "confidence": 95
   },
   "flags": [
