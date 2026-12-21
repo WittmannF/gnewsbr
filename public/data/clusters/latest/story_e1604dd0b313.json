@@ -12,12 +12,12 @@
       "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 18,
-      "topic-5": 20
+      "topic-3": 21,
+      "topic-5": 19
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 18,
-    "bestSeedRank": 18,
+    "firstSeenRank": 21,
+    "bestSeedRank": 19,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -34,7 +34,7 @@
   ],
   "imageUrl": "https://s2-oglobo.glbimg.com/asdtWhT9YcMK0XLkEhfY9gzAuww=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s01.video.glbimg.com/deo/vi/56/13/15351356",
   "publishedAt": "2026-12-19T21:40:17+00:00",
-  "updatedAt": "2026-12-21T06:35:00.289057+00:00",
+  "updatedAt": "2026-12-21T07:22:13.528519+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -104,7 +104,7 @@
       "sourceDomain": "sbtnews.sbt.com.br",
       "publishedAt": "2026-12-19T22:23:22+00:00",
       "postedLabel": "ontem",
-      "imageUrl": "https://sbtnews.sbt.com.br/imagens/Torre_iluminacao_Vasco_2ce977c380.jpg",
+      "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
     },
@@ -235,20 +235,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_99c16fbc3457",
-      "title": "Pancada de chuva forte no Rio derruba estrutura no estádio do Vasco",
-      "description": "Chuva forte no Rio derrubou parte de uma estrutura em São Januário e causou outros estragos após a cidade registrar 38,1ºC; saiba mais sobre...",
-      "url": "https://www.otempo.com.br/brasil/2026/12/19/pancada-de-chuva-forte-no-rio-derruba-estrutura-no-estadio-do-vasco",
-      "source": "O Tempo",
-      "sourceCanonical": "O Tempo",
-      "sourceDomain": "otempo.com.br",
-      "publishedAt": "2026-12-19T22:22:29+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_6b16c4581484",
       "title": "Temporal deixa bairros do Rio sem luz e derruba árvores",
       "description": "O Rio de Janeiro amanheceu com diversos bairros sem energia elétrica e ruas afetadas por árvores caídas após um temporal com granizo,...",
@@ -263,18 +249,32 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_4f6343feee1e",
-      "title": "Ventania danifica São Januário, e Vasco retira funcionários do estádio",
-      "description": "O Vasco enfrentou um susto estrutural em São Januário no fim da tarde deste sábado (19) devido ao mau tempo no Rio de Janeiro.",
-      "url": "https://www.terra.com.br/esportes/vasco/ventania-danifica-sao-januario-e-vasco-retira-funcionarios-do-estadio,9074a211a09c9c626e9d5eed87966571h4keii10.html",
-      "source": "Terra",
-      "sourceCanonical": "Terra",
-      "sourceDomain": "terra.com.br",
-      "publishedAt": "2026-12-20T00:07:00+00:00",
+      "id": "article_99c16fbc3457",
+      "title": "Pancada de chuva forte no Rio derruba estrutura no estádio do Vasco",
+      "description": "Chuva forte no Rio derrubou parte de uma estrutura em São Januário e causou outros estragos após a cidade registrar 38,1ºC; saiba mais sobre...",
+      "url": "https://www.otempo.com.br/brasil/2026/12/19/pancada-de-chuva-forte-no-rio-derruba-estrutura-no-estadio-do-vasco",
+      "source": "O Tempo",
+      "sourceCanonical": "O Tempo",
+      "sourceDomain": "otempo.com.br",
+      "publishedAt": "2026-12-19T22:22:29+00:00",
       "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_a91d65e28ea0",
+      "title": "Ventania danifica São Januário e Vasco retira funcionários do estádio",
+      "description": "O Vasco enfrentou um susto estrutural em São Januário no fim da tarde deste sábado (19) devido ao mau tempo no Rio de Janeiro.",
+      "url": "https://www.correiobraziliense.com.br/esportes/2026/12/7557406-ventania-danifica-sao-januario-e-vasco-retira-funcionarios-do-estadio.html",
+      "source": "Correio Braziliense",
+      "sourceCanonical": "Correio Braziliense",
+      "sourceDomain": "correiobraziliense.com.br",
+      "publishedAt": "2026-12-20T13:15:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
     },
     {
       "id": "article_70f69bb87e8f",
@@ -322,13 +322,13 @@
   "spectrum": {
     "min": 2,
     "max": 7,
-    "average": 5,
+    "average": 4.89,
     "knownCount": 9,
     "unknownCount": 11,
     "buckets": {
       "left": 1,
-      "centerLeft": 1,
-      "center": 6,
+      "centerLeft": 2,
+      "center": 5,
       "centerRight": 1,
       "right": 0,
       "unknown": 11
