@@ -3,37 +3,40 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2p4aXFUVEVoSFNET0VVNU45bnRTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2p4aXFUVEVoSFNET0VVNU45bnRTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-5"
+    "topic-5",
+    "topic-7"
   ],
   "discovery": {
     "seedPages": [
-      "topic-5"
+      "topic-5",
+      "topic-7"
     ],
     "seedRanks": {
-      "topic-5": 32
+      "topic-5": 29,
+      "topic-7": 21
     },
     "firstSeenSeedPage": "topic-5",
-    "firstSeenRank": 32,
-    "bestSeedRank": 32,
+    "firstSeenRank": 29,
+    "bestSeedRank": 21,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
   "title": "Fraudes com IA na Coreia do Sul",
   "summary": "A morte do guru dos estudos Lee Jin-woo lança luz sobre o enorme peso dos exames na definição do futuro dos jovens sul-coreanos.",
-  "topic": "Sul · Provas",
+  "topic": "Sul · Morto",
   "topicKeywords": [
     "sul",
-    "provas",
     "morto",
-    "coreia",
+    "provas",
     "estudante",
-    "guru"
+    "encontrado",
+    "fraude"
   ],
   "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
   "publishedAt": "2026-12-11T15:34:12+00:00",
-  "updatedAt": "2026-12-21T09:28:18.300329+00:00",
-  "sourceCount": 7,
-  "articleCount": 7,
+  "updatedAt": "2026-12-21T10:24:14.857908+00:00",
+  "sourceCount": 8,
+  "articleCount": 8,
   "articles": [
     {
       "id": "article_fdfe507380de",
@@ -72,7 +75,7 @@
       "sourceCanonical": "cadernomercado.com.br",
       "sourceDomain": "cadernomercado.com.br",
       "publishedAt": "2026-12-21T06:12:41+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -106,6 +109,20 @@
       "bucket": "centerRight"
     },
     {
+      "id": "article_44a58e03280b",
+      "title": "Estudante investigado por fraude com IA é encontrado morto",
+      "description": "Lee Jin-woo, estudante sul-coreano e referência em exames, foi encontrado morto durante investigação sobre suspeitas de fraude com IA.",
+      "url": "https://www.diariodocentrodomundo.com.br/essencial/estudante-sul-coreano-fraude-ia-encontrado-morto/",
+      "source": "Diário do Centro do Mundo",
+      "sourceCanonical": "Diário do Centro do Mundo",
+      "sourceDomain": "diariodocentrodomundo.com.br",
+      "publishedAt": "2026-12-21T09:39:35+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://www.diariodocentrodomundo.com.br/wp-content/uploads/2026/12/captura-de-tela-2026-12-21-063857.png",
+      "spectrumScore": 2,
+      "bucket": "left"
+    },
+    {
       "id": "article_f6ce9b1f9db6",
       "title": "Guru dos estudos que gabaritou provas e foi encontrado morto reacende polêmica de fraude no Sul-coreia",
       "description": "Lee Jin-woo, famoso por gabaritar exames de admissão universitária e jurídica na Coreia do Sul, foi encontrado morto aos 32 anos em um...",
@@ -129,19 +146,19 @@
       "sourceDomain": "opovo.com.br",
       "publishedAt": "2026-12-20T21:04:36+00:00",
       "postedLabel": "hoje",
-      "imageUrl": "https://www.opovo.com.br/_midias/jpg/2026/12/20/856x642/1_40dea2b0_fa31_11f1_b7e9_fba478f7680d-43378691.jpg",
+      "imageUrl": null,
       "spectrumScore": 4,
       "bucket": "centerLeft"
     }
   ],
   "spectrum": {
-    "min": 4,
+    "min": 2,
     "max": 7,
-    "average": 5,
-    "knownCount": 4,
+    "average": 4.4,
+    "knownCount": 5,
     "unknownCount": 3,
     "buckets": {
-      "left": 0,
+      "left": 1,
       "centerLeft": 2,
       "center": 1,
       "centerRight": 1,
@@ -150,12 +167,13 @@
     }
   },
   "scores": {
-    "coverageDiversity": 60,
-    "spectrumBalance": 57,
-    "headlineDivergence": 79,
-    "confidence": 71
+    "coverageDiversity": 80,
+    "spectrumBalance": 88,
+    "headlineDivergence": 85,
+    "confidence": 76
   },
   "flags": [
+    "Ampla diversidade editorial",
     "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ]
