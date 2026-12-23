@@ -3,23 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lZcnVYU0VoRVhad3J0aG1PV3JpZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lZcnVYU0VoRVhad3J0aG1PV3JpZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-3",
-    "topic-5"
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
+      "home": 4,
+      "topstories": 4,
       "topic-3": 4,
       "topic-5": 3
     },
-    "firstSeenSeedPage": "topic-3",
+    "firstSeenSeedPage": "home",
     "firstSeenRank": 4,
     "bestSeedRank": 3,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Samuel Pessôa e George Santoro devem fazer parte da equipe de Trabuco, dizem fontes",
   "summary": "A expectativa é que o anúncio seja feito, no máximo, até segunda-feira (28), mas há a expectativa de que possa ocorrer antes.",
@@ -27,14 +33,14 @@
   "topicKeywords": [
     "trabuco",
     "equipe",
-    "fazenda",
     "pessôa",
+    "fazenda",
     "santoro",
     "nomes"
   ],
   "imageUrl": "https://s2-valor.glbimg.com/gWp6yLf7pCs0ryLcjIG-KZpyORQ=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/o/1/Wo2kBhSOSGNQODibbrPw/foto04bra-101-pessoa-a5.jpg",
   "publishedAt": "2026-12-21T15:04:00+00:00",
-  "updatedAt": "2026-12-23T06:28:28.661533+00:00",
+  "updatedAt": "2026-12-23T07:19:41.068303+00:00",
   "sourceCount": 19,
   "articleCount": 20,
   "articles": [
@@ -81,20 +87,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_397f17962dc9",
-      "title": "Quem é Samuel Pessôa, economista convidado por Trabuco para integrar a Fazenda",
-      "description": "Pesquisador do BTG Pactual e da FGV defende mudanças nas regras do salário mínimo, nos pisos de saúde e educação e no crescimento das...",
-      "url": "https://www.infomoney.com.br/politica/quem-e-samuel-pessoa-economista-convidado-por-trabuco-para-integrar-a-fazenda/",
-      "source": "InfoMoney",
-      "sourceCanonical": "InfoMoney",
-      "sourceDomain": "infomoney.com.br",
-      "publishedAt": "2026-12-22T20:19:47+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2019/06/samuel-pessoa-e1749486775564.png",
-      "spectrumScore": 6,
-      "bucket": "center"
-    },
-    {
       "id": "article_03878fe4f83a",
       "title": "Laura Carvalho e Bráulio Borges são cotados para compor equipe de Trabuco na Fazenda",
       "description": "Os economistas Bráulio Borges e Laura Carvalho são cotados para compor a equipe de Luiz Carlos Trabuco no Ministério da Fazenda no próximo...",
@@ -104,22 +96,8 @@
       "sourceDomain": "cnnbrasil.com.br",
       "publishedAt": "2026-12-22T22:59:53+00:00",
       "postedLabel": "hoje",
-      "imageUrl": null,
+      "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM4H17C-BASEIMAGE-e1792718217417.jpg?w=800&h=451&crop=1",
       "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_82600c4fa2dd",
-      "title": "Entre o rigor fiscal e os limites políticos de Lula: quem é quem na equipe econômica que Trabuco está montando",
-      "description": "Futuro ministro da Fazenda elaborou uma lista de indicados para compor sua pasta. A relação será submetida ao presidente Lula.",
-      "url": "https://oglobo.globo.com/economia/noticia/2026/12/23/entre-o-rigor-fiscal-e-os-limites-politicos-de-lula-quem-e-quem-na-equipe-economica-que-trabuco-esta-montando.ghtml",
-      "source": "O GLOBO",
-      "sourceCanonical": "O Globo",
-      "sourceDomain": "oglobo.globo.com",
-      "publishedAt": "2026-12-23T03:00:00+00:00",
-      "postedLabel": "3 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 6,
       "bucket": "center"
     },
     {
@@ -131,6 +109,34 @@
       "sourceCanonical": "SBT",
       "sourceDomain": "sbtnews.sbt.com.br",
       "publishedAt": "2026-12-22T20:42:58+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 6,
+      "bucket": "center"
+    },
+    {
+      "id": "article_82600c4fa2dd",
+      "title": "Entre o rigor fiscal e os limites políticos de Lula: quem é quem na equipe econômica que Trabuco está montando",
+      "description": "Futuro ministro da Fazenda elaborou uma lista de indicados para compor sua pasta. A relação será submetida ao presidente Lula.",
+      "url": "https://oglobo.globo.com/economia/noticia/2026/12/23/entre-o-rigor-fiscal-e-os-limites-politicos-de-lula-quem-e-quem-na-equipe-economica-que-trabuco-esta-montando.ghtml",
+      "source": "O GLOBO",
+      "sourceCanonical": "O Globo",
+      "sourceDomain": "oglobo.globo.com",
+      "publishedAt": "2026-12-23T03:00:00+00:00",
+      "postedLabel": "4 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 6,
+      "bucket": "center"
+    },
+    {
+      "id": "article_b17ed4d4ac17",
+      "title": "Trabuco convida Samuel Pessôa para Secretaria de Política Econômica, diz jornal",
+      "description": "Economista do BTG Pactual e da FGV tem pesquisas voltadas ao controle das despesas públicas.",
+      "url": "https://www.infomoney.com.br/politica/trabuco-convida-samuel-pessoa-para-secretaria-de-politica-economica-diz-jornal/",
+      "source": "InfoMoney",
+      "sourceCanonical": "InfoMoney",
+      "sourceDomain": "infomoney.com.br",
+      "publishedAt": "2026-12-22T19:09:05+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 6,
