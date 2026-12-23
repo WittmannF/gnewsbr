@@ -3,18 +3,21 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pScXF6TEVoR2tQVkhYYXprVTNDZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pScXF6TEVoR2tQVkhYYXprVTNDZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "topic-3",
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "topic-3",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 19
+      "topic-3": 10,
+      "topic-5": 8
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 19,
-    "bestSeedRank": 19,
+    "firstSeenRank": 10,
+    "bestSeedRank": 8,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -31,7 +34,7 @@
   ],
   "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/nacional-montagem-34.jpg?w=1200&h=630&crop=1",
   "publishedAt": "2026-12-20T15:41:00+00:00",
-  "updatedAt": "2026-12-23T00:37:45.136232+00:00",
+  "updatedAt": "2026-12-23T01:21:29.946759+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -58,7 +61,7 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-12-22T19:51:13+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": "https://s2-g1.glbimg.com/OOi9YyxEPPJI-nEA8nMv4y1xzbs=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/7/VUILxxTe6V2jAPP0D84w/7163714516-a29c68f9c2-k.jpg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -72,7 +75,7 @@
       "sourceCanonical": "Folha de S.Paulo",
       "sourceDomain": "www1.folha.uol.com.br",
       "publishedAt": "2026-12-22T20:12:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": "https://f.i.uol.com.br/fotografia/2026/12/10/17969314796b1aff97c19e3_1796931479_3x2_rt.jpg",
       "spectrumScore": 4,
       "bucket": "centerLeft"
@@ -190,20 +193,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_721c0b097a84",
-      "title": "Rio tem alerta de chuva e 29 cidades sob risco de alagamentos",
-      "description": "Temporal de sábado (19.dez) registrou ventos de até 112,7 km/h; bombeiros atenderam 206 ocorrências em 24 horas. Leia no Poder360.",
-      "url": "https://www.poder360.com.br/poder-sustentavel/rio-tem-alerta-de-chuva-e-29-cidades-sob-risco-de-alagamentos/",
-      "source": "Poder360",
-      "sourceCanonical": "Poder360",
-      "sourceDomain": "poder360.com.br",
-      "publishedAt": "2026-12-20T19:09:35+00:00",
-      "postedLabel": "2 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_9cbc33f2b78e",
       "title": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas",
       "description": "O estado do Rio de Janeiro tem previsão de ocorrência de mais pancadas de chuva neste domingo (20), dia seguinte ao temporal que deixou...",
@@ -216,6 +205,34 @@
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
+    },
+    {
+      "id": "article_dc6c6a79d869",
+      "title": "Rio entra em alerta de calor extremo e deve registrar 40°C durante o Natal",
+      "description": "A cidade do Rio de Janeiro entrou no nível 4 de calor (Calor 4) às 13h30 desta terça-feira, 22, diante da previsão de temperaturas elevadas...",
+      "url": "https://exame.com/brasil/rio-entra-em-alerta-de-calor-extremo-e-deve-registrar-40c-durante-o-natal/",
+      "source": "Exame",
+      "sourceCanonical": "Exame Notícias",
+      "sourceDomain": "exame.com",
+      "publishedAt": "2026-12-22T17:20:37+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 6,
+      "bucket": "center"
+    },
+    {
+      "id": "article_721c0b097a84",
+      "title": "Rio tem alerta de chuva e 29 cidades sob risco de alagamentos",
+      "description": "Temporal de sábado (19.dez) registrou ventos de até 112,7 km/h; bombeiros atenderam 206 ocorrências em 24 horas. Leia no Poder360.",
+      "url": "https://www.poder360.com.br/poder-sustentavel/rio-tem-alerta-de-chuva-e-29-cidades-sob-risco-de-alagamentos/",
+      "source": "Poder360",
+      "sourceCanonical": "Poder360",
+      "sourceDomain": "poder360.com.br",
+      "publishedAt": "2026-12-20T19:09:35+00:00",
+      "postedLabel": "2 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_202fe5367d35",
@@ -282,7 +299,7 @@
       "sourceCanonical": "Band",
       "sourceDomain": "band.com.br",
       "publishedAt": "2026-12-22T19:45:08+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -300,35 +317,21 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_dba185c9e270",
-      "title": "Previsão do tempo no Natal do Rio: até 42°C na véspera, quinta (24/12); veja 4 dias",
-      "description": "Alerta Rio prevê céu claro, sem chuva e máxima de 42°C na quinta (24/12). Sábado (26), dia do Encontro de Natal em Copacabana,...",
-      "url": "https://abihrj.com.br/noticias/rio-previsao-do-tempo-natal-42-graus-vespera-24-dezembro-2026",
-      "source": "ABIH-RJ",
-      "sourceCanonical": "ABIH-RJ",
-      "sourceDomain": "abihrj.com.br",
-      "publishedAt": "2026-12-22T23:53:09+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 2,
     "max": 7,
-    "average": 5.25,
-    "knownCount": 12,
-    "unknownCount": 8,
+    "average": 5.31,
+    "knownCount": 13,
+    "unknownCount": 7,
     "buckets": {
       "left": 1,
       "centerLeft": 1,
-      "center": 7,
+      "center": 8,
       "centerRight": 3,
       "right": 0,
-      "unknown": 8
+      "unknown": 7
     }
   },
   "scores": {
