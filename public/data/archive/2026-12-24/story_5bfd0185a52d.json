@@ -3,20 +3,26 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lZcnVYU0VoR1E2QjhzN29felVpZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lZcnVYU0VoR1E2QjhzN29felVpZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-5"
+    "home",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-5"
     ],
     "seedRanks": {
+      "home": 3,
+      "topstories": 3,
       "topic-5": 2
     },
-    "firstSeenSeedPage": "topic-5",
-    "firstSeenRank": 2,
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 3,
     "bestSeedRank": 2,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Trabuco terá na equipe economista ligada à Open Society",
   "summary": "Laura Carvalho, formada pela UFRJ, atua desde 2022 como diretora da ONG criada por George Soros, megainvestidor criticado pela direita e por...",
@@ -31,7 +37,7 @@
   ],
   "imageUrl": "https://static.poder360.com.br/uploads/2026/12/economista-laura-carvalho-ministerio-fazenda-trabuco-1200x675.jpg",
   "publishedAt": "2026-12-22T19:49:10+00:00",
-  "updatedAt": "2026-12-24T12:30:51.115696+00:00",
+  "updatedAt": "2026-12-24T13:17:57.228718+00:00",
   "sourceCount": 18,
   "articleCount": 20,
   "articles": [
@@ -58,7 +64,7 @@
       "sourceCanonical": "O Globo",
       "sourceDomain": "oglobo.globo.com",
       "publishedAt": "2026-12-24T07:00:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": "https://s2-oglobo.glbimg.com/BwsFg4ETdzB6Z2YZ52PWkOneZSE=/2797x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/j/b/sgSKVWSvuvqvt56BdBwQ/6p3a9305.jpg",
       "spectrumScore": 6,
       "bucket": "center"
@@ -72,7 +78,7 @@
       "sourceCanonical": "CNN Brasil",
       "sourceDomain": "cnnbrasil.com.br",
       "publishedAt": "2026-12-24T07:40:02+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2023binary_LYNXMPEJ390A3-FILEDIMAGE.jpg?w=1200&h=630&crop=1",
       "spectrumScore": 5,
       "bucket": "center"
@@ -90,20 +96,6 @@
       "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2024/09/Captura-de-tela-2024-09-06-100616.png",
       "spectrumScore": 6,
       "bucket": "center"
-    },
-    {
-      "id": "article_a71705f03227",
-      "title": "O time de Trabuco: novo ministro mistura ortodoxos e heterodoxos na Fazenda",
-      "description": "Com nomes como Samuel Pessôa, Laura Carvalho e Felipe Salto no radar, desenho da equipe econômica tenta agradar ao mercado e a Lula,...",
-      "url": "https://neofeed.com.br/economia/o-time-de-trabuco-novo-ministro-mistura-ortodoxos-e-heterodoxos-na-fazenda/",
-      "source": "NeoFeed",
-      "sourceCanonical": "NeoFeed",
-      "sourceDomain": "neofeed.com.br",
-      "publishedAt": "2026-12-23T19:09:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     },
     {
       "id": "article_98f3419ace27",
@@ -146,6 +138,20 @@
       "imageUrl": null,
       "spectrumScore": 4,
       "bucket": "centerLeft"
+    },
+    {
+      "id": "article_a71705f03227",
+      "title": "O time de Trabuco: novo ministro mistura ortodoxos e heterodoxos na Fazenda",
+      "description": "Com nomes como Samuel Pessôa, Laura Carvalho e Felipe Salto no radar, desenho da equipe econômica tenta agradar ao mercado e a Lula,...",
+      "url": "https://neofeed.com.br/economia/o-time-de-trabuco-novo-ministro-mistura-ortodoxos-e-heterodoxos-na-fazenda/",
+      "source": "NeoFeed",
+      "sourceCanonical": "NeoFeed",
+      "sourceDomain": "neofeed.com.br",
+      "publishedAt": "2026-12-23T19:09:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_87c6b7f51e68",
@@ -218,6 +224,20 @@
       "bucket": "centerLeft"
     },
     {
+      "id": "article_bf98854ec6f6",
+      "title": "Fazenda confirma permanência de Mathias Alencastro na Secretaria de Assuntos Internacionais",
+      "description": "Doutor em Ciência Política pela Universidade de Oxford e especialista em relações internacionais, ele segue na equipe de Trabuco.",
+      "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/fazenda-confirma-permanencia-de-mathias-alencastro-na-secretaria-de-assuntos-internacionais-1.1775400",
+      "source": "Correio do Povo",
+      "sourceCanonical": "Correio do Povo",
+      "sourceDomain": "correiodopovo.com.br",
+      "publishedAt": "2026-12-23T21:25:27+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_d124647d7e2f",
       "title": "Quem estará na equipe do Ministério da Fazenda em 2027",
       "description": "Luiz Carlos Trabuco anuncia equipe diversa. Profissionais têm experiência na gestão pública, no mercado financeiro e na pesquisa acadêmica.",
@@ -232,15 +252,15 @@
       "bucket": "centerLeft"
     },
     {
-      "id": "article_bf98854ec6f6",
-      "title": "Fazenda confirma permanência de Mathias Alencastro na Secretaria de Assuntos Internacionais",
-      "description": "Doutor em Ciência Política pela Universidade de Oxford e especialista em relações internacionais, ele segue na equipe de Trabuco.",
-      "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/fazenda-confirma-permanencia-de-mathias-alencastro-na-secretaria-de-assuntos-internacionais-1.1775400",
-      "source": "Correio do Povo",
-      "sourceCanonical": "Correio do Povo",
-      "sourceDomain": "correiodopovo.com.br",
-      "publishedAt": "2026-12-23T21:25:27+00:00",
-      "postedLabel": "hoje",
+      "id": "article_68950c714615",
+      "title": "Trabuco escolhe equipe com visões distintas para a economia do Lula 4",
+      "description": "Equipe anunciada por Trabuco reúne economistas com visões distintas sobre ajuste fiscal, investimento público e condução da economia.",
+      "url": "https://www.metropoles.com/brasil/trabuco-escolhe-equipe-com-visoes-distintas-para-a-economia-do-lula-4",
+      "source": "Metrópoles",
+      "sourceCanonical": "Metrópoles",
+      "sourceDomain": "metropoles.com",
+      "publishedAt": "2026-12-24T07:30:00+00:00",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -258,20 +278,6 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_68950c714615",
-      "title": "Trabuco escolhe equipe com visões distintas para a economia do Lula 4",
-      "description": "Equipe anunciada por Trabuco reúne economistas com visões distintas sobre ajuste fiscal, investimento público e condução da economia.",
-      "url": "https://www.metropoles.com/brasil/trabuco-escolhe-equipe-com-visoes-distintas-para-a-economia-do-lula-4",
-      "source": "Metrópoles",
-      "sourceCanonical": "Metrópoles",
-      "sourceDomain": "metropoles.com",
-      "publishedAt": "2026-12-24T07:30:00+00:00",
-      "postedLabel": "5 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
     },
     {
       "id": "article_08bd3329535d",
