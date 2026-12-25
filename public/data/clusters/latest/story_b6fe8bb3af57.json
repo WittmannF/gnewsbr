@@ -3,38 +3,41 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pnMTkzSkVoRjhIQmJNLXI1X0NpZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pnMTkzSkVoRjhIQmJNLXI1X0NpZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-5",
-    "topic-7"
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
-      "topic-5",
-      "topic-7"
+      "home",
+      "topstories",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-5": 4,
-      "topic-7": 2
+      "home": 3,
+      "topstories": 3,
+      "topic-5": 4
     },
-    "firstSeenSeedPage": "topic-5",
-    "firstSeenRank": 4,
-    "bestSeedRank": 2,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 3,
+    "bestSeedRank": 3,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
-  "title": "Notícias sobre Cuba",
+  "title": "Notícias sobre EUA • Cuba",
   "summary": "Ao separar o caso cubano do venezuelano, presidente dos EUA admite que uma intervenção na ilha não traria ganho evidente, mas mantém a...",
   "topic": "Cuba · Militar",
   "topicKeywords": [
     "cuba",
     "militar",
-    "trump",
     "eua",
+    "trump",
     "ação",
     "não"
   ],
   "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTopNews/tagreuters.com2026binary_LYNXNPEMBC0BK-BASEIMAGE-e1797265746463.jpg?w=800&h=451&crop=1",
   "publishedAt": "2026-12-22T03:05:00+00:00",
-  "updatedAt": "2026-12-25T05:26:20.861238+00:00",
+  "updatedAt": "2026-12-25T06:25:41.008216+00:00",
   "sourceCount": 18,
   "articleCount": 20,
   "articles": [
@@ -53,17 +56,17 @@
       "bucket": "center"
     },
     {
-      "id": "article_47851803da06",
-      "title": "Trump diz que decidirá ‘nas próximas semanas’ sobre possível ação militar em Cuba",
-      "description": "Presidente americano e integrantes do alto escalão de seu governo intensificaram nas últimas semanas a retórica sobre uma eventual incursão...",
-      "url": "https://oglobo.globo.com/mundo/noticia/2026/12/24/trump-diz-que-decidira-nas-proximas-semanas-sobre-possivel-acao-militar-em-cuba.ghtml",
-      "source": "O GLOBO",
-      "sourceCanonical": "O Globo",
-      "sourceDomain": "oglobo.globo.com",
-      "publishedAt": "2026-12-24T20:15:12+00:00",
+      "id": "article_3618a1de2afb",
+      "title": "Por que as tensões entre EUA e Cuba estão crescendo agora?",
+      "description": "O presidente dos Estados Unidos, Donald Trump, tem indicado repetidas vezes a possibilidade de uma intervenção militar para derrubar o...",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/24/por-que-as-tensoes-entre-eua-e-cuba-estao-crescendo-agora.ghtml",
+      "source": "G1",
+      "sourceCanonical": "G1",
+      "sourceDomain": "g1.globo.com",
+      "publishedAt": "2026-12-24T18:51:26+00:00",
       "postedLabel": "hoje",
-      "imageUrl": "https://s2-oglobo.glbimg.com/m1Ee8FjeSZg-K7AJa7O1KR1ZhwM=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/a/X/SpEQ0ARvSinCc7DbYWhQ/afp-20261120-d87464n-v1-midres-uspoliticstrump.jpg",
-      "spectrumScore": 6,
+      "imageUrl": "https://s2-g1.glbimg.com/YlwuPxPGUuifAsCu-IrWS4ciAhg=/1280x0/filters:format(jpeg)/https://s04.video.glbimg.com/x720/992055.jpg",
+      "spectrumScore": 5,
       "bucket": "center"
     },
     {
@@ -95,6 +98,20 @@
       "bucket": "unknown"
     },
     {
+      "id": "article_949f223340bb",
+      "title": "Trump diz que ‘decidirá em algumas semanas’ sobre uma possível ação militar contra Cuba",
+      "description": "Em entrevista à NBC, o presidente dos EUA aumentou as especulações sobre uma intervenção na ilha.",
+      "url": "https://www.estadao.com.br/em-alta/internacional/trump-diz-que-decidira-em-algumas-semanas-sobre-uma-possivel-acao-militar-contra-cuba-npr/",
+      "source": "Estadão",
+      "sourceCanonical": "Estadão",
+      "sourceDomain": "estadao.com.br",
+      "publishedAt": "2026-12-24T20:04:44+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": "https://www.estadao.com.br/resizer/v2/UEUJQ5CE3BCQTDWILYCXMTBSJE.jpg?quality=80&auth=884a90a67d3557c556778baa4eaac644f0fddb193038cdb91985a8ddc9fb21eb&width=1200&height=630&smart=true",
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
       "id": "article_2f740df5198f",
       "title": "Cuba: a inteligência que o bloqueio não consegue sufocar – Oliveiros Marques",
       "description": "Cuba não precisa que o mundo compre sua briga. Precisa de nações com coragem de construir com ela um futuro.",
@@ -104,7 +121,7 @@
       "sourceDomain": "brasil247.com",
       "publishedAt": "2026-12-23T07:05:18+00:00",
       "postedLabel": "ontem",
-      "imageUrl": "https://www.brasil247.com/wp-content/uploads/2026/04/20260410120416_a84e0373781f1b81733b53eaf8ec930bd8eddef71ae41ac879d910b97acd0dc5.jpg?w=1200&quality=88&strip=all",
+      "imageUrl": null,
       "spectrumScore": 1,
       "bucket": "left"
     },
@@ -148,6 +165,20 @@
       "postedLabel": "3 dias atrás",
       "imageUrl": null,
       "spectrumScore": 6,
+      "bucket": "center"
+    },
+    {
+      "id": "article_d3f57d21e0eb",
+      "title": "Atividades de defesa seguem nos feriados para evitar surpresas, diz presidente de Cuba",
+      "description": "O presidente de Cuba, Miguel Díaz-Canel, pediu nesta quinta-feira (24) mais preparação para a defesa da ilha e disse que um ataque...",
+      "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/presidente-cubano-diz-que-ataque-a-ilha-encontraria-verdadeiro-inferno.ghtm",
+      "source": "UOL Notícias",
+      "sourceCanonical": "UOL Notícias",
+      "sourceDomain": "noticias.uol.com.br",
+      "publishedAt": "2026-12-24T23:31:16+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
       "bucket": "center"
     },
     {
@@ -235,18 +266,18 @@
       "bucket": "centerLeft"
     },
     {
-      "id": "article_949f223340bb",
-      "title": "Trump diz que ‘decidirá em algumas semanas’ sobre uma possível ação militar contra Cuba",
-      "description": "Em entrevista à NBC, o presidente dos EUA aumentou as especulações sobre uma intervenção na ilha.",
-      "url": "https://www.estadao.com.br/em-alta/internacional/trump-diz-que-decidira-em-algumas-semanas-sobre-uma-possivel-acao-militar-contra-cuba-npr/",
-      "source": "Estadão",
-      "sourceCanonical": "Estadão",
-      "sourceDomain": "estadao.com.br",
-      "publishedAt": "2026-12-24T20:04:44+00:00",
+      "id": "article_bafa88701ada",
+      "title": "Trump diz que tomará decisão sobre ação militar em Cuba nas próximas semanas",
+      "description": "Presidente americano tem redobrado pressão e levantado possibilidade sobre uma eventual incursão militar na ilha. Trump também lamentou que, ao contrário da...",
+      "url": "https://www.dw.com/pt-br/trump-diz-que-tomar%C3%A1-decis%C3%A3o-sobre-a%C3%A7%C3%A3o-em-cuba-nas-pr%C3%B3ximas-semanas/a-80293441",
+      "source": "DW.com",
+      "sourceCanonical": "DW (Brasil)",
+      "sourceDomain": "dw.com",
+      "publishedAt": "2026-12-24T21:24:21+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
     },
     {
       "id": "article_944ee29d9cbe",
@@ -263,20 +294,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_3b267e22acf5",
-      "title": "Cuba chama bloqueio dos EUA de “castigo coletivo implacável”",
-      "description": "Presidente do país, Miguel Díaz-Canel fala em “endurecimento sem precedentes do bloqueio econômico”. Leia no Poder360.",
-      "url": "https://www.poder360.com.br/poder-internacional/cuba-chama-bloqueio-dos-eua-de-castigo-coletivo-implacavel/",
-      "source": "Poder360",
-      "sourceCanonical": "Poder360",
-      "sourceDomain": "poder360.com.br",
-      "publishedAt": "2026-12-23T16:02:51+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_bc1d2e0bd9fd",
       "title": "Por que os EUA estão pressionando Cuba por uma mudança de governo?",
       "description": "Além de apertar sanções e cortar combustível, Trump fala em ação militar para forçar transição política em Cuba.",
@@ -291,29 +308,15 @@
       "bucket": "center"
     },
     {
-      "id": "article_5ca7e8e62157",
+      "id": "article_cb0c3c9143c0",
       "title": "Itamaraty repudia possibilidade de ação militar dos EUA em Cuba",
-      "description": "Na segunda, 21, a presidente do México, Claudia Sheinbaum, já havia se manifestado de forma contrária a uma intervenção militar.",
-      "url": "https://www.infomoney.com.br/mundo/itamaraty-repudia-possibilidade-de-acao-militar-dos-eua-em-cuba/",
-      "source": "InfoMoney",
-      "sourceCanonical": "InfoMoney",
-      "sourceDomain": "infomoney.com.br",
-      "publishedAt": "2026-12-24T11:22:40+00:00",
+      "description": "Ministério das Relações Exteriores do Brasil divulou nota na noite de quarta-feira (23) em que declarou seu posicionamento contrário às...",
+      "url": "https://gauchazh.clicrbs.com.br/mundo/noticia/2026/12/itamaraty-repudia-possibilidade-de-acao-militar-dos-eua-em-cuba-cmy1eyh2w014g012voykx6sww.html",
+      "source": "GZH",
+      "sourceCanonical": "GZH",
+      "sourceDomain": "gauchazh.clicrbs.com.br",
+      "publishedAt": "2026-12-24T15:32:42+00:00",
       "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
-    },
-    {
-      "id": "article_3b899620dc04",
-      "title": "Trump diz que Rubio está conversando com Cuba e descreve o país em \"situação enfraquecida\" Por Reuters",
-      "description": "PALM BEACH, Estados Unidos, 24 Dez (Reuters) - O secretário de Estado dos Estados Unidos, Marco Rubio, tem conversado com Cuba, afirmou o...",
-      "url": "https://br.investing.com/news/world-news/trump-diz-que-rubio-esta-conversando-com-cuba-e-descreve-o-pais-em-situacao-enfraquecida-2161234",
-      "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "sourceCanonical": "Investing.com Brasil",
-      "sourceDomain": "br.investing.com",
-      "publishedAt": "2026-12-24T23:41:00+00:00",
-      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -322,13 +325,13 @@
   "spectrum": {
     "min": 1,
     "max": 8,
-    "average": 4.89,
+    "average": 4.72,
     "knownCount": 18,
     "unknownCount": 2,
     "buckets": {
       "left": 3,
-      "centerLeft": 2,
-      "center": 10,
+      "centerLeft": 3,
+      "center": 9,
       "centerRight": 3,
       "right": 0,
       "unknown": 2
