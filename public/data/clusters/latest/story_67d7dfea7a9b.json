@@ -3,18 +3,21 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2p3b3NIZEVoSEhhRmhRT3AtWkd5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2p3b3NIZEVoSEhhRmhRT3AtWkd5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "topic-3",
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "topic-3",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 37
+      "topic-3": 36,
+      "topic-5": 45
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 37,
-    "bestSeedRank": 37,
+    "firstSeenRank": 36,
+    "bestSeedRank": 36,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -24,14 +27,14 @@
   "topicKeywords": [
     "oas",
     "recorre",
-    "lula",
     "milhão",
+    "lula",
     "família",
     "penhora"
   ],
   "imageUrl": "https://medias.revistaoeste.com/wp-content/uploads/2023/02/ricardo-stuckertpresidencia-da-republica-1.jpg.webp",
   "publishedAt": "2026-12-25T08:00:00+00:00",
-  "updatedAt": "2026-12-25T21:18:18.677703+00:00",
+  "updatedAt": "2026-12-25T22:20:34.048517+00:00",
   "sourceCount": 6,
   "articleCount": 6,
   "articles": [
@@ -86,24 +89,10 @@
       "sourceCanonical": "O Antagonista",
       "sourceDomain": "oantagonista.com.br",
       "publishedAt": "2026-12-25T19:27:00+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 8,
       "bucket": "centerRight"
-    },
-    {
-      "id": "article_432662f750b3",
-      "title": "Metha recorre de bloqueio pedido pela família Lula",
-      "description": "Lula representa espólio de Dona Marisa. Foto: Reprodução. A construtora Metha S.A., nova denominação da antiga OAS S.A.,...",
-      "url": "https://expresso222.com.br/expresso-mais/1-antiga-oas-tenta-barrar-penhora-de-r-15-milhao-em-favor-da-familia-de-lula/",
-      "source": "Expresso222",
-      "sourceCanonical": "Expresso222",
-      "sourceDomain": "expresso222.com.br",
-      "publishedAt": "2026-12-25T15:38:25+00:00",
-      "postedLabel": "5 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     },
     {
       "id": "article_d88d7ad4956a",
@@ -118,28 +107,42 @@
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_8a9c1f23195f",
+      "title": "Metha recorre contra bloqueio de R$ 1,5 milhão pedido pela família Lula",
+      "description": "A construtora Metha S.A., nova denominação da antiga OAS S.A., recorreu ao Tribunal de Justiça de São Paulo contra o bloqueio de R$ 1,5...",
+      "url": "https://www.diariodocentrodomundo.com.br/1-antiga-oas-tenta-barrar-penhora-de-r-15-milhao-em-favor-da-familia-de-lula/",
+      "source": "Diário do Centro do Mundo",
+      "sourceCanonical": "Diário do Centro do Mundo",
+      "sourceDomain": "diariodocentrodomundo.com.br",
+      "publishedAt": "2026-12-25T15:28:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 2,
+      "bucket": "left"
     }
   ],
   "spectrum": {
     "min": 1,
     "max": 10,
-    "average": 6,
-    "knownCount": 5,
-    "unknownCount": 1,
+    "average": 5.33,
+    "knownCount": 6,
+    "unknownCount": 0,
     "buckets": {
-      "left": 1,
+      "left": 2,
       "centerLeft": 0,
       "center": 2,
       "centerRight": 1,
       "right": 1,
-      "unknown": 1
+      "unknown": 0
     }
   },
   "scores": {
     "coverageDiversity": 80,
     "spectrumBalance": 100,
     "headlineDivergence": 97,
-    "confidence": 72
+    "confidence": 75
   },
   "flags": [
     "Ampla diversidade editorial",
