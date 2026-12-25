@@ -3,35 +3,41 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2otcE12V0VoRUp1Rmx5SlBHd1V5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2otcE12V0VoRUp1Rmx5SlBHd1V5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-5"
+    "home",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-5"
     ],
     "seedRanks": {
+      "home": 1,
+      "topstories": 1,
       "topic-5": 1
     },
-    "firstSeenSeedPage": "topic-5",
+    "firstSeenSeedPage": "home",
     "firstSeenRank": 1,
     "bestSeedRank": 1,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Em pronunciamento de Natal, Lula fala em enfrentar facções, fila de espera do SUS e 'custo de vida ainda alto'",
   "summary": "No pronunciamento de Natal, Lula destacou o combate às facções com Alckmin, o fim da escala 6x1 e novas promessas como o Pé-de-Meia para...",
-  "topic": "Lula · Bets",
+  "topic": "Lula · Pronunciamento",
   "topicKeywords": [
     "lula",
-    "bets",
     "pronunciamento",
     "natal",
-    "custo",
-    "promete"
+    "promete",
+    "bets",
+    "custo"
   ],
   "imageUrl": "https://s2-g1.glbimg.com/i5WpAkpq_2CUBJSazxO52gBDC94=/1119x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/T/t5PL1hSAKHFg3ze2e1eg/presidente-lula-faz-pronunciamento-de-natal-nesta-quinta-24-.png",
-  "publishedAt": "2026-12-23T19:30:37+00:00",
-  "updatedAt": "2026-12-25T06:32:59.878757+00:00",
+  "publishedAt": "2026-12-23T18:56:00+00:00",
+  "updatedAt": "2026-12-25T07:18:46.691229+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -128,7 +134,7 @@
       "sourceCanonical": "Poder360",
       "sourceDomain": "poder360.com.br",
       "publishedAt": "2026-12-25T00:46:16+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -232,20 +238,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_cb22433a3c31",
-      "title": "Lula fará balanço de 3º mandato e dará acenos sobre 4º em pronunciamento de Natal",
-      "description": "O presidente Luiz Inácio Lula da Silva (PT) vai fazer o tradicional pronunciamento natalino por meio da cadeia nacional de rádio e televisão...",
-      "url": "https://www.infomoney.com.br/politica/lula-fara-balanco-de-3o-mandato-e-dara-acenos-sobre-4o-em-pronunciamento-de-natal/",
-      "source": "InfoMoney",
-      "sourceCanonical": "InfoMoney",
-      "sourceDomain": "infomoney.com.br",
-      "publishedAt": "2026-12-23T19:30:37+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
-    },
-    {
       "id": "article_c48075d78260",
       "title": "Lula garante que não permitirá a volta das bets ao Brasil",
       "description": "Em pronunciamento de Natal, presidente chamou apostas de “pesadelo” e prometeu tarifa zero no transporte público aos fins de semana em 2027.",
@@ -260,18 +252,46 @@
       "bucket": "center"
     },
     {
-      "id": "article_0db814007f41",
-      "title": "Na TV, Lula admite custo de vida alto e comemora fim da 6x1 e das bets",
-      "description": "Em pronunciamento, o presidente fez balanço das principais conquistas do governo e elencou os desafios para o quarto mandato.",
-      "url": "https://www.metropoles.com/brasil/pronunciamento-natal-lula",
-      "source": "Metrópoles",
-      "sourceCanonical": "Metrópoles",
-      "sourceDomain": "metropoles.com",
-      "publishedAt": "2026-12-24T23:38:00+00:00",
+      "id": "article_cb22433a3c31",
+      "title": "Lula fará balanço de 3º mandato e dará acenos sobre 4º em pronunciamento de Natal",
+      "description": "O presidente Luiz Inácio Lula da Silva (PT) vai fazer o tradicional pronunciamento natalino por meio da cadeia nacional de rádio e televisão...",
+      "url": "https://www.infomoney.com.br/politica/lula-fara-balanco-de-3o-mandato-e-dara-acenos-sobre-4o-em-pronunciamento-de-natal/",
+      "source": "InfoMoney",
+      "sourceCanonical": "InfoMoney",
+      "sourceDomain": "infomoney.com.br",
+      "publishedAt": "2026-12-23T19:30:37+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": 6,
+      "bucket": "center"
+    },
+    {
+      "id": "article_4e86e650fbb6",
+      "title": "Lula admite custo de vida alto, exalta fim da 6x1 e proibição de bets",
+      "description": "Presidente fez um balanço do último mandato e promessas para o 4° governo.",
+      "url": "https://www.band.com.br/politica/lula-admite-custo-de-vida-alto-exalta-fim-da-6x1-e-proibicao-de-bets",
+      "source": "Band",
+      "sourceCanonical": "Band",
+      "sourceDomain": "band.com.br",
+      "publishedAt": "2026-12-24T23:43:49+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_591f980ce2f1",
+      "title": "Lula promete tarifa zero no transporte público aos fins de semana em 2027",
+      "description": "Lula promete tarifa zero no transporte público aos fins de semana em todo o país a partir de 2027. Veja o que muda e o impacto para Campo...",
+      "url": "https://www.campograndenews.com.br/brasil/cidades/lula-promete-tarifa-zero-no-transporte-publico-aos-fins-de-semana-em-2027",
+      "source": "Campo Grande News",
+      "sourceCanonical": "Campo Grande News",
+      "sourceDomain": "campograndenews.com.br",
+      "publishedAt": "2026-12-25T01:04:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_6e4520dc06e3",
@@ -288,32 +308,18 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_591f980ce2f1",
-      "title": "Lula promete tarifa zero no transporte público aos fins de semana em 2027",
-      "description": "Lula promete tarifa zero no transporte público aos fins de semana em todo o país a partir de 2027. Veja o que muda e o impacto para Campo...",
-      "url": "https://www.campograndenews.com.br/brasil/cidades/lula-promete-tarifa-zero-no-transporte-publico-aos-fins-de-semana-em-2027",
-      "source": "Campo Grande News",
-      "sourceCanonical": "Campo Grande News",
-      "sourceDomain": "campograndenews.com.br",
-      "publishedAt": "2026-12-25T01:04:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "id": "article_4e16c733bc6a",
+      "title": "Lula fará pronunciamento de Natal na TV nesta quinta-feira (24/12)",
+      "description": "O presidente da República, Luiz Inácio Lula da Silva (PT), vai realizar um pronunciamento em rede nacional de rádio e TV às 20h30 desta...",
+      "url": "https://www.metropoles.com/brasil/lula-fara-pronunciamento-de-natal-na-tv-nesta-quinta-feira-24-12",
+      "source": "Metrópoles",
+      "sourceCanonical": "Metrópoles",
+      "sourceDomain": "metropoles.com",
+      "publishedAt": "2026-12-23T18:56:00+00:00",
+      "postedLabel": "ontem",
       "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_4e86e650fbb6",
-      "title": "Lula admite custo de vida alto, exalta fim da 6x1 e proibição de bets",
-      "description": "Presidente fez um balanço do último mandato e promessas para o 4° governo.",
-      "url": "https://www.band.com.br/politica/lula-admite-custo-de-vida-alto-exalta-fim-da-6x1-e-proibicao-de-bets",
-      "source": "Band",
-      "sourceCanonical": "Band",
-      "sourceDomain": "band.com.br",
-      "publishedAt": "2026-12-24T23:43:49+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
+      "spectrumScore": 5,
+      "bucket": "center"
     }
   ],
   "spectrum": {
