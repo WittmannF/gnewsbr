@@ -4,6 +4,7 @@
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2oxcWRMU0VoSHA1M1hkSjR4SkJpZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
     "home",
+    "topic-3",
     "topic-5",
     "topstories"
   ],
@@ -11,11 +12,13 @@
     "seedPages": [
       "home",
       "topstories",
+      "topic-3",
       "topic-5"
     ],
     "seedRanks": {
       "home": 1,
       "topstories": 1,
+      "topic-3": 5,
       "topic-5": 1
     },
     "firstSeenSeedPage": "home",
@@ -31,13 +34,13 @@
     "calor",
     "natal",
     "onda",
-    "até",
     "quente",
-    "alerta"
+    "alerta",
+    "país"
   ],
   "imageUrl": "https://www.estadao.com.br/resizer/v2/3OA62MK745CQNG43MKNH7PO334.jpg?quality=80&auth=5b0910031f162e45d6c7289728bc35a42c960a7a3554360eff8e0c97d13874db&width=1200&height=630&smart=true",
   "publishedAt": "2026-12-24T14:22:00+00:00",
-  "updatedAt": "2026-12-26T05:16:44.616388+00:00",
+  "updatedAt": "2026-12-26T06:24:25.828425+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -84,20 +87,6 @@
       "bucket": "centerLeft"
     },
     {
-      "id": "article_a1fecdc6c276",
-      "title": "Onda de calor: capitais registram mais de 38°C nesta sexta (25/12) de Natal",
-      "description": "Termômetros chegaram a 38,9°C em Cuiabá, capital com maior temperatura. Defesa Civil alerta para calor extremo no verão.",
-      "url": "https://www.metropoles.com/brasil/onda-de-calor-capitais-registram-mais-de-38c-nesta-sexta-25-12-de-natal",
-      "source": "Metrópoles",
-      "sourceCanonical": "Metrópoles",
-      "sourceDomain": "metropoles.com",
-      "publishedAt": "2026-12-25T21:21:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": "https://i.metroimg.com/M-lJU9T72cB3oszMkQY9yEuuq_jR879BPw_XSRCtvfQ/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/calor-brasilia-df-brasil-temperatura-metropoles-7-scaled.jpg",
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_66ebdd79cf4c",
       "title": "Horas após bater recorde de calor, São Paulo registra chuva de granizo com pedras de até 3 cm",
       "description": "Motoristas relataram chuva de granizo nas proximidades do Pico do Jaraguá, na Rodovia dos Bandeirantes, na zona noroeste; mais cedo,...",
@@ -107,7 +96,7 @@
       "sourceDomain": "cnnbrasil.com.br",
       "publishedAt": "2026-12-25T21:06:28+00:00",
       "postedLabel": "hoje",
-      "imageUrl": null,
+      "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/calor-granizo.png?w=1200&h=630&crop=1",
       "spectrumScore": 5,
       "bucket": "center"
     },
@@ -126,20 +115,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_5049deb6ff9b",
-      "title": "Alerta: onda de calor deve impactar 106 milhões de brasileiros neste final de semana",
-      "description": "A onda de calor que atinge o Brasil nesta semana de Natal deve permanecer intensa nesta sexta-feira (25), sábado (26) e domingo (27),...",
-      "url": "https://www.brasildefato.com.br/2026/12/25/alerta-onda-de-calor-deve-impactar-106-milhoes-de-brasileiros-neste-final-de-semana/",
-      "source": "Brasil de Fato",
-      "sourceCanonical": "Brasil de Fato",
-      "sourceDomain": "brasildefato.com.br",
-      "publishedAt": "2026-12-25T15:16:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
-    },
-    {
       "id": "article_f5be4e494ff7",
       "title": "Onda de calor predomina em grande parte do país neste Natal",
       "description": "Regiões Centro-Oeste, Sudeste, Sul e interior do Nordeste as temperaturas podem ficar até 5 °C acima da média para o período em alguns...",
@@ -152,6 +127,20 @@
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_5049deb6ff9b",
+      "title": "Alerta: onda de calor deve impactar 106 milhões de brasileiros neste final de semana",
+      "description": "A onda de calor que atinge o Brasil nesta semana de Natal deve permanecer intensa nesta sexta-feira (25), sábado (26) e domingo (27),...",
+      "url": "https://www.brasildefato.com.br/2026/12/25/alerta-onda-de-calor-deve-impactar-106-milhoes-de-brasileiros-neste-final-de-semana/",
+      "source": "Brasil de Fato",
+      "sourceCanonical": "Brasil de Fato",
+      "sourceDomain": "brasildefato.com.br",
+      "publishedAt": "2026-12-25T15:16:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 2,
+      "bucket": "left"
     },
     {
       "id": "article_ed1c72dc93f5",
@@ -182,18 +171,32 @@
       "bucket": "centerRight"
     },
     {
-      "id": "article_f9b0dc5470a6",
-      "title": "Temperaturas altas deve continuar até a virada do ano",
-      "description": "A onda de calor no Brasil deve continuar até pelo menos o dia 1º de janeiro. O meteorologista Vitor Takao, da Clima Tempo, explica que,...",
-      "url": "https://www.r7.com/record-news/conexao-record-news/video/temperaturas-altas-deve-continuar-ate-a-virada-do-ano-25122026/",
-      "source": "R7",
-      "sourceCanonical": "R7",
-      "sourceDomain": "r7.com",
-      "publishedAt": "2026-12-25T18:21:28+00:00",
+      "id": "article_991b3441e739",
+      "title": "Natal mais quente da história alerta para nova realidade climática do país",
+      "description": "Ondas de calor, secas prolongadas e temporais severos provocaram prejuízos bilionários, afetaram comunidades e reforçaram o alerta.",
+      "url": "https://www.metropoles.com/brasil/natal-mais-quente-da-historia-alerta-para-nova-realidade-climatica-do-pais",
+      "source": "Metrópoles",
+      "sourceCanonical": "Metrópoles",
+      "sourceDomain": "metropoles.com",
+      "publishedAt": "2026-12-25T06:00:00+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_86d1360a28df",
+      "title": "Natal com máximas de 33°C a 41°C: veja a previsão para as 27 capitais",
+      "description": "Natal terá máximas entre 33°C e 41°C nas capitais brasileiras. Confira as temperaturas mínimas e máximas e os alertas de temporais.",
+      "url": "https://www.infomoney.com.br/brasil/natal-calor-previsao-tempo-27-capitais/",
+      "source": "InfoMoney",
+      "sourceCanonical": "InfoMoney",
+      "sourceDomain": "infomoney.com.br",
+      "publishedAt": "2026-12-25T13:44:00+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
+      "spectrumScore": 6,
+      "bucket": "center"
     },
     {
       "id": "article_786d54c5ca06",
@@ -208,6 +211,20 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_f9b0dc5470a6",
+      "title": "Temperaturas altas deve continuar até a virada do ano",
+      "description": "A onda de calor no Brasil deve continuar até pelo menos o dia 1º de janeiro. O meteorologista Vitor Takao, da Clima Tempo, explica que,...",
+      "url": "https://www.r7.com/record-news/conexao-record-news/video/temperaturas-altas-deve-continuar-ate-a-virada-do-ano-25122026/",
+      "source": "R7",
+      "sourceCanonical": "R7",
+      "sourceDomain": "r7.com",
+      "publishedAt": "2026-12-25T18:21:28+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
     },
     {
       "id": "article_acdd27a80a8c",
@@ -246,20 +263,6 @@
       "sourceCanonical": "SBT",
       "sourceDomain": "sbtnews.sbt.com.br",
       "publishedAt": "2026-12-25T10:42:11+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
-    },
-    {
-      "id": "article_86d1360a28df",
-      "title": "Natal com máximas de 33°C a 41°C: veja a previsão para as 27 capitais",
-      "description": "Natal terá máximas entre 33°C e 41°C nas capitais brasileiras. Confira as temperaturas mínimas e máximas e os alertas de temporais.",
-      "url": "https://www.infomoney.com.br/brasil/natal-calor-previsao-tempo-27-capitais/",
-      "source": "InfoMoney",
-      "sourceCanonical": "InfoMoney",
-      "sourceDomain": "infomoney.com.br",
-      "publishedAt": "2026-12-25T13:44:00+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 6,
@@ -316,7 +319,7 @@
       "sourceCanonical": "Blog do Esmael",
       "sourceDomain": "esmaelmorais.com.br",
       "publishedAt": "2026-12-25T23:20:05+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
@@ -373,14 +376,19 @@
   ],
   "aiDetails": [
     {
-      "text": "A cidade de São Paulo alcançou 36,6°C e registrou o Natal mais quente da série histórica da estação do Mirante de Santana, iniciada em 1943, segundo o Inmet.",
-      "source": "Metrópoles",
-      "url": "https://www.metropoles.com/brasil/onda-de-calor-capitais-registram-mais-de-38c-nesta-sexta-25-12-de-natal"
+      "text": "Iguape marcou máxima de 40,5 graus em 24 de dezembro, conforme medições no litoral paulista.",
+      "source": "Estadão",
+      "url": "https://www.estadao.com.br/sao-paulo/sp-tem-o-natal-mais-quente-da-historia/"
     },
     {
-      "text": "Santa Catarina concentra 24 dos 30 municípios em risco extremo de calor nesta sexta-feira, 25, segundo o painel de controle do Ministério da Saúde.",
+      "text": "Trinta municípios enfrentam risco extremo de calor em 25 de dezembro, sendo 24 deles em Santa Catarina.",
       "source": "Poder360",
       "url": "https://www.poder360.com.br/poder-saude/30-municipios-estao-em-risco-extremo-de-calor-diz-ministerio-da-saude/"
+    },
+    {
+      "text": "Cuiabá pode atingir 39 graus, enquanto o interior de São Paulo recebe chuvas isoladas durante o Natal.",
+      "source": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais"
     }
   ]
 }
