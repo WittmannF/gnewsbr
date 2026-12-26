@@ -3,18 +3,21 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lQbi0zY0VoRmtyX1FHM1lfYmxDZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lQbi0zY0VoRmtyX1FHM1lfYmxDZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "topic-5",
     "topic-7"
   ],
   "discovery": {
     "seedPages": [
+      "topic-5",
       "topic-7"
     ],
     "seedRanks": {
-      "topic-7": 33
+      "topic-5": 61,
+      "topic-7": 30
     },
-    "firstSeenSeedPage": "topic-7",
-    "firstSeenRank": 33,
-    "bestSeedRank": 33,
+    "firstSeenSeedPage": "topic-5",
+    "firstSeenRank": 61,
+    "bestSeedRank": 30,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -24,16 +27,16 @@
   "topicKeywords": [
     "sinal",
     "socorro",
+    "jovem",
     "loja",
-    "vítima",
-    "fazer",
-    "jovem"
+    "agressor",
+    "vítima"
   ],
   "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/e6ac/live/40b5b760-fee6-11f1-9f6b-0f12987c0a22.jpg",
   "publishedAt": "2026-12-24T14:36:00+00:00",
-  "updatedAt": "2026-12-26T14:27:36.392188+00:00",
-  "sourceCount": 6,
-  "articleCount": 6,
+  "updatedAt": "2026-12-26T15:25:03.570466+00:00",
+  "sourceCount": 8,
+  "articleCount": 8,
   "articles": [
     {
       "id": "article_1cb8f81069c8",
@@ -72,7 +75,35 @@
       "sourceCanonical": "Correio da Manhã",
       "sourceDomain": "cmjornal.pt",
       "publishedAt": "2026-12-24T14:36:00+00:00",
-      "postedLabel": "ontem",
+      "postedLabel": "2 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_232a864ec9d6",
+      "title": "O sinal de socorro \"540\" ajudou uma jovem britânica a escapar de uma vida infernal.",
+      "description": "(Jornal Dan Tri) - Uma jovem na Inglaterra foi resgatada de seu marido abusivo após usar sinais de mão para pedir ajuda a estranhos dentro...",
+      "url": "https://www.vietnam.vn/pt/tin-hieu-cau-cuu-540-giup-co-gai-anh-thoat-khoi-cuoc-song-dia-nguc",
+      "source": "Vietnam.vn",
+      "sourceCanonical": "Vietnam.vn",
+      "sourceDomain": "vietnam.vn",
+      "publishedAt": "2026-12-26T09:10:50+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_17405f054cfb",
+      "title": "Mulher usa sinal de socorro para denunciar agressor durante compras no Reino Unido",
+      "description": "A mulher utilizou um gesto de socorro aprendido na internet, colocando o polegar sobre a palma da mão e fechando os outros dedos sobre ele.",
+      "url": "https://www.bahianoticias.com.br/noticia/325083-mulher-usa-sinal-de-socorro-para-denunciar-companheiro-durante-compras-no-reino-unido",
+      "source": "Bahia Notícias",
+      "sourceCanonical": "Bahia Notícias",
+      "sourceDomain": "bahianoticias.com.br",
+      "publishedAt": "2026-12-26T14:40:00+00:00",
+      "postedLabel": "uma hora atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -125,23 +156,24 @@
     "max": 5,
     "average": 4.2,
     "knownCount": 5,
-    "unknownCount": 1,
+    "unknownCount": 3,
     "buckets": {
       "left": 1,
       "centerLeft": 1,
       "center": 3,
       "centerRight": 0,
       "right": 0,
-      "unknown": 1
+      "unknown": 3
     }
   },
   "scores": {
     "coverageDiversity": 60,
     "spectrumBalance": 57,
     "headlineDivergence": 79,
-    "confidence": 72
+    "confidence": 76
   },
   "flags": [
+    "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ]
 }
