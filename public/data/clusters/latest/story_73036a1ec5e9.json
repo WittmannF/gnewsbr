@@ -12,12 +12,12 @@
       "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 27,
-      "topic-5": 20
+      "topic-3": 28,
+      "topic-5": 25
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 27,
-    "bestSeedRank": 20,
+    "firstSeenRank": 28,
+    "bestSeedRank": 25,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -27,14 +27,14 @@
   "topicKeywords": [
     "covid",
     "variante",
-    "fiocruz",
     "espalha",
+    "fiocruz",
     "casos",
-    "estados"
+    "todas"
   ],
   "imageUrl": "https://static.poder360.com.br/uploads/2026/12/coronavirus-unsplash-868x644-1-12-868x644-1-1200x675.jpeg",
   "publishedAt": "2026-12-24T13:03:07+00:00",
-  "updatedAt": "2026-12-26T17:16:57.869322+00:00",
+  "updatedAt": "2026-12-26T18:20:18.549819+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -187,7 +187,7 @@
       "sourceCanonical": "VG Notícias",
       "sourceDomain": "vgnoticias.com.br",
       "publishedAt": "2026-12-25T18:10:00+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -249,6 +249,20 @@
       "bucket": "unknown"
     },
     {
+      "id": "article_6d27216301cf",
+      "title": "Nova variante da covid se espalha por todas as regiões do Brasil",
+      "description": "Linhagem PJ.2.1 já representa 66% das amostras analisadas no país; levantamento da Fiocruz aponta possível maior transmissibilidade,...",
+      "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7559809-nova-variante-da-covid-se-espalha-por-todas-as-regioes-do-brasil.html",
+      "source": "Correio Braziliense",
+      "sourceCanonical": "Correio Braziliense",
+      "sourceDomain": "correiobraziliense.com.br",
+      "publishedAt": "2026-12-26T16:26:00+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
+    },
+    {
       "id": "article_1d8758d13148",
       "title": "Noticiário geral",
       "description": "Fiocruz identifica variante da covid-19 nas cinco regiões. O levantamento encontrou registros da linhagem PJ.2.1 em 17 unidades da Federação...",
@@ -257,7 +271,7 @@
       "sourceCanonical": "Blog do Toninho",
       "sourceDomain": "blogdotoninho.com.br",
       "publishedAt": "2026-12-26T12:40:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -271,7 +285,7 @@
       "sourceCanonical": "Folha BV",
       "sourceDomain": "folhabv.com.br",
       "publishedAt": "2026-12-26T12:00:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -285,7 +299,7 @@
       "sourceCanonical": "Amazonas1",
       "sourceDomain": "amazonas1.com.br",
       "publishedAt": "2026-12-25T17:23:00+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -303,45 +317,32 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_bea520d1fbeb",
-      "title": "Nova variante da covid-19 já circula em todo o Brasil; saiba onde se vacinar em Santa Maria",
-      "description": "Linhagem PJ.2.1 responde por 66% dos casos sequenciados no país e coincide com alta de internações no Sul . A nova linhagem do coronavírus,...",
-      "url": "https://paralelo29.com.br/2026/12/25/nova-variante-da-covid-19-ja-circula-em-todo-o-brasil-saiba-onde-se-vacinar-em-santa-maria/",
-      "source": "Paralelo 29",
-      "sourceCanonical": "Paralelo 29",
-      "sourceDomain": "paralelo29.com.br",
-      "publishedAt": "2026-12-25T22:50:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 2,
     "max": 7,
-    "average": 5.33,
-    "knownCount": 9,
-    "unknownCount": 11,
+    "average": 5.2,
+    "knownCount": 10,
+    "unknownCount": 10,
     "buckets": {
       "left": 1,
-      "centerLeft": 0,
+      "centerLeft": 1,
       "center": 6,
       "centerRight": 2,
       "right": 0,
-      "unknown": 11
+      "unknown": 10
     }
   },
   "scores": {
-    "coverageDiversity": 60,
-    "spectrumBalance": 80,
+    "coverageDiversity": 80,
+    "spectrumBalance": 88,
     "headlineDivergence": 85,
     "confidence": 95
   },
   "flags": [
     "Alta cobertura",
+    "Ampla diversidade editorial",
     "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ],
