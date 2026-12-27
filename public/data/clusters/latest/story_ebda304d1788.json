@@ -3,18 +3,21 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lEd2NUZUVoR3FYcWkzRF9LZDNpZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lEd2NUZUVoR3FYcWkzRF9LZDNpZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "topic-3",
     "topic-5"
   ],
   "discovery": {
     "seedPages": [
+      "topic-3",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-5": 43
+      "topic-3": 34,
+      "topic-5": 45
     },
-    "firstSeenSeedPage": "topic-5",
-    "firstSeenRank": 43,
-    "bestSeedRank": 43,
+    "firstSeenSeedPage": "topic-3",
+    "firstSeenRank": 34,
+    "bestSeedRank": 34,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -25,13 +28,13 @@
     "mil",
     "amendoim",
     "preso",
-    "copacabana",
     "turista",
+    "copacabana",
     "pacote"
   ],
   "imageUrl": "https://s2-oglobo.glbimg.com/mUZWCNzx7s3ZoR-QHrineCFx4p0=/861x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/P/i/2vnjAgRsSQC4BQbd5KMA/whatsapp-image-2026-12-26-at-09.32.50.jpeg",
   "publishedAt": "2026-12-26T12:19:00+00:00",
-  "updatedAt": "2026-12-27T08:24:54.353045+00:00",
+  "updatedAt": "2026-12-27T09:19:35.223119+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -204,20 +207,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_4a52493a8f0d",
-      "title": "Como era o golpe em que um pacote de amendoim saía por quase R$ 80 mil no Rio",
-      "description": "Grupo investigado pela Polícia Civil tinha turistas estrangeiros como alvo; suspeito de comandar esquema foi preso em flagrante na orla...",
-      "url": "https://revistaforum.com.br/noticias/golpe-amendoim-por-80-mil/",
-      "source": "Revista Fórum",
-      "sourceCanonical": "Revista Fórum",
-      "sourceDomain": "revistaforum.com.br",
-      "publishedAt": "2026-12-26T21:23:29+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
-    },
-    {
       "id": "article_09438c6b40e8",
       "title": "Homem é preso após vender amendoim por R$ 79.500 para turista",
       "description": "Um homem foi preso após aplicar um golpe em um turista filipino na praia de Copacabana, no Rio de Janeiro, nesta sexta-feira, 25.",
@@ -314,21 +303,35 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_808ade99a1ee",
+      "title": "Homem é preso após cobrar R$ 80 mil em pacote de amendoim para turista",
+      "description": "Um homem apontado pela Polícia Civil como líder de um esquema de golpes contra turistas estrangeiros foi preso em flagrante nesta...",
+      "url": "https://atribunarj.com.br/materia/homem-e-preso-apos-cobrar-r-80-mil-em-pacote-de-amendoim-para-turista",
+      "source": "A Tribuna RJ",
+      "sourceCanonical": "A Tribuna RJ",
+      "sourceDomain": "atribunarj.com.br",
+      "publishedAt": "2026-12-26T14:49:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 2,
     "max": 7,
-    "average": 4.5,
-    "knownCount": 8,
-    "unknownCount": 12,
+    "average": 4.86,
+    "knownCount": 7,
+    "unknownCount": 13,
     "buckets": {
-      "left": 2,
+      "left": 1,
       "centerLeft": 1,
       "center": 4,
       "centerRight": 1,
       "right": 0,
-      "unknown": 12
+      "unknown": 13
     }
   },
   "scores": {
