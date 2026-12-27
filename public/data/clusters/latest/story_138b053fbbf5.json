@@ -3,18 +3,21 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2kwcWJIZEVoR3A4cXhGbHRPMHh5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2kwcWJIZEVoR3A4cXhGbHRPMHh5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "topic-3",
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "topic-3",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 57
+      "topic-3": 48,
+      "topic-5": 66
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 57,
-    "bestSeedRank": 57,
+    "firstSeenRank": 48,
+    "bestSeedRank": 48,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -31,9 +34,9 @@
   ],
   "imageUrl": "https://i.metroimg.com/WgaN3_0Is4P77uDaJ4TJZWBRR3WqRIDyRPtgnzAx76c/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/paraguai-crise-jpg.jpeg",
   "publishedAt": "2026-11-05T08:00:00+00:00",
-  "updatedAt": "2026-12-27T02:25:50.700004+00:00",
-  "sourceCount": 14,
-  "articleCount": 16,
+  "updatedAt": "2026-12-27T03:24:34.162783+00:00",
+  "sourceCount": 15,
+  "articleCount": 17,
   "articles": [
     {
       "id": "article_1d4817e4bc72",
@@ -120,6 +123,20 @@
       "bucket": "unknown"
     },
     {
+      "id": "article_5c7729219d10",
+      "title": "Paraguai projeta crescer 5%, ante 1,7% do Brasil",
+      "description": "Bancos centrais projetam alta de 5% para o PIB do Paraguai em 2026 e de 1,7% para o Brasil, com perspectivas também diferentes para 2027.",
+      "url": "https://realnews.com.br/paraguai-brasil-projecao-pib-2026/",
+      "source": "Real News",
+      "sourceCanonical": "Real News",
+      "sourceDomain": "realnews.com.br",
+      "publishedAt": "2026-12-26T04:25:10+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
       "id": "article_ee09f560172e",
       "title": "O Paraguai e o desafio de restabelecer a segurança jurídica",
       "description": "A segurança jurídica é um dos pilares fundamentais do desenvolvimento econômico. Nenhum país consegue atrair investimentos produtivos de...",
@@ -148,20 +165,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_a70cf065b914",
-      "title": "O fim do milagre economico: o que esta acontecendo no Paraguai?",
-      "description": "Paraguai enfrenta grave crise econômica e institucional após boom no PIB. Entenda o impacto da intervenção no Ueno Bank e os desafios do...",
-      "url": "https://capitalpolitica.com.br/crise-paraguai-fim-boom-economico/",
-      "source": "Capital Política",
-      "sourceCanonical": "Capital Política",
-      "sourceDomain": "capitalpolitica.com.br",
-      "publishedAt": "2026-12-25T05:15:35+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_df4265c67c25",
       "title": "Crise política e financeira interrompe ciclo de \"boom econômico\" no Paraguai",
       "description": "Foto: Arte/Metrópoles. Depois de registrar crescimento de 6,6% no Produto Interno Bruto (PIB) em 2025 e reduzir a taxa de pobreza para 16%,...",
@@ -170,6 +173,20 @@
       "sourceCanonical": "Blog do BG",
       "sourceDomain": "blogdobg.com.br",
       "publishedAt": "2026-12-25T12:39:40+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_a70cf065b914",
+      "title": "O fim do milagre economico: o que esta acontecendo no Paraguai?",
+      "description": "Paraguai enfrenta grave crise econômica e institucional após boom no PIB. Entenda o impacto da intervenção no Ueno Bank e os desafios do...",
+      "url": "https://capitalpolitica.com.br/crise-paraguai-fim-boom-economico/",
+      "source": "Capital Política",
+      "sourceCanonical": "Capital Política",
+      "sourceDomain": "capitalpolitica.com.br",
+      "publishedAt": "2026-12-25T05:15:35+00:00",
       "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": null,
@@ -265,14 +282,14 @@
     "max": 6,
     "average": 4.33,
     "knownCount": 3,
-    "unknownCount": 13,
+    "unknownCount": 14,
     "buckets": {
       "left": 1,
       "centerLeft": 0,
       "center": 2,
       "centerRight": 0,
       "right": 0,
-      "unknown": 13
+      "unknown": 14
     }
   },
   "scores": {
