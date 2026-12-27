@@ -3,45 +3,39 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2ppcFkzZUVoRVlGTVpvUUF6WEhDZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2ppcFkzZUVoRVlGTVpvUUF6WEhDZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "home",
     "topic-3",
-    "topic-5",
-    "topstories"
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "home",
-      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
-      "home": 3,
-      "topstories": 3,
       "topic-3": 2,
-      "topic-5": 2
+      "topic-5": 3
     },
-    "firstSeenSeedPage": "home",
-    "firstSeenRank": 3,
+    "firstSeenSeedPage": "topic-3",
+    "firstSeenRank": 2,
     "bestSeedRank": 2,
-    "isHomeTop": true,
-    "isTopStoriesTop": true
+    "isHomeTop": false,
+    "isTopStoriesTop": false
   },
-  "title": "Incêndio atinge casa de repouso em Porto Belo, Santa Catarina",
+  "title": "Incêndio em casa de repouso deixa 14 mortos em Porto Belo",
   "summary": "Vítimas eram pacientes de casa de repouso em Porto Belo, no litoral norte do Estado; sete pessoas foram resgatadas, e causa do fogo ainda...",
   "topic": "Incêndio · Idosos",
   "topicKeywords": [
     "incêndio",
     "idosos",
-    "repouso",
-    "casa",
     "lar",
-    "mortos"
+    "repouso",
+    "mortos",
+    "santa"
   ],
   "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/fe8a/live/02817c70-0118-11f2-b462-6bbda1ac84cb.png",
   "publishedAt": "2026-12-26T13:25:00+00:00",
-  "updatedAt": "2026-12-27T12:21:24.453022+00:00",
-  "sourceCount": 20,
+  "updatedAt": "2026-12-27T13:16:32.950966+00:00",
+  "sourceCount": 19,
   "articleCount": 20,
   "articles": [
     {
@@ -53,7 +47,7 @@
       "sourceCanonical": "BBC News Brasil",
       "sourceDomain": "bbc.com",
       "publishedAt": "2026-12-27T10:46:15+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/fe8a/live/02817c70-0118-11f2-b462-6bbda1ac84cb.png",
       "spectrumScore": 4,
       "bucket": "centerLeft"
@@ -73,18 +67,32 @@
       "bucket": "center"
     },
     {
-      "id": "article_725cd839994e",
-      "title": "Porto Belo (SC) declara situação de emergência após incêndio em casa de repouso",
-      "description": "A medida permite que órgãos e entidades municipais agilizem ações de resposta, segundo a prefeitura da cidade.",
-      "url": "https://www.infomoney.com.br/brasil/porto-belo-sc-declara-situacao-de-emergencia-apos-incendio-em-casa-de-repouso/",
-      "source": "InfoMoney",
-      "sourceCanonical": "InfoMoney",
-      "sourceDomain": "infomoney.com.br",
-      "publishedAt": "2026-12-27T11:15:00+00:00",
+      "id": "article_e4f5eab0c15e",
+      "title": "SC: Vizinho ferido ao salvar idosos em incêndio é levado de avião a Lages",
+      "description": "Homem sofreu queimaduras ao ajudar a retirar idosos de casa de repouso atingida por incêndio e foi levado para hospital de referência.",
+      "url": "https://sbtnews.sbt.com.br/noticia/brasil/vizinho-ferido-ao-salvar-idosos-em-incendio-em-porto-belo-e-levado-de-aviao-a-lages",
+      "source": "SBT News",
+      "sourceCanonical": "SBT",
+      "sourceDomain": "sbtnews.sbt.com.br",
+      "publishedAt": "2026-12-27T12:23:55+00:00",
       "postedLabel": "uma hora atrás",
-      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-27-082026.png",
+      "imageUrl": "https://sbtnews.sbt.com.br/imagens/vizinho_ferido_casa_repouso_1f79ed2469.png",
       "spectrumScore": 6,
       "bucket": "center"
+    },
+    {
+      "id": "article_cb1128de0bc9",
+      "title": "Hugo Motta manifesta solidariedade às vítimas de incêndio em SC",
+      "description": "Presidente da Câmara lamentou a morte de idosos em casa de repouso em Porto Belo e colocou a instituição à disposição do Estado para prestar...",
+      "url": "https://www.congressoemfoco.com.br/noticia/132814/hugo-motta-manifesta-solidariedade-as-vitimas-de-incendio-em-sc",
+      "source": "Congresso em Foco",
+      "sourceCanonical": "Congresso em Foco",
+      "sourceDomain": "congressoemfoco.com.br",
+      "publishedAt": "2026-12-26T20:47:55+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_e271fcaf1143",
@@ -101,31 +109,17 @@
       "bucket": "center"
     },
     {
-      "id": "article_25135e213bb4",
-      "title": "Idosa sai para ceia de Natal e escapa de incêndio em casa de repouso em SC",
-      "description": "Mulher deveria ter retornado à instituição, em Porto Belo, no dia seguinte, mas um imprevisto envolvendo um dos netos adiou a volta.",
-      "url": "https://sbtnews.sbt.com.br/noticia/brasil/idosa-sai-para-ceia-de-natal-e-escapa-de-incendio-em-casa-de-repouso-em-sc",
-      "source": "SBT News",
-      "sourceCanonical": "SBT",
-      "sourceDomain": "sbtnews.sbt.com.br",
-      "publishedAt": "2026-12-26T18:28:18+00:00",
-      "postedLabel": "hoje",
+      "id": "article_5fd1dcae0758",
+      "title": "Porto Belo decreta situação de emergência após incêndio que matou 14 idosos em SC",
+      "description": "Fogo destruiu imóvel no Natal. Outros sete feridos foram encaminhados a hospitais da região.",
+      "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/27/porto-belo-decreta-situacao-de-emergencia-apos-incendio-que-matou-idosos-porto-belo.ghtml",
+      "source": "G1",
+      "sourceCanonical": "G1",
+      "sourceDomain": "g1.globo.com",
+      "publishedAt": "2026-12-27T12:44:57+00:00",
+      "postedLabel": "31 minutos atrás",
       "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
-    },
-    {
-      "id": "article_874f9d535e02",
-      "title": "Polícia identifica todas as 14 vítimas de incêndio em casa de repouso em SC; perícia busca origem do fogo",
-      "description": "Vítimas tinham entre 76 e 94 anos de idade e a maioria possuía limitações de locomoção, o que dificultou o resgate.",
-      "url": "https://oglobo.globo.com/brasil/noticia/2026/12/27/policia-identifica-todas-as-14-vitimas-de-incendio-em-casa-de-repouso-em-sc-pericia-busca-origem-do-fogo.ghtml",
-      "source": "O GLOBO",
-      "sourceCanonical": "O Globo",
-      "sourceDomain": "oglobo.globo.com",
-      "publishedAt": "2026-12-27T11:13:42+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": null,
-      "spectrumScore": 6,
+      "spectrumScore": 5,
       "bucket": "center"
     },
     {
@@ -151,7 +145,7 @@
       "sourceCanonical": "UOL Notícias",
       "sourceDomain": "noticias.uol.com.br",
       "publishedAt": "2026-12-27T11:53:59+00:00",
-      "postedLabel": "27 minutos atrás",
+      "postedLabel": "uma hora atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -213,6 +207,20 @@
       "bucket": "centerRight"
     },
     {
+      "id": "article_d0ca75c77a56",
+      "title": "Veja quem são as vítimas do incêndio em lar de idosos em Santa Catarina",
+      "description": "A Prefeitura de Porto Belo divulgou os nomes de sete vítimas do incêndio que atingiu a Casa de Repouso Lírios do Campo, em Santa Catarina,...",
+      "url": "https://iclnoticias.com.br/vitimas-do-incendio-em-lar-de-idosos/",
+      "source": "ICL Notícias",
+      "sourceCanonical": "ICL Notícias",
+      "sourceDomain": "iclnoticias.com.br",
+      "publishedAt": "2026-12-26T19:35:09+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 2,
+      "bucket": "left"
+    },
+    {
       "id": "article_d8711f077350",
       "title": "Vizinho herói que teve 26% do corpo queimado ao salvar moradores de lar de idosos é transferido de hospital em SC",
       "description": "O vizinho herói que ajudou a salvar moradores de lar de idosos incendiado foi transferido de hospital em SC pelo helicóptero Arcanjo.",
@@ -241,32 +249,18 @@
       "bucket": "center"
     },
     {
-      "id": "article_cb1128de0bc9",
-      "title": "Hugo Motta manifesta solidariedade às vítimas de incêndio em SC",
-      "description": "Presidente da Câmara lamentou a morte de idosos em casa de repouso em Porto Belo e colocou a instituição à disposição do Estado para prestar...",
-      "url": "https://www.congressoemfoco.com.br/noticia/132814/hugo-motta-manifesta-solidariedade-as-vitimas-de-incendio-em-sc",
-      "source": "Congresso em Foco",
-      "sourceCanonical": "Congresso em Foco",
-      "sourceDomain": "congressoemfoco.com.br",
-      "publishedAt": "2026-12-26T20:47:55+00:00",
+      "id": "article_d20c6e386d83",
+      "title": "Porto Belo declara situação de emergência após incêndio em casa de repouso",
+      "description": "... após incêndio em casa de repouso. Conforme a Prefeitura, a medida permite que órgãos agilizem ações de resposta. 26/12/2026 | 19:46. Estadão Conteúdo.",
+      "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADcia/porto-belo-declara-situacao-de-emergencia-apos-incendio-em-casa-de-repouso-1.1775944",
+      "source": "Correio do Povo",
+      "sourceCanonical": "Correio do Povo",
+      "sourceDomain": "correiodopovo.com.br",
+      "publishedAt": "2026-12-26T23:09:32+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_c473817d43f7",
-      "title": "Lula lamenta incêndio que vitimou 14 idosos em Santa Catarina: “Muito triste”",
-      "description": "O presidente Luiz Inácio Lula da Silva, do PT, lamentou o incêndio que matou quatorze idosos em Porto Belo, Santa Catarina, na noite de...",
-      "url": "https://veja.abril.com.br/brasil/lula-lamenta-incendio-que-vitimou-14-idosos-em-santa-catarina-muito-triste/",
-      "source": "VEJA",
-      "sourceCanonical": "VEJA",
-      "sourceDomain": "veja.abril.com.br",
-      "publishedAt": "2026-12-26T14:38:51+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_1e358368d59e",
@@ -283,42 +277,42 @@
       "bucket": "center"
     },
     {
-      "id": "article_0e881608de69",
-      "title": "Vizinho arrisca a própria vida e salva três idosas de incêndio que deixou 14 mortos em SC",
-      "description": "Paulo Tadeu Feldhaus, de 62 anos, arriscou a própria vida para salvar três idosas durante o incêndio que deixou pelo menos 14 mortos em uma...",
-      "url": "https://iclnoticias.com.br/vizinho-arrisca-a-propria-vida/",
-      "source": "ICL Notícias",
-      "sourceCanonical": "ICL Notícias",
-      "sourceDomain": "iclnoticias.com.br",
-      "publishedAt": "2026-12-26T14:01:48+00:00",
+      "id": "article_d6fe43964d72",
+      "title": "Vizinho que ajudou resgatar vítimas de incêndio em SC teve 26% do corpo queimado",
+      "description": "Homem teria sido responsável por ajudar a resgatar de três a cinco pessoas na casa de repouso, informou o Corpo de Bombeiros; estruturas de...",
+      "url": "https://www.infomoney.com.br/brasil/vizinho-que-ajudou-resgatar-vitimas-de-incendio-em-sc-teve-26-do-corpo-queimado/",
+      "source": "InfoMoney",
+      "sourceCanonical": "InfoMoney",
+      "sourceDomain": "infomoney.com.br",
+      "publishedAt": "2026-12-26T19:21:57+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
-    },
-    {
-      "id": "article_29a6a15777e0",
-      "title": "Incêndio com 14 mortos em abrigo acende alerta para Ministério dos Idosos",
-      "description": "Sem estrutura e orçamento definidos, ministério deve ter a atribuição de fiscalizar instituições de acolhimento a idosos.",
-      "url": "https://www.metropoles.com/brasil/incendio-com-14-mortos-em-abrigo-acende-alerta-para-ministerio-dos-idosos",
-      "source": "Metrópoles",
-      "sourceCanonical": "Metrópoles",
-      "sourceDomain": "metropoles.com",
-      "publishedAt": "2026-12-27T07:30:00+00:00",
-      "postedLabel": "4 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 5,
+      "spectrumScore": 6,
       "bucket": "center"
     },
     {
-      "id": "article_f4a20f67ff30",
-      "title": "Casa de repouso em SC lamenta 14 mortes em incêndio e pede “cautela” na divulgação dos fatos",
-      "description": "Estabelecimento atingido por incêndio em lar de idosos em Santa Catarina busca esclarecer fatos e respeitar famílias.",
-      "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADcia/casa-de-repouso-em-sc-lamenta-14-mortes-em-incendio-e-pede-cautela-na-divulgacao-dos-fatos-1.1775913",
-      "source": "Correio do Povo",
-      "sourceCanonical": "Correio do Povo",
-      "sourceDomain": "correiodopovo.com.br",
-      "publishedAt": "2026-12-26T19:54:32+00:00",
+      "id": "article_c473817d43f7",
+      "title": "Lula lamenta incêndio que vitimou 14 idosos em Santa Catarina: “Muito triste”",
+      "description": "O presidente Luiz Inácio Lula da Silva, do PT, lamentou o incêndio que matou quatorze idosos em Porto Belo, Santa Catarina, na noite de...",
+      "url": "https://veja.abril.com.br/brasil/lula-lamenta-incendio-que-vitimou-14-idosos-em-santa-catarina-muito-triste/",
+      "source": "VEJA",
+      "sourceCanonical": "VEJA",
+      "sourceDomain": "veja.abril.com.br",
+      "publishedAt": "2026-12-26T14:38:51+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
+      "id": "article_06edf6ad7638",
+      "title": "Como será investigação sobre incêndio que deixou 14 mortos em lar de idosos",
+      "description": "Polícia Civil instaurou inquérito e começou a ouvir testemunhas. Perícia retorna a a Casa de Repouso Lírio do Campo neste domingo (27/12)",
+      "url": "https://www.metropoles.com/brasil/como-sera-investigacao-sobre-incendio-que-deixou-14-mortos-em-lar-de-idosos",
+      "source": "Metrópoles",
+      "sourceCanonical": "Metrópoles",
+      "sourceDomain": "metropoles.com",
+      "publishedAt": "2026-12-27T05:00:00+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 5,
@@ -328,7 +322,7 @@
   "spectrum": {
     "min": 2,
     "max": 7,
-    "average": 5.31,
+    "average": 5.25,
     "knownCount": 16,
     "unknownCount": 4,
     "buckets": {
@@ -376,14 +370,19 @@
   ],
   "aiDetails": [
     {
-      "text": "A casa de repouso operava há pelo menos 13 anos, conforme registros oficiais do município, e tinha alvará e laudos da vigilância sanitária renovados, com a última vistoria realizada em setembro deste ano.",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/nacional/sul/sc/nao-existem-palavras-casa-de-repouso-se-manifesta-apos-incendio-com-14-mortos/"
+      "text": "Os bombeiros receberam os primeiros telefonemas por volta de 19h22 e as equipes chegaram entre 19h34 e 19h35.",
+      "source": "BBC",
+      "url": "https://www.bbc.com/portuguese/articles/cmx22y01ke2lo"
     },
     {
-      "text": "O motorista Guiomar Fonseca, de 41 anos, contou que sua mãe vivia na instituição desde 2024 e deixou a casa de repouso na quinta-feira (24) para celebrar o Natal com a família.",
-      "source": "SBT News",
-      "url": "https://sbtnews.sbt.com.br/noticia/brasil/idosa-sai-para-ceia-de-natal-e-escapa-de-incendio-em-casa-de-repouso-em-sc"
+      "text": "O tenente-coronel Silva Martins disse que os cilindros de oxigenioterapia podem ter acelerado a propagação do incêndio na casa de repouso.",
+      "source": "G1",
+      "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/27/comecou-a-me-reconhecer-de-novo-diz-neta-de-idosa-morta-em-incendio-em-lar-de-idosos.ghtml"
+    },
+    {
+      "text": "O incêndio deixou 14 idosos mortos e sete pessoas resgatadas, com duas permanecendo internadas no sábado segundo a Secretaria de Saúde de Santa Catarina.",
+      "source": "Congresso em Foco",
+      "url": "https://www.congressoemfoco.com.br/noticia/132814/hugo-motta-manifesta-solidariedade-as-vitimas-de-incendio-em-sc"
     }
   ]
 }
