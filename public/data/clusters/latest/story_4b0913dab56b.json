@@ -3,20 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pwc29mZEVoSDlCYjFjcmNEemV5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pwc29mZEVoSDlCYjFjcmNEemV5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-7"
+    "home",
+    "topic-5",
+    "topic-7",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
+      "topic-5",
       "topic-7"
     ],
     "seedRanks": {
+      "home": 3,
+      "topstories": 3,
+      "topic-5": 8,
       "topic-7": 2
     },
-    "firstSeenSeedPage": "topic-7",
-    "firstSeenRank": 2,
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 3,
     "bestSeedRank": 2,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Forças de Defesa de Israel matam chefe do Hezbollah no Líbano",
   "summary": "Informação foi confirmada pela unidade do grupo muçulmano xiita; ataque israelense realizado neste sábado (26) foi o primeiro de grandes proporções do novo...",
@@ -25,13 +34,13 @@
     "hezbollah",
     "israel",
     "líbano",
-    "comandante",
+    "chefe",
     "ataque",
-    "beirute"
+    "comandante"
   ],
   "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/10/GettyImages-1653618735.jpg?w=1200&h=630&crop=1",
-  "publishedAt": "2026-12-25T20:45:00+00:00",
-  "updatedAt": "2026-12-27T12:29:40.711423+00:00",
+  "publishedAt": "2026-12-24T08:00:00+00:00",
+  "updatedAt": "2026-12-27T14:16:12.075656+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -58,52 +67,38 @@
       "sourceCanonical": "Folha de S.Paulo",
       "sourceDomain": "www1.folha.uol.com.br",
       "publishedAt": "2026-12-27T10:45:00+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": "https://f.i.uol.com.br/fotografia/2026/12/27/17983677386b30e9fa9e5d9_1798367738_3x2_rt.jpg",
       "spectrumScore": 4,
       "bucket": "centerLeft"
     },
     {
-      "id": "article_9414af03ff04",
-      "title": "Israel lança onda de ataques no Líbano após matar comandante do Hezbollah",
-      "description": "Bombardeios atingiram o Vale do Bekaa, reduto do grupo extremista. Presidente libanês classificou a ação como 'escalada perigosa'.",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/27/israel-lanca-onda-de-ataques-no-libano-apos-matar-comandante-do-hezbollah.ghtml",
-      "source": "G1",
-      "sourceCanonical": "G1",
-      "sourceDomain": "g1.globo.com",
-      "publishedAt": "2026-12-27T11:19:17+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": "https://s2-g1.glbimg.com/S9BfolbBe-scw_r9-JvtQ8QFj3E=/5500x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/5/2IsduuQP6zGnaeQnlgbA/2026-12-27t111112z-1504975437-rc29gpaykz4z-rtrmadp-3-lebanon-israel-border.jpg",
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_2322c0a901d6",
-      "title": "Israel atinge alvo do Hezbollah em ataque inédito próximo a Beirute, diz Exército",
-      "description": "Segundo autoridade israelense, o alvo seria um integrante de alto escalão da ala militar do Hezbollah na região do Monte Líbano.",
-      "url": "https://www.estadao.com.br/internacional/israel-atinge-alvo-do-hezbollah-em-ataque-inedito-proximo-a-beirute-diz-exercito/",
-      "source": "Estadão",
-      "sourceCanonical": "Estadão",
-      "sourceDomain": "estadao.com.br",
-      "publishedAt": "2026-12-26T21:46:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": "https://www.estadao.com.br/resizer/v2/XJIO55KS4BAADNKCRUZVFIHDDM.jpg?quality=80&auth=8bdcf7d68a6f1297f40f1a26a7e3c8a7beaf4b9449bd33492aeb16bec09c69cc&width=1200&height=630&smart=true",
-      "spectrumScore": 7,
-      "bucket": "centerRight"
-    },
-    {
-      "id": "article_07eff5477b39",
-      "title": "Israel bombardeia apartamento ao sul de Beirute; em Tel Aviv, protesto de Netanyahu termina em confronto",
-      "description": "Exército israelense bombardeia apartamento perto de Beirute e mira integrante do Hezbollah. Em Tel Aviv, ato de Netanyahu termina em choque...",
-      "url": "https://www.gazetadopovo.com.br/mundo/israel-bombardeia-apartamento-ao-sul-de-beirute-em-tel-aviv-protesto-de-netanyahu-termina-em-confronto/",
+      "id": "article_bed88c4b52af",
+      "title": "Irã critica Israel por morte de chefe militar do Hezbollah",
+      "description": "Teerã condena ataque que matou Bilal Abu Isa e pede ação da ONU. Israel diz ter bombardeado depósito de armas do Hezbollah no Vale do Bekaa.",
+      "url": "https://www.gazetadopovo.com.br/mundo/ira-chama-israel-de-insano-apos-morte-de-chefe-militar-do-hezbollah-exercito-diz-ter-atacado-deposito-no-vale-do-bekaa/",
       "source": "Gazeta do Povo",
       "sourceCanonical": "Gazeta do Povo",
       "sourceDomain": "gazetadopovo.com.br",
-      "publishedAt": "2026-12-26T20:45:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
+      "publishedAt": "2026-12-27T14:00:00+00:00",
+      "postedLabel": "16 minutos atrás",
+      "imageUrl": "https://media.gazetadopovo.com.br/2026/12/27110044/01MAVWT3XRK125GGKADC41RXVY.jpg",
       "spectrumScore": 8,
       "bucket": "centerRight"
+    },
+    {
+      "id": "article_7ecedd6d3f92",
+      "title": "Após manifestações em Beirute, Israel diz ter atacado comandante militar do Hezbollah no Líbano",
+      "description": "O Exército israelense anunciou, neste sábado (26), que atacou um comandante militar do movimento islamista pró-iraniano Hezbollah em um...",
+      "url": "https://oglobo.globo.com/mundo/noticia/2026/12/26/apos-manifestacoes-em-beirute-israel-diz-ter-atacado-comandante-militar-do-hezbollah-no-libano.ghtml",
+      "source": "O GLOBO",
+      "sourceCanonical": "O Globo",
+      "sourceDomain": "oglobo.globo.com",
+      "publishedAt": "2026-12-26T20:07:30+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": "https://s2-oglobo.glbimg.com/5ELrPoCp-pw5rbqPpU4GY30E55k=/6614x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/6/1/1eC30ORJKzkrTNizmeLA/117159611-a-hezbollah-supporter-flashes-the-v-sign-with-the-partys-yellow-flag-draped-over-his-shou.jpg",
+      "spectrumScore": 6,
+      "bucket": "center"
     },
     {
       "id": "article_936176846a7d",
@@ -114,10 +109,24 @@
       "sourceCanonical": "DW (Brasil)",
       "sourceDomain": "dw.com",
       "publishedAt": "2026-12-27T12:15:22+00:00",
-      "postedLabel": "14 minutos atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 4,
       "bucket": "centerLeft"
+    },
+    {
+      "id": "article_07b67a5cf6c3",
+      "title": "Israel atinge alvo do Hezbollah em ataque inédito próximo a Beirute, diz Exército",
+      "description": "Segundo autoridade israelense, o alvo seria um integrante de alto escalão da ala militar do Hezbollah na região do Monte Líbano.",
+      "url": "https://www.estadao.com.br/em-alta/internacional/israel-atinge-alvo-do-hezbollah-em-ataque-inedito-proximo-a-beirute-diz-exercito/",
+      "source": "Estadão",
+      "sourceCanonical": "Estadão",
+      "sourceDomain": "estadao.com.br",
+      "publishedAt": "2026-12-24T08:00:00+00:00",
+      "postedLabel": "3 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
     },
     {
       "id": "article_8c48741ee23c",
@@ -128,10 +137,52 @@
       "sourceCanonical": "InfoMoney",
       "sourceDomain": "infomoney.com.br",
       "publishedAt": "2026-12-27T11:55:00+00:00",
-      "postedLabel": "34 minutos atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
+    },
+    {
+      "id": "article_452078616ed9",
+      "title": "Israel atinge alvo do Hezbollah em ataque inédito próximo a Beirute, diz exército",
+      "description": "As forças militares de Israel informaram que atingiram, neste sábado, 26, um integrante de alto escalão da ala militar do Hezbollah na...",
+      "url": "https://jovempan.com.br/mundo/israel-atinge-alvo-do-hezbollah-em-ataque-inedito-proximo-a-beirute-diz-exercito/",
+      "source": "Jovem Pan",
+      "sourceCanonical": "Jovem Pan",
+      "sourceDomain": "jovempan.com.br",
+      "publishedAt": "2026-12-26T22:12:22+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 9,
+      "bucket": "right"
+    },
+    {
+      "id": "article_39c3a9fa044b",
+      "title": "Israel intensifica ataques no Líbano e aumenta tensão com Hezbollah",
+      "description": "Ofensiva na região do Vale do Bekaa ocorre após morte de comandante militar do grupo; governo israelense sinaliza que novas operações podem...",
+      "url": "https://veja.abril.com.br/mundo/israel-intensifica-ataques-no-libano-e-aumenta-tensao-com-hezbollah/",
+      "source": "VEJA",
+      "sourceCanonical": "VEJA",
+      "sourceDomain": "veja.abril.com.br",
+      "publishedAt": "2026-12-27T12:46:23+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
+      "id": "article_aeb81c839375",
+      "title": "Israel confirma que atacou instalações militares do Hezbollah no Líbano",
+      "description": "O Exército israelense anunciou neste domingo (27) que atacou duas instalações militares do Hezbollah no leste do Líbano e afirmou que...",
+      "url": "https://www.folhape.com.br/noticias/mundo/israel-afirma-que-atacou-instalacoes-militares-do-hezbollah-no-libano/531726/",
+      "source": "Folha de Pernambuco",
+      "sourceCanonical": "Folha de Pernambuco",
+      "sourceDomain": "folhape.com.br",
+      "publishedAt": "2026-12-27T13:43:00+00:00",
+      "postedLabel": "33 minutos atrás",
+      "imageUrl": null,
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
     },
     {
       "id": "article_7632c8cc90f6",
@@ -142,24 +193,10 @@
       "sourceCanonical": "Correio do Povo",
       "sourceDomain": "correiodopovo.com.br",
       "publishedAt": "2026-12-27T11:56:23+00:00",
-      "postedLabel": "33 minutos atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
-    },
-    {
-      "id": "article_b74e3e8c8f26",
-      "title": "Exército israelense diz ter atacado comandante militar do Hezbollah no Líbano",
-      "description": "O Exército israelense anunciou, neste sábado (26), que atacou um comandante militar do movimento islamista pró-iraniano Hezbollah em um...",
-      "url": "https://www.folhape.com.br/noticias/exercito-israelense-diz-ter-atacado-comandante-militar-do-hezbollah-no/531699/",
-      "source": "Folha PE",
-      "sourceCanonical": "Folha de Pernambuco",
-      "sourceDomain": "folhape.com.br",
-      "publishedAt": "2026-12-26T20:14:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
     },
     {
       "id": "article_89c747bc811f",
@@ -176,18 +213,18 @@
       "bucket": "center"
     },
     {
-      "id": "article_b7bc99e021c8",
-      "title": "Médio Oriente: Hezbollah retira bloqueio a aeroporto após morte de chefe militar",
-      "description": "Beirute, 27 dez 2026 (Lusa) — O Hezbollah suspendeu hoje o bloqueio da estrada que conduz ao aeroporto de beirute, para permitir aos...",
-      "url": "https://www.correiodamanhacanada.com/medio-oriente-hezbollah-retira-bloqueio-a-aeroporto-apos-morte-de-chefe-militar/",
-      "source": "Correio da Manhã Canadá",
-      "sourceCanonical": "Correio da Manhã Canadá",
-      "sourceDomain": "correiodamanhacanada.com",
-      "publishedAt": "2026-12-27T09:09:32+00:00",
-      "postedLabel": "3 horas atrás",
+      "id": "article_5330318020e2",
+      "title": "Israel elimina chefe do Estado-Maior do Hezbollah em ação no Líbano",
+      "description": "Bilal Abu Issa foi morto em operação aérea; governo libanês classifica ataques como violação de soberania.",
+      "url": "https://www.r7.com/internacional/israel-elimina-chefe-do-estado-maior-do-hezbollah-em-acao-no-libano-27122026/",
+      "source": "R7",
+      "sourceCanonical": "R7",
+      "sourceDomain": "r7.com",
+      "publishedAt": "2026-12-27T12:49:45+00:00",
+      "postedLabel": "uma hora atrás",
       "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
+      "spectrumScore": 7,
+      "bucket": "centerRight"
     },
     {
       "id": "article_0045d21a02f5",
@@ -198,24 +235,10 @@
       "sourceCanonical": "Metrópoles",
       "sourceDomain": "metropoles.com",
       "publishedAt": "2026-12-27T11:26:00+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
-    },
-    {
-      "id": "article_66e693326a26",
-      "title": "Ataque israelita mata comandante sénior do Hezbollah no Líbano",
-      "description": "O Hezbollah confirmou que Abu Issa foi morto num ataque na zona de Doha al-Hoss, a sul de Beirute, e que o funeral decorrere na tarde deste...",
-      "url": "https://pt.euronews.com/2026/12/27/ataque-israelita-mata-comandante-senior-do-hezbollah-no-libano",
-      "source": "Euronews.com",
-      "sourceCanonical": "Euronews.com",
-      "sourceDomain": "pt.euronews.com",
-      "publishedAt": "2026-12-27T08:31:38+00:00",
-      "postedLabel": "3 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     },
     {
       "id": "article_8372c18566b4",
@@ -226,21 +249,35 @@
       "sourceCanonical": "Jornal Opção",
       "sourceDomain": "jornalopcao.com.br",
       "publishedAt": "2026-12-27T11:50:00+00:00",
-      "postedLabel": "39 minutos atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
     },
     {
-      "id": "article_03ceda5097e6",
-      "title": "Israel realiza novos ataques no sul do Líbano contra estruturas subterrâneas do Hezbollah",
-      "description": "O Exército israelense anunciou uma nova série de ataques contra o sul do Líbano nas primeiras horas desta sexta-feira (25).",
-      "url": "https://timesbrasil.com.br/mundo/israel-realiza-novos-ataques-no-sul-do-libano-contra-estruturas-subterraneas-do-hezbollah/",
-      "source": "Times Brasil | CNBC",
-      "sourceCanonical": "Times Brasil | CNBC",
-      "sourceDomain": "timesbrasil.com.br",
-      "publishedAt": "2026-12-25T20:45:00+00:00",
-      "postedLabel": "ontem",
+      "id": "article_b7bc99e021c8",
+      "title": "Médio Oriente: Hezbollah retira bloqueio a aeroporto após morte de chefe militar",
+      "description": "Beirute, 27 dez 2026 (Lusa) — O Hezbollah suspendeu hoje o bloqueio da estrada que conduz ao aeroporto de beirute, para permitir aos...",
+      "url": "https://www.correiodamanhacanada.com/medio-oriente-hezbollah-retira-bloqueio-a-aeroporto-apos-morte-de-chefe-militar/",
+      "source": "Correio da Manhã Canadá",
+      "sourceCanonical": "Correio da Manhã Canadá",
+      "sourceDomain": "correiodamanhacanada.com",
+      "publishedAt": "2026-12-27T09:09:32+00:00",
+      "postedLabel": "5 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_081eda8cde65",
+      "title": "Em direto/ Israel promete \"mão de ferro\" contra inimigos. Hezbollah confirma morte de chefe militar em ataque israelita",
+      "description": "O Hezbollah anunciou a morte do “alto comandante da jihad, Mohammed Ali Charaf, conhecido por 'Hajj Abu Issa'\". Ministro da Defesa de Israel...",
+      "url": "https://observador.pt/liveblogs/hezbollah-confirma-morte-de-chefe-militar-em-ataque-israelita/",
+      "source": "Observador",
+      "sourceCanonical": "Observador",
+      "sourceDomain": "observador.pt",
+      "publishedAt": "2026-12-27T11:33:52+00:00",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -260,57 +297,29 @@
       "bucket": "center"
     },
     {
-      "id": "article_35af973f6ea4",
-      "title": "Israel anuncia ataque contra alto responsável militar do Hezbollah no Líbano",
-      "description": "Em comunicado, as Forças Armadas israelitas afirmaram ter atacado \"um alto responsável terrorista do braço militar\" do Hezbollah, com o...",
-      "url": "https://expresso.pt/medio-oriente/conflito/2026-12-26-israel-anuncia-ataque-contra-alto-responsavel-militar-do-hezbollah-no-libano-9d103195",
-      "source": "Expresso",
-      "sourceCanonical": "Expresso",
-      "sourceDomain": "expresso.pt",
-      "publishedAt": "2026-12-26T22:05:25+00:00",
-      "postedLabel": "hoje",
+      "id": "article_66e693326a26",
+      "title": "Ataque israelita mata comandante sénior do Hezbollah no Líbano",
+      "description": "O Hezbollah confirmou que Abu Issa foi morto num ataque na zona de Doha al-Hoss, a sul de Beirute, e que o funeral decorrere na tarde deste...",
+      "url": "https://pt.euronews.com/2026/12/27/ataque-israelita-mata-comandante-senior-do-hezbollah-no-libano",
+      "source": "Euronews.com",
+      "sourceCanonical": "Euronews.com",
+      "sourceDomain": "pt.euronews.com",
+      "publishedAt": "2026-12-27T08:31:38+00:00",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
-      "id": "article_db80b1c94fc7",
-      "title": "Hezbollah confirma morte de comandante em ataque de Israel",
-      "description": "O Hezbollah confirmou neste domingo (27) que o comandante militar Mohamad Ali Sharaf, conhecido como Hajj Abu Issa, morreu em um ataque israelense em Dohat...",
-      "url": "https://veronoticias.com/mundo/hezbollah-confirma-morte-de-comandante-em-ataque-de-israel/",
-      "source": "Vero Notícias",
-      "sourceCanonical": "Vero Notícias",
-      "sourceDomain": "veronoticias.com",
-      "publishedAt": "2026-12-27T11:32:33+00:00",
+      "id": "article_82ec8d3b9cd2",
+      "title": "Líbano denuncia \"escalada\" após série de ataques israelenses",
+      "description": "O presidente libanês, Joseph Aoun, condenou neste domingo (27) uma “escalada perigosa” após uma série de ataques israelenses, um deles perto...",
+      "url": "https://www.swissinfo.ch/por/l%C3%ADbano-denuncia-%22escalada%22-ap%C3%B3s-s%C3%A9rie-de-ataques-israelenses/92601560",
+      "source": "SWI swissinfo.ch",
+      "sourceCanonical": "SWI swissinfo.ch",
+      "sourceDomain": "swissinfo.ch",
+      "publishedAt": "2026-12-27T12:44:06+00:00",
       "postedLabel": "uma hora atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_b0d11f15ad2f",
-      "title": "Veículos israelenses relatam morte de comandante do Hezbollah em Beirute",
-      "description": "Veículos de comunicação israelenses afirmam que um bombardeio nos subúrbios ao sul de Beirute, no Líbano, matou um comandante do chamado...",
-      "url": "https://www.tribunadoagreste.com.br/geral/2026/12/26/1053473-veiculos-israelenses-relatam-morte-de-comandante-do-hezbollah-em-beirute",
-      "source": "Tribuna do Agreste",
-      "sourceCanonical": "Tribuna do Agreste",
-      "sourceDomain": "tribunadoagreste.com.br",
-      "publishedAt": "2026-12-26T20:52:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_870ea8096205",
-      "title": "Israel ataca chefe do Hezbollah no ataque mais próximo de Beirute em meses",
-      "description": "O Exército de Israel atacou no sábado (26 de dezembro) o chefe do Estado-Maior do Hezbollah, Bilal Abu Issa, perto de Beirute,...",
-      "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/26/israel-ataca-chefe-hezbollah-ataque-mais-proximo-beirute-meses",
-      "source": "TV Sim Brasil",
-      "sourceCanonical": "TV Sim Brasil",
-      "sourceDomain": "tvsimbrasil.com.br",
-      "publishedAt": "2026-12-26T22:35:30+00:00",
-      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -318,28 +327,28 @@
   ],
   "spectrum": {
     "min": 4,
-    "max": 8,
-    "average": 5.21,
-    "knownCount": 14,
-    "unknownCount": 6,
+    "max": 9,
+    "average": 5.75,
+    "knownCount": 16,
+    "unknownCount": 4,
     "buckets": {
       "left": 0,
       "centerLeft": 3,
-      "center": 9,
-      "centerRight": 2,
-      "right": 0,
-      "unknown": 6
+      "center": 8,
+      "centerRight": 4,
+      "right": 1,
+      "unknown": 4
     }
   },
   "scores": {
-    "coverageDiversity": 60,
-    "spectrumBalance": 68,
-    "headlineDivergence": 82,
+    "coverageDiversity": 80,
+    "spectrumBalance": 88,
+    "headlineDivergence": 85,
     "confidence": 95
   },
   "flags": [
     "Alta cobertura",
-    "Muitas fontes não classificadas",
+    "Ampla diversidade editorial",
     "Manchetes divergentes"
   ],
   "aiSummary": "As Forças de Defesa de Israel atacaram um comandante militar do Hezbollah no Líbano. A morte do integrante de alto escalão ainda não foi confirmada pelo grupo.",
@@ -363,6 +372,23 @@
     {
       "source": "Correio do Povo",
       "url": "https://www.correiodopovo.com.br/not%C3%ADcias/mundo/exercito-israelense-diz-ter-atacado-comandante-militar-do-hezbollah-no-libano-1.1775926"
+    }
+  ],
+  "aiDetails": [
+    {
+      "text": "Abu Issa assumiu o cargo em novembro de 2025 após a destituição de Haytham Ali Tabatabai.",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/forcas-de-defesa-de-israel-matam-chefe-do-hezbollah-no-libano/"
+    },
+    {
+      "text": "Dois ataques aéreos tiveram como alvo um edifício na vila de Nabi Chit, relatado por três autoridades de segurança à Reuters.",
+      "source": "DW.com",
+      "url": "https://www.dw.com/pt-br/israel-intensifica-ataques-no-l%C3%ADbano-em-meio-a-protestos-internos/a-80300736"
+    },
+    {
+      "text": "As Forças de Defesa de Israel informaram que Abu Issa era responsável pela direção de operações de combate e reestruturação do aparato militar do grupo.",
+      "source": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mundo/israel-elimina-comandante-do-hezbollah-libano-condena-ataque-em-seu-territorio/"
     }
   ]
 }
