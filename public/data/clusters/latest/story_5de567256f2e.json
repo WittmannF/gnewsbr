@@ -3,23 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pnMTkzSkVoR01kd09sUTZsYnZ5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pnMTkzSkVoR01kd09sUTZsYnZ5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-5",
-    "topic-7"
+    "topic-7",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-5",
       "topic-7"
     ],
     "seedRanks": {
+      "home": 4,
+      "topstories": 4,
       "topic-5": 3,
-      "topic-7": 3
+      "topic-7": 1
     },
-    "firstSeenSeedPage": "topic-5",
-    "firstSeenRank": 3,
-    "bestSeedRank": 3,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
+    "bestSeedRank": 1,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Navio de guerra dos EUA em Cuba",
   "summary": "Navio de guerra da Marinha americana foi avistado por passageiros de um cruzeiro na costa cubana em meio à crescente pressão sobre a ilha.",
@@ -34,8 +40,8 @@
   ],
   "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/uss-hershel-woody-williams.jpg?w=1200&h=630&crop=1",
   "publishedAt": "2026-12-23T06:20:54+00:00",
-  "updatedAt": "2026-12-27T00:43:54.506134+00:00",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-27T01:18:11.803110+00:00",
+  "sourceCount": 17,
   "articleCount": 20,
   "articles": [
     {
@@ -61,7 +67,7 @@
       "sourceCanonical": "UOL Notícias",
       "sourceDomain": "noticias.uol.com.br",
       "publishedAt": "2026-12-26T22:55:50+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -151,6 +157,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_e2d1659ecccf",
+      "title": "Cuba cita Fidel e diz que venceria agressão dos EUA: 'Pátria ou morte'",
+      "description": "As Forças Armadas de Cuba citaram no sábado (26) uma frase de Fidel Castro para afirmar que o país resistiria e venceria uma agressão...",
+      "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/26/cuba-cita-fidel-e-diz-que-venceria-agressao-militar-dos-eua.ghtm",
+      "source": "UOL Notícias",
+      "sourceCanonical": "UOL Notícias",
+      "sourceDomain": "noticias.uol.com.br",
+      "publishedAt": "2026-12-27T00:24:47+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_af154e5af519",
       "title": "Forças Armadas de Cuba citam Fidel e dizem que ilha pode “vencer uma agressão”; embaixador vê pretexto dos EUA",
       "description": "Forças Armadas cubanas citam Fidel Castro e dizem que Cuba pode vencer uma agressão. Embaixador no México vê pretexto dos EUA para ataque.",
@@ -193,20 +213,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_00a87b60341b",
-      "title": "Navio de guerra dos EUA é avistado perto da costa de Cuba em meio a possível ataque contra a ilha",
-      "description": "Vídeo gravado na quinta-feira, 24, e divulgado em redes sociais mostra a embarcação a 12 quilômetros da chamada Playa Covarrubias. O navio...",
-      "url": "https://www.estadao.com.br/internacional/navio-de-guerra-dos-eua-e-avistado-perto-da-costa-de-cuba-em-meio-a-possivel-ataque-contra-a-ilha-npr/",
-      "source": "Estadão",
-      "sourceCanonical": "Estadão",
-      "sourceDomain": "estadao.com.br",
-      "publishedAt": "2026-12-26T14:15:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
-    },
-    {
       "id": "article_32639bb49565",
       "title": "‘O alerta está dado: o cerco a Cuba é uma ameaça a toda a América Latina’",
       "description": "Há uma lógica perversa no cerco econômico e financeiro imposto a Cuba. Quem deu aos EUA o direito de decidir se um hospital funciona ou se...",
@@ -219,6 +225,20 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_00a87b60341b",
+      "title": "Navio de guerra dos EUA é avistado perto da costa de Cuba em meio a possível ataque contra a ilha",
+      "description": "Vídeo gravado na quinta-feira, 24, e divulgado em redes sociais mostra a embarcação a 12 quilômetros da chamada Playa Covarrubias. O navio...",
+      "url": "https://www.estadao.com.br/internacional/navio-de-guerra-dos-eua-e-avistado-perto-da-costa-de-cuba-em-meio-a-possivel-ataque-contra-a-ilha-npr/",
+      "source": "Estadão",
+      "sourceCanonical": "Estadão",
+      "sourceDomain": "estadao.com.br",
+      "publishedAt": "2026-12-26T14:15:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
     },
     {
       "id": "article_68359aa2bcb1",
@@ -303,41 +323,27 @@
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
-    },
-    {
-      "id": "article_d82aeb83c484",
-      "title": "Itamaraty repudia possibilidade de ação militar dos EUA em Cuba",
-      "description": "Governo brasileiro classifica a escalada da situação na nação caribenha como \"mais uma evidência do enfraquecimento deliberado das...",
-      "url": "https://jovempan.com.br/mundo/itamaraty-repudia-possibilidade-de-acao-militar-dos-eua-em-cuba/",
-      "source": "Jovem Pan",
-      "sourceCanonical": "Jovem Pan",
-      "sourceDomain": "jovempan.com.br",
-      "publishedAt": "2026-12-24T11:04:55+00:00",
-      "postedLabel": "2 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": 9,
-      "bucket": "right"
     }
   ],
   "spectrum": {
     "min": 1,
-    "max": 9,
-    "average": 4.84,
+    "max": 8,
+    "average": 4.63,
     "knownCount": 19,
     "unknownCount": 1,
     "buckets": {
       "left": 4,
       "centerLeft": 2,
-      "center": 9,
+      "center": 10,
       "centerRight": 3,
-      "right": 1,
+      "right": 0,
       "unknown": 1
     }
   },
   "scores": {
-    "coverageDiversity": 100,
+    "coverageDiversity": 80,
     "spectrumBalance": 100,
-    "headlineDivergence": 94,
+    "headlineDivergence": 91,
     "confidence": 95
   },
   "flags": [
