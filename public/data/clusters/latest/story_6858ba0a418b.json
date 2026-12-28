@@ -10,11 +10,11 @@
       "topic-9"
     ],
     "seedRanks": {
-      "topic-9": 8
+      "topic-9": 5
     },
     "firstSeenSeedPage": "topic-9",
-    "firstSeenRank": 8,
-    "bestSeedRank": 8,
+    "firstSeenRank": 5,
+    "bestSeedRank": 5,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -25,15 +25,15 @@
     "rádio",
     "planeta",
     "astrônomos",
-    "ondas",
     "fora",
-    "sistema"
+    "sistema",
+    "solar"
   ],
   "imageUrl": "https://i0.statig.com.br/bancodeimagens/5l/4p/dh/5l4pdhiz7rb7tjdtps6rozvu4.jpg",
   "publishedAt": "2026-12-21T19:53:00+00:00",
-  "updatedAt": "2026-12-28T02:40:32.898626+00:00",
-  "sourceCount": 12,
-  "articleCount": 12,
+  "updatedAt": "2026-12-28T03:39:53.403607+00:00",
+  "sourceCount": 13,
+  "articleCount": 13,
   "articles": [
     {
       "id": "article_0ba1e9dc6b91",
@@ -72,7 +72,7 @@
       "sourceCanonical": "O Tempo",
       "sourceDomain": "otempo.com.br",
       "publishedAt": "2026-12-27T03:11:39+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": "https://www.otempo.com.br/content/dam/otempo/editorias/ciência/2026/12/1/ciência-ciencia-vida_alienigena-telescopio-1796155628.jpg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -90,6 +90,20 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_5244664c5f97",
+      "title": "Astrônomos captaram pela primeira vez um sinal de rádio vindo direto de um planeta fora do Sistema Solar, e ele nasce de auroras a 64 anos-luz daqui",
+      "description": "Astrônomos captam rádio vindo de Beta Pictoris b, exoplaneta a 64 anos-luz. Entenda como auroras revelaram o campo magnético do gigante...",
+      "url": "https://www.correiobraziliense.com.br/cbradar/astronomos-captaram-primeira-vez-sinal-radio-vindo-direto/",
+      "source": "Correio Braziliense",
+      "sourceCanonical": "Correio Braziliense",
+      "sourceDomain": "correiobraziliense.com.br",
+      "publishedAt": "2026-12-28T03:10:00+00:00",
+      "postedLabel": "29 minutos atrás",
+      "imageUrl": "https://www.correiobraziliense.com.br/cbradar/wp-content/uploads/2026/12/astronomos-captaram-primeira-vez-sinal-radio.jpg",
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
     },
     {
       "id": "article_4acc06646b78",
@@ -171,7 +185,7 @@
       "sourceDomain": "diariodocentrodomundo.com.br",
       "publishedAt": "2026-12-27T11:25:15+00:00",
       "postedLabel": "hoje",
-      "imageUrl": "https://www.diariodocentrodomundo.com.br/wp-content/uploads/2026/12/imagem-principal-astronomos-detectam-ondas-radio-exoplaneta-beta-pictoris-b-5l4pdhiz7rb7tjdtps6rozvu4.jpg",
+      "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
     },
@@ -207,12 +221,12 @@
   "spectrum": {
     "min": 2,
     "max": 10,
-    "average": 5.4,
-    "knownCount": 5,
+    "average": 5.17,
+    "knownCount": 6,
     "unknownCount": 7,
     "buckets": {
       "left": 1,
-      "centerLeft": 0,
+      "centerLeft": 1,
       "center": 3,
       "centerRight": 0,
       "right": 1,
@@ -220,13 +234,14 @@
     }
   },
   "scores": {
-    "coverageDiversity": 60,
+    "coverageDiversity": 80,
     "spectrumBalance": 100,
     "headlineDivergence": 94,
-    "confidence": 84
+    "confidence": 89
   },
   "flags": [
     "Alta cobertura",
+    "Ampla diversidade editorial",
     "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ],

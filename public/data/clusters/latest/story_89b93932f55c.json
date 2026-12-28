@@ -3,18 +3,21 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pyMGNfZEVoR2JTLXQ3WUZDQkJTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pyMGNfZEVoR2JTLXQ3WUZDQkJTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "topic-3",
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "topic-3",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 19
+      "topic-3": 23,
+      "topic-5": 30
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 19,
-    "bestSeedRank": 19,
+    "firstSeenRank": 23,
+    "bestSeedRank": 23,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -24,16 +27,16 @@
   "topicKeywords": [
     "beach",
     "park",
-    "turista",
     "toboágua",
+    "turista",
     "acidente",
     "invalidez"
   ],
   "imageUrl": "https://midias.correio24horas.com.br/2024/01/19/beach-park-no-ceara-1986229.jpg",
   "publishedAt": "2026-12-25T10:00:01+00:00",
-  "updatedAt": "2026-12-28T02:25:14.901673+00:00",
-  "sourceCount": 8,
-  "articleCount": 8,
+  "updatedAt": "2026-12-28T03:24:10.011319+00:00",
+  "sourceCount": 9,
+  "articleCount": 9,
   "articles": [
     {
       "id": "article_199be9c2a5cc",
@@ -44,7 +47,7 @@
       "sourceCanonical": "Jornal Correio",
       "sourceDomain": "correio24horas.com.br",
       "publishedAt": "2026-12-27T21:03:20+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": "https://midias.correio24horas.com.br/2024/01/19/beach-park-no-ceara-1986229.jpg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -72,7 +75,7 @@
       "sourceCanonical": "Metrópoles",
       "sourceDomain": "metropoles.com",
       "publishedAt": "2026-12-27T21:34:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": "https://i.metroimg.com/rDl6l-thaw_aoz7M6TOguE1JHJ7Ooo-kWpuZ1pf9gLY/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/Beach_Park_Fortaleza_CE.jpg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -114,7 +117,7 @@
       "sourceCanonical": "DOL",
       "sourceDomain": "dol.com.br",
       "publishedAt": "2026-12-27T23:42:35+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -134,6 +137,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_05509d5a65f3",
+      "title": "Justiça condena Beach Park a pagar mais de R$ 11 milhões por acidente em toboágua",
+      "description": "A Justiça do Rio de Janeiro condenou o Beach Park, no Ceará, a pagar R$ 11,1 milhões em pensionamento a uma turista que sofreu um acidente...",
+      "url": "https://www.diariodocentrodomundo.com.br/essencial/beach-park-condenado-11-milhoes-acidente-toboagua/",
+      "source": "Diário do Centro do Mundo",
+      "sourceCanonical": "Diário do Centro do Mundo",
+      "sourceDomain": "diariodocentrodomundo.com.br",
+      "publishedAt": "2026-12-28T02:24:41+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": 2,
+      "bucket": "left"
+    },
+    {
       "id": "article_f2f784641ca7",
       "title": "Beach Park é condenado após acidente que causou invalidez permanente a turista",
       "description": "Decisão da Justiça inclui pensão vitalícia e cobertura de despesas médicas após acidente que deixou Flávia com invalidez para o trabalho.",
@@ -149,13 +166,13 @@
     }
   ],
   "spectrum": {
-    "min": 5,
+    "min": 2,
     "max": 6,
-    "average": 5.17,
-    "knownCount": 6,
+    "average": 4.71,
+    "knownCount": 7,
     "unknownCount": 2,
     "buckets": {
-      "left": 0,
+      "left": 1,
       "centerLeft": 0,
       "center": 6,
       "centerRight": 0,
@@ -164,10 +181,10 @@
     }
   },
   "scores": {
-    "coverageDiversity": 20,
-    "spectrumBalance": 19,
-    "headlineDivergence": 73,
-    "confidence": 79
+    "coverageDiversity": 40,
+    "spectrumBalance": 60,
+    "headlineDivergence": 82,
+    "confidence": 84
   },
   "flags": [
     "Manchetes divergentes"
