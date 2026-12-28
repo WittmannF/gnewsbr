@@ -3,22 +3,28 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pwc29mZEVoR3RJNzA2UUtna0RpZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pwc29mZEVoR3RJNzA2UUtna0RpZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-7"
+    "home",
+    "topic-7",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-7"
     ],
     "seedRanks": {
-      "topic-7": 6
+      "home": 4,
+      "topstories": 4,
+      "topic-7": 5
     },
-    "firstSeenSeedPage": "topic-7",
-    "firstSeenRank": 6,
-    "bestSeedRank": 6,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
+    "bestSeedRank": 4,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
-  "title": "Explosões atingem o sul de Beirute; Hezbollah fala em acidente industrial",
+  "title": "Morte de comandante do Hezbollah",
   "summary": "Três explosões potentes abalaram, nesta segunda-feira, o sul de Beirute — reduto do Hezbollah —, provocando incêndios em edifícios e...",
   "topic": "Hezbollah · Israel",
   "topicKeywords": [
@@ -31,7 +37,7 @@
   ],
   "imageUrl": "https://s2-oglobo.glbimg.com/AVpZEq8Os4jjko3KLd68NKxrQsg=/5712x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/u/J/3e76BJQq2twmNdUSIDsw/117298798-firefighters-douse-fires-at-the-site-of-a-large-explosion-in-beiruts-southern-suburbs-ma.jpg",
   "publishedAt": "2026-12-24T08:00:00+00:00",
-  "updatedAt": "2026-12-28T07:32:50.042375+00:00",
+  "updatedAt": "2026-12-28T08:23:54.020785+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -44,24 +50,24 @@
       "sourceCanonical": "O Globo",
       "sourceDomain": "oglobo.globo.com",
       "publishedAt": "2026-12-28T05:37:17+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": "https://s2-oglobo.glbimg.com/AVpZEq8Os4jjko3KLd68NKxrQsg=/5712x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/u/J/3e76BJQq2twmNdUSIDsw/117298798-firefighters-douse-fires-at-the-site-of-a-large-explosion-in-beiruts-southern-suburbs-ma.jpg",
       "spectrumScore": 6,
       "bucket": "center"
     },
     {
-      "id": "article_ea12b5f597d7",
-      "title": "Israel mata comandante do Hezbollah no Líbano e intensifica ofensiva no país",
-      "description": "Eisenkot celebra morte de Mohammed Ali Sharf, conhecido como Abu Issa, e sinaliza continuidade dos ataques.",
-      "url": "https://www1.folha.uol.com.br/mundo/2026/12/israel-mata-comandante-do-hezbollah-no-libano-e-intensifica-ofensiva-no-pais.shtml",
-      "source": "Folha de S.Paulo",
-      "sourceCanonical": "Folha de S.Paulo",
-      "sourceDomain": "www1.folha.uol.com.br",
-      "publishedAt": "2026-12-27T10:45:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": "https://f.i.uol.com.br/fotografia/2026/12/27/17983677386b30e9fa9e5d9_1798367738_3x2_rt.jpg",
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
+      "id": "article_f4ee2cf598e9",
+      "title": "Israel mata mais um comandante do Hezbollah",
+      "description": "O comandante militar do Hezbollah, grupo militante financiado pelo Irã, foi morto no Líbano em um ataque aéreo de Israel.",
+      "url": "https://valor.globo.com/mundo/noticia/2026/12/28/israel-mata-mais-um-comandante-do-hezbollah.ghtml",
+      "source": "Valor Econômico",
+      "sourceCanonical": "Valor Econômico",
+      "sourceDomain": "valor.globo.com",
+      "publishedAt": "2026-12-28T08:00:00+00:00",
+      "postedLabel": "23 minutos atrás",
+      "imageUrl": "https://s2-valor.glbimg.com/pJj3GFYjLO_4iuDwnOKckBCWOP0=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/Z/3/zhKnB3REyWTAL04Zq3qw/foto28int-401-tllibano-a13.jpg",
+      "spectrumScore": 6,
+      "bucket": "center"
     },
     {
       "id": "article_5cdd6a6adafc",
@@ -92,6 +98,20 @@
       "bucket": "left"
     },
     {
+      "id": "article_ea12b5f597d7",
+      "title": "Israel mata comandante do Hezbollah no Líbano e intensifica ofensiva no país",
+      "description": "Eisenkot celebra morte de Mohammed Ali Sharf, conhecido como Abu Issa, e sinaliza continuidade dos ataques.",
+      "url": "https://www1.folha.uol.com.br/mundo/2026/12/israel-mata-comandante-do-hezbollah-no-libano-e-intensifica-ofensiva-no-pais.shtml",
+      "source": "Folha de S.Paulo",
+      "sourceCanonical": "Folha de S.Paulo",
+      "sourceDomain": "www1.folha.uol.com.br",
+      "publishedAt": "2026-12-27T10:45:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
+    },
+    {
       "id": "article_0850e41d0157",
       "title": "Israel lança onda de ataques aéreos no leste do Líbano neste domingo",
       "description": "A ofensiva ocorre um dia após os israelenses terem matado o comandante militar do Hezbollah, grupo apoiado pelo Irã.",
@@ -106,6 +126,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_07b67a5cf6c3",
+      "title": "Israel atinge alvo do Hezbollah em ataque inédito próximo a Beirute, diz Exército",
+      "description": "Segundo autoridade israelense, o alvo seria um integrante de alto escalão da ala militar do Hezbollah na região do Monte Líbano.",
+      "url": "https://www.estadao.com.br/em-alta/internacional/israel-atinge-alvo-do-hezbollah-em-ataque-inedito-proximo-a-beirute-diz-exercito/",
+      "source": "Estadão",
+      "sourceCanonical": "Estadão",
+      "sourceDomain": "estadao.com.br",
+      "publishedAt": "2026-12-24T08:00:00+00:00",
+      "postedLabel": "4 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
       "id": "article_2e7bb6127d8d",
       "title": "Israel realiza novos ataques no Líbano um dia após matar comandante do Hezbollah",
       "description": "Militares afirmaram que a operação buscou impedir a reconstrução da capacidade de produção de mísseis pelo Hezbollah.",
@@ -118,20 +152,6 @@
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
-    },
-    {
-      "id": "article_07b67a5cf6c3",
-      "title": "Israel atinge alvo do Hezbollah em ataque inédito próximo a Beirute, diz Exército",
-      "description": "Segundo autoridade israelense, o alvo seria um integrante de alto escalão da ala militar do Hezbollah na região do Monte Líbano.",
-      "url": "https://www.estadao.com.br/em-alta/internacional/israel-atinge-alvo-do-hezbollah-em-ataque-inedito-proximo-a-beirute-diz-exercito/",
-      "source": "Estadão",
-      "sourceCanonical": "Estadão",
-      "sourceDomain": "estadao.com.br",
-      "publishedAt": "2026-12-24T08:00:00+00:00",
-      "postedLabel": "3 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
     },
     {
       "id": "article_23cbb3e2ad40",
@@ -160,6 +180,20 @@
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
+    },
+    {
+      "id": "article_3bd930269f85",
+      "title": "Vídeo. Líbano: três explosões provocam incêndio nos subúrbios sul de Beirute",
+      "description": "Vídeo. Incêndio e várias explosões atingem subúrbios do sul de Beirute, bastião do Hezbollah; fumo intenso, equipas de emergência,...",
+      "url": "https://pt.euronews.com/video/2026/12/28/libano-tres-explosoes-provocam-incendio-nos-suburbios-sul-de-beirute",
+      "source": "Euronews.com",
+      "sourceCanonical": "Euronews.com",
+      "sourceDomain": "pt.euronews.com",
+      "publishedAt": "2026-12-28T07:52:19+00:00",
+      "postedLabel": "31 minutos atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_936176846a7d",
@@ -246,20 +280,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_66e693326a26",
-      "title": "Ataque israelita mata comandante sénior do Hezbollah no Líbano",
-      "description": "O Hezbollah confirmou que Abu Issa foi morto num ataque na zona de Doha al-Hoss, a sul de Beirute, e que o funeral decorrere na tarde deste...",
-      "url": "https://pt.euronews.com/2026/12/27/ataque-israelita-mata-comandante-senior-do-hezbollah-no-libano",
-      "source": "Euronews.com",
-      "sourceCanonical": "Euronews.com",
-      "sourceDomain": "pt.euronews.com",
-      "publishedAt": "2026-12-27T08:31:38+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_a4464331096e",
       "title": "Ataque de Israel no Líbano mata chefe militar do Hezbollah e amplia tensão na região",
       "description": "Presidente libanês condenou os bombardeios, descrevendo-os como \"inaceitáveis\"",
@@ -300,34 +320,20 @@
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
-    },
-    {
-      "id": "article_1e882c689c2f",
-      "title": "Israel atinge cúpula terrorista do Hezbollah e executa responsável por rearmamento",
-      "description": "As Forças de Defesa de Israel eliminaram Bilal Abu Issa, chefe do Estado-Maior do grupo terrorista Hezbollah, durante uma operação realizada...",
-      "url": "https://diariodopoder.com.br/exteriores/e01-internacional/israel-atinge-cupula-terrorista-do-hezbollah-e-executa-responsavel-por-rearmamento",
-      "source": "Diário do Poder",
-      "sourceCanonical": "Diário do Poder",
-      "sourceDomain": "diariodopoder.com.br",
-      "publishedAt": "2026-12-27T19:28:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 9,
-      "bucket": "right"
     }
   ],
   "spectrum": {
     "min": 1,
     "max": 9,
-    "average": 5.47,
+    "average": 5.32,
     "knownCount": 19,
     "unknownCount": 1,
     "buckets": {
       "left": 2,
       "centerLeft": 3,
-      "center": 8,
+      "center": 9,
       "centerRight": 4,
-      "right": 2,
+      "right": 1,
       "unknown": 1
     }
   },
