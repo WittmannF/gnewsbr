@@ -3,22 +3,31 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lwamFIaEVoR1ZtQkFPRXJ4cEtTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lwamFIaEVoR1ZtQkFPRXJ4cEtTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "home",
+    "topic-3",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "home",
+      "topstories",
+      "topic-3",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 6
+      "home": 4,
+      "topstories": 4,
+      "topic-3": 6,
+      "topic-5": 5
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 6,
-    "bestSeedRank": 6,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
+    "bestSeedRank": 4,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
-  "title": "Notícias sobre El Niño • La Niña",
+  "title": "Efeitos do El Niño devem manter calor intenso em 2027",
   "summary": "Dados de anomalia de temperatura do mar na costas do Peru e do Equador sugerem que o El Niño Costeiro atingiu seu pico.",
   "topic": "Niño · Niña",
   "topicKeywords": [
@@ -27,11 +36,11 @@
     "pode",
     "extremos",
     "calor",
-    "verão"
+    "pico"
   ],
   "imageUrl": "https://f.i.uol.com.br/fotografia/2026/12/22/17979706416b2adad101806_1797970641_3x2_xl.jpg",
   "publishedAt": "2026-12-25T16:21:00+00:00",
-  "updatedAt": "2026-12-29T15:19:23.465944+00:00",
+  "updatedAt": "2026-12-29T16:19:33.815438+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -44,7 +53,7 @@
       "sourceCanonical": "MetSul Meteorologia",
       "sourceDomain": "metsul.com",
       "publishedAt": "2026-12-29T11:03:44+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -114,7 +123,7 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-12-29T13:58:57+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": "https://s02.video.glbimg.com/x720/15369669.jpg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -184,7 +193,7 @@
       "sourceCanonical": "bncamazonas.com.br",
       "sourceDomain": "bncamazonas.com.br",
       "publishedAt": "2026-12-29T10:31:41+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -198,7 +207,7 @@
       "sourceCanonical": "tempo.com",
       "sourceDomain": "meteored.com.br",
       "publishedAt": "2026-12-29T12:06:00+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -206,7 +215,7 @@
     {
       "id": "article_bfe0d69a5b5a",
       "title": "El Niño: cidades em alerta",
-      "description": "El Niño: cidades em alerta. Facebook X WhatsApp LinkedIn · Adicione O Popular como fonte preferencial no Google. Danillo Cunha. 28 de dezembro de 2026 às...",
+      "description": "Assine O Popular Digital. R$ 14,90 Mensais. Assine Agora. Plano anual com cobrança recorrente no valor de R$ 14,90 por mês, e valor total de R$ 178,80 ao...",
       "url": "https://opopular.com.br/opiniao/artigos/el-ni-o-cidades-em-alerta-1.3496131",
       "source": "O Popular",
       "sourceCanonical": "O Popular",
@@ -240,10 +249,24 @@
       "sourceCanonical": "Agrolink",
       "sourceDomain": "agrolink.com.br",
       "publishedAt": "2026-12-29T10:08:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_2a4e58ec3151",
+      "title": "La Niña pode voltar em 2027 após enfraquecimento do El Niño",
+      "description": "Agência norte-americana estima 51% de chance do fenômeno entre julho e setembro; neutralidade predomina no outono brasileiro.",
+      "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-29/la-nia-pode-voltar-em-2027-apos-enfraquecimento-do-el-nio.html",
+      "source": "Portal iG",
+      "sourceCanonical": "Portal iG",
+      "sourceDomain": "ultimosegundo.ig.com.br",
+      "publishedAt": "2026-12-29T12:05:00+00:00",
+      "postedLabel": "4 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_0ace170ded5e",
@@ -260,18 +283,32 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_2a4e58ec3151",
-      "title": "La Niña pode voltar em 2027 após enfraquecimento do El Niño",
-      "description": "Agência norte-americana estima 51% de chance do fenômeno entre julho e setembro; neutralidade predomina no outono brasileiro.",
-      "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-29/la-nia-pode-voltar-em-2027-apos-enfraquecimento-do-el-nio.html",
-      "source": "Portal iG",
-      "sourceCanonical": "Portal iG",
-      "sourceDomain": "ultimosegundo.ig.com.br",
-      "publishedAt": "2026-12-29T12:05:00+00:00",
+      "id": "article_536adfb84d2c",
+      "title": "La Niña em 2027: quando começa, qual é a chance e o que muda no Sul do Brasil",
+      "description": "Projeção da NOAA aponta transição no outono e até 51% de probabilidade de La Niña entre julho e setembro de 2027. 29/12/2026 às 10h04.",
+      "url": "https://ndmais.com.br/tempo/la-nina-em-2027-quando-comeca-e-quais-os-efeitos/",
+      "source": "ND Mais",
+      "sourceCanonical": "ND Mais",
+      "sourceDomain": "ndmais.com.br",
+      "publishedAt": "2026-12-29T13:04:57+00:00",
       "postedLabel": "3 horas atrás",
       "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_3a5d1a0ac56e",
+      "title": "Sai El Niño, entra La Niña? Entenda os fenômenos e o que já se pode prever para o tempo em Santa Maria e região em 2027",
+      "description": "O verão em Santa Maria e na Região Central deve ser marcado por calor, alta umidade e chuva acima da média histórica.",
+      "url": "https://diariosm.com.br/noticias/geral/sai-el-nino-entra-la-nina-entenda-os-fenomenos-e-o-que-ja-se-pode-prever-para-o-tempo-em-santa-maria-e-regiao-em-2027.30901865",
+      "source": "Diário de Santa Maria",
+      "sourceCanonical": "Diário de Santa Maria",
+      "sourceDomain": "diariosm.com.br",
+      "publishedAt": "2026-12-28T20:38:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_258ff6c7e3d7",
@@ -286,34 +323,6 @@
       "imageUrl": null,
       "spectrumScore": 4,
       "bucket": "centerLeft"
-    },
-    {
-      "id": "article_81e23226f30f",
-      "title": "El Niño e canetas emagrecedoras: o que muda no consumo na prática e as oportunidades para o Verão",
-      "description": "O verão 2027 chega com desafios, a combinação de um El Niño de forte intensidade com o avanço do uso de canetas emagrecedoras deve alterar a...",
-      "url": "https://samais.com.br/publicacoes/el-nino-e-canetas-emagrecedoras-mudam-o-consumo-e-exigem-atencao-dos-supermercados-no-verao",
-      "source": "SA+ Ecossistema de Varejo",
-      "sourceCanonical": "SA+ Ecossistema de Varejo",
-      "sourceDomain": "samais.com.br",
-      "publishedAt": "2026-12-28T15:15:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_1c08338dd7a9",
-      "title": "El Niño segue ativo no Oceano Pacífico Equatorial",
-      "description": "De forma geral, as chuvas seguiram frequentes e volumosas no Noroeste, Norte e Nordeste do RS, durante o mês de novembro, inclusive com...",
-      "url": "https://irga.rs.gov.br/el-nino-segue-ativo-no-oceano-pacifico-equatorial",
-      "source": "IRGA",
-      "sourceCanonical": "IRGA",
-      "sourceDomain": "irga.rs.gov.br",
-      "publishedAt": "2026-12-28T14:23:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
     }
   ],
   "spectrum": {
