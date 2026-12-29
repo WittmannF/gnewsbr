@@ -3,36 +3,42 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lNc19EZUVoRkZJQmZCaURMdEdpZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lNc19EZUVoRkZJQmZCaURMdEdpZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "home",
+    "topic-3",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3"
     ],
     "seedRanks": {
-      "topic-3": 3
+      "home": 3,
+      "topstories": 3,
+      "topic-3": 4
     },
-    "firstSeenSeedPage": "topic-3",
+    "firstSeenSeedPage": "home",
     "firstSeenRank": 3,
     "bestSeedRank": 3,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
-  "title": "Milhares de imóveis ficam sem luz no Rio de Janeiro em meio ao calor",
+  "title": "Onda de calor provoca falta de energia no Rio de Janeiro",
   "summary": "A cidade do Rio de Janeiro começou a manhã desta terça (29) com 37.740 clientes sem energia elétrica, segundo dados do painel de ocorrências...",
-  "topic": "Energia · Rio",
+  "topic": "Rio · Energia",
   "topicKeywords": [
-    "energia",
     "rio",
+    "energia",
     "mil",
     "luz",
     "calor",
-    "falta"
+    "onda"
   ],
   "imageUrl": "https://s2-g1.glbimg.com/zNpAivdTR77vYNEEwv4n49_YqQo=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/9/2zy0rZTHW6PN8JBrmhOQ/bdrj-light3.jpeg",
-  "publishedAt": "2026-12-26T14:45:55+00:00",
-  "updatedAt": "2026-12-29T11:18:22.139986+00:00",
-  "sourceCount": 19,
+  "publishedAt": "2026-12-27T15:14:00+00:00",
+  "updatedAt": "2026-12-29T13:18:32.937919+00:00",
+  "sourceCount": 20,
   "articleCount": 20,
   "articles": [
     {
@@ -44,7 +50,7 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-12-29T10:43:15+00:00",
-      "postedLabel": "35 minutos atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": "https://s2-g1.glbimg.com/zNpAivdTR77vYNEEwv4n49_YqQo=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/9/2zy0rZTHW6PN8JBrmhOQ/bdrj-light3.jpeg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -76,6 +82,20 @@
       "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/1-WhatsApp-Image-2026-12-28-at-20.59.13.jpeg?w=1200&h=630&crop=1",
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_b09dbc0bdc30",
+      "title": "DPRJ pede multa diária de R$ 5 milhões contra a concessionária Light",
+      "description": "O Núcleo de Defesa dos Direitos Humanos (Nudedh) da Defensoria Pública do Rio de Janeiro (DPRJ) apresentou nesta segunda-feira (28/12)...",
+      "url": "https://conjur.com.br/2026-dez-29/dprj-pede-multa-diaria-de-r-5-milhoes-contra-a-concessionaria-light/",
+      "source": "Consultor Jurídico",
+      "sourceCanonical": "Consultor Jurídico",
+      "sourceDomain": "conjur.com.br",
+      "publishedAt": "2026-12-29T12:40:31+00:00",
+      "postedLabel": "37 minutos atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_c731225fa104",
@@ -150,7 +170,7 @@
     {
       "id": "article_dfe1e75a3989",
       "title": "Leme e Copacabana ficam sem energia elétrica nesta segunda-feira (28); moradores apontam explosões em bueiros da região",
-      "description": "Moradores já haviam flagrado fumaça saindo de um bueiro em Copacabana, enquanto equipes da Light instalavam geradores na região.",
+      "description": "O bairro do Leme e a região do Lido, em Copacabana, estão sem energia desde as 10h30 desta segunda-feira (28). Além disso, relatos são de que os bairros da...",
       "url": "https://temporealrj.com/leme-copacabana-sem-energia-explosoes-bueiros/",
       "source": "Tempo Real",
       "sourceCanonical": "Tempo Real",
@@ -204,6 +224,34 @@
       "bucket": "unknown"
     },
     {
+      "id": "article_44bc59d8278e",
+      "title": "Light instalará 100 geradores em Copacabana e Ipanema para conter apagões",
+      "description": "A Light anunciou a instalação de 100 geradores em Copacabana e Ipanema, na Zona Sul do Rio, para tentar reduzir os impactos das interrupções...",
+      "url": "https://redemrio.com.br/light-instalara-100-geradores-em-copacabana-e-ipanema-para-conter-apagoes/",
+      "source": "Rede MRio",
+      "sourceCanonical": "Rede MRio",
+      "sourceDomain": "redemrio.com.br",
+      "publishedAt": "2026-12-29T12:37:00+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_1f5f5f81de2d",
+      "title": "Falta de energia no Rio: lotados para o réveillon, hotéis da Zona Sul recorrem a geradores e temem perda de reservas",
+      "description": "Os apagões que têm sido registrados no Leme, Copacabana e outros bairros da Zona Sul não afetou somente o comércio e trouxe transtorno aos...",
+      "url": "https://oglobo.globo.com/rio/noticia/2026/12/29/falta-de-energia-no-rio-lotados-para-o-reveillon-hoteis-da-zona-sul-recorrem-a-geradores-e-temem-perda-de-reservas.ghtml",
+      "source": "O GLOBO",
+      "sourceCanonical": "O Globo",
+      "sourceDomain": "oglobo.globo.com",
+      "publishedAt": "2026-12-29T09:00:00+00:00",
+      "postedLabel": "4 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 6,
+      "bucket": "center"
+    },
+    {
       "id": "article_6a53b044a9bf",
       "title": "Luz acaba até 15 vezes em duas noites e revolta moradores de Vila Valqueire",
       "description": "Interrupções no fornecimento foram relatadas nas noites de 25/12 e 26/12, entre 19h e 1h; morador afirma que já entrou com ação contra a...",
@@ -218,20 +266,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_6e68e4a012e0",
-      "title": "Um ano depois, apagão se repete em Copacabana; no 10º andar, idosa de 97 anos enfrenta calor sem ventilação no Leme",
-      "description": "Moradores da Zona Sul do Rio relatam explosões de bueiros e prejuízos; Light lidera ranking da Aneel com 46 mil pontos sem energia durante...",
-      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/um-ano-depois-falta-de-energia-se-repete-em-copacabana-no-10o-andar-idosa-de-97-anos-enfrenta-calor-sem-ventilacao-no-leme.ghtml",
-      "source": "G1",
-      "sourceCanonical": "G1",
-      "sourceDomain": "g1.globo.com",
-      "publishedAt": "2026-12-29T03:00:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_631ac6a60f89",
       "title": "Sem luz em Niterói e São Gonçalo: mais de 3,3 mil imóveis ficam no escuro",
       "description": "Mapa da concessionária registrava 3.346 imóveis sem energia até o meio-dia deste domingo (27), em meio à onda de calor que eleva o consumo;...",
@@ -241,6 +275,20 @@
       "sourceDomain": "dgrj.com.br",
       "publishedAt": "2026-12-27T22:26:07+00:00",
       "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_69d2c16c197b",
+      "title": "Falta de luz no Rio atinge 42 mil clientes e deixa Copacabana e Ipanema às escuras antes do Réveillon",
+      "description": "Falta de luz no Rio afetava 42 mil clientes na segunda (28). Light culpa o calor, e Defensoria pede multa maior na Justiça.",
+      "url": "https://www.dm.com.br/brasil/falta-de-luz-no-rio-42-mil-clientes-copacabana-ipanema/",
+      "source": "Diário da Manhã",
+      "sourceCanonical": "Diário da Manhã",
+      "sourceDomain": "dm.com.br",
+      "publishedAt": "2026-12-29T09:00:00+00:00",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -260,57 +308,15 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_69d2c16c197b",
-      "title": "Falta de luz no Rio atinge 42 mil clientes e deixa Copacabana e Ipanema às escuras antes do Réveillon",
-      "description": "Falta de luz no Rio afetava 42 mil clientes na segunda (28). Light culpa o calor, e Defensoria pede multa maior na Justiça.",
-      "url": "https://www.dm.com.br/brasil/falta-de-luz-no-rio-42-mil-clientes-copacabana-ipanema/",
-      "source": "Diário da Manhã",
-      "sourceCanonical": "Diário da Manhã",
-      "sourceDomain": "dm.com.br",
-      "publishedAt": "2026-12-29T09:00:00+00:00",
-      "postedLabel": "2 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_86a810121991",
-      "title": "Em meio ao calor recorde, Justiça manda concessionária restabelecer energia no Rio",
-      "description": "Defensoria Pública do Rio de Janeiro determina à concessionária Light o restabelecimento do fornecimento de energia elétrica em até 24...",
-      "url": "https://www.infomoney.com.br/brasil/em-meio-ao-calor-recorde-justica-manda-concessionaria-restabelecer-energia-no-rio/",
-      "source": "InfoMoney",
-      "sourceCanonical": "InfoMoney",
-      "sourceDomain": "infomoney.com.br",
-      "publishedAt": "2026-12-26T14:45:55+00:00",
-      "postedLabel": "2 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
-    },
-    {
-      "id": "article_d63d38d87fa9",
-      "title": "Moradores reclamam sobre falta de energia na Grande Tijuca e na Mangueira",
-      "description": "Moradores da região da Grande Tijuca reclamam que problemas de energia continuam prejudicando residências e comércios da localidade.",
-      "url": "https://grandetijuca.com.br/noticia/10625/moradores-reclamam-sobre-falta-de-energia-na-grande-tijuca-e-na-mangueira.html",
-      "source": "Portal Grande Tijuca",
-      "sourceCanonical": "Portal Grande Tijuca",
-      "sourceDomain": "grandetijuca.com.br",
-      "publishedAt": "2026-12-28T20:46:29+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_161359909e00",
-      "title": "Falta de energia quais são os direitos do consumidor atingido por apagões prolongados",
-      "description": "Especialista explica as obrigações das concessionárias e como buscar ressarcimento pelos prejuízos. Foto: Marcello Casal Jr - Agência Brasil.",
-      "url": "https://diariodepetropolis.com.br/integra/falta-de-energia-quais-sao-os-direitos-do-consumidor-atingido-por-apagoes-prolongados-53659",
-      "source": "Diário de Petrópolis",
-      "sourceCanonical": "Diário de Petrópolis",
-      "sourceDomain": "diariodepetropolis.com.br",
-      "publishedAt": "2026-12-29T03:00:58+00:00",
-      "postedLabel": "hoje",
+      "id": "article_cebfc4774f76",
+      "title": "Mais de 50 mil unidades consumidoras estão sem energia elétrica no Rio",
+      "description": "Mais de 65 mil unidades consumidoras seguem sem fornecimento de energia elétrica em todo o estado do Rio de Janeiro. As informações são da...",
+      "url": "https://www.band.com.br/nacional/rj/mais-de-50-mil-unidades-consumidoras-estao-sem-energia-eletrica-no-rio",
+      "source": "Band",
+      "sourceCanonical": "Band",
+      "sourceDomain": "band.com.br",
+      "publishedAt": "2026-12-29T11:22:20+00:00",
+      "postedLabel": "uma hora atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -319,16 +325,16 @@
   "spectrum": {
     "min": 4,
     "max": 6,
-    "average": 5.1,
-    "knownCount": 10,
-    "unknownCount": 10,
+    "average": 5.11,
+    "knownCount": 9,
+    "unknownCount": 11,
     "buckets": {
       "left": 0,
       "centerLeft": 1,
-      "center": 9,
+      "center": 8,
       "centerRight": 0,
       "right": 0,
-      "unknown": 10
+      "unknown": 11
     }
   },
   "scores": {
