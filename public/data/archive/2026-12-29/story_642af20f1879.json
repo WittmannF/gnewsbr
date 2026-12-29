@@ -3,18 +3,21 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pqNDRQVUVoRmxzSDBVeVdnYkR5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pqNDRQVUVoRmxzSDBVeVdnYkR5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "topic-3",
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "topic-3",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 8
+      "topic-3": 7,
+      "topic-5": 7
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 8,
-    "bestSeedRank": 8,
+    "firstSeenRank": 7,
+    "bestSeedRank": 7,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -25,13 +28,13 @@
     "chuva",
     "temporais",
     "alerta",
+    "ciclone",
     "sul",
-    "rio",
-    "ciclone"
+    "risco"
   ],
-  "imageUrl": "https://s2-g1.glbimg.com/oPkQjg5o_OrmNTSzi1aJfBL8RdI=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/D/IS4YbHRdC9u5RmKwfsZg/g1-31-.jpg",
+  "imageUrl": "https://www.estado.rs.gov.br/upload/recortes/202607/14115322_2294132_GD.jpeg",
   "publishedAt": "2026-12-26T18:52:20+00:00",
-  "updatedAt": "2026-12-29T21:18:53.071517+00:00",
+  "updatedAt": "2026-12-29T22:17:53.385301+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -44,24 +47,38 @@
       "sourceCanonical": "MetSul Meteorologia",
       "sourceDomain": "metsul.com",
       "publishedAt": "2026-12-29T15:23:46+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
     },
     {
-      "id": "article_af739d8bf51d",
+      "id": "article_6a0e612206d1",
       "title": "Centro de Monitoramento da Defesa Civil do Estado atualiza as condições meteeorológicas para os próximos dias no RS",
-      "description": "O Centro de Monitoramento da Defesa Civil estadual atualizou o Aviso Meteorológico para os próximos dias: Nesta segunda-feira (28),...",
-      "url": "https://www.defesacivil.rs.gov.br/centro-de-monitoramento-da-defesa-civil-do-estado-atualiza-as-condicoes-meteeorologicas-para-os-proximos-dias-no-rs",
+      "description": "Nesta terça-feira (29), há condição de tempestades isoladas com queda de granizo e rajadas de vento (que podem superar os 80 km/h) em grande...",
+      "url": "https://www.defesacivil.rs.gov.br/centro-de-monitoramento-da-defesa-civil-do-estado-atualiza-as-condicoes-meteeorologicas-para-os-proximos-dias-no-r-6b33fa240d974",
       "source": "Defesa Civil do Rio Grande do Sul",
       "sourceCanonical": "Defesa Civil do Rio Grande do Sul",
       "sourceDomain": "defesacivil.rs.gov.br",
-      "publishedAt": "2026-12-28T17:02:00+00:00",
-      "postedLabel": "ontem",
+      "publishedAt": "2026-12-29T18:21:00+00:00",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_455dcb87eda5",
+      "title": "Tempestades com granizo, vento e chuva intensa estão previstas para os próximos dias no Estado",
+      "description": "Nesta terça-feira (29/12), a Defesa Civil do Estado, por meio do Centro de Monitoramento, atualizou o Aviso Hidrometeorológico 29/2026,...",
+      "url": "https://www.estado.rs.gov.br/tempestades-com-granizo-vento-e-chuva-intensa-estao-previstas-para-os-proximos-dias-no-estado",
+      "source": "Portal do Estado do Rio Grande do Sul",
+      "sourceCanonical": "Portal do Estado do Rio Grande do Sul",
+      "sourceDomain": "estado.rs.gov.br",
+      "publishedAt": "2026-12-29T20:38:00+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://www.estado.rs.gov.br/upload/recortes/202607/14115322_2294132_GD.jpeg",
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_1d3119bf1ef5",
@@ -72,7 +89,7 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-12-29T18:57:27+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": "https://s2-g1.glbimg.com/oPkQjg5o_OrmNTSzi1aJfBL8RdI=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/D/IS4YbHRdC9u5RmKwfsZg/g1-31-.jpg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -92,34 +109,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_455dcb87eda5",
-      "title": "Tempestades com granizo, vento e chuva intensa estão previstas para os próximos dias no Estado",
-      "description": "Nesta terça-feira (29/12), a Defesa Civil do Estado, por meio do Centro de Monitoramento, atualizou o Aviso Hidrometeorológico 29/2026,...",
-      "url": "https://www.estado.rs.gov.br/tempestades-com-granizo-vento-e-chuva-intensa-estao-previstas-para-os-proximos-dias-no-estado",
-      "source": "Portal do Estado do Rio Grande do Sul",
-      "sourceCanonical": "Portal do Estado do Rio Grande do Sul",
-      "sourceDomain": "estado.rs.gov.br",
-      "publishedAt": "2026-12-29T20:38:00+00:00",
-      "postedLabel": "40 minutos atrás",
-      "imageUrl": "https://www.estado.rs.gov.br/upload/recortes/202607/14115322_2294132_GD.jpeg",
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_693a5cebaaff",
-      "title": "Chuva pode superar 200 mm no Rio Grande do Sul até esta 4ª feira; tempo deve melhorar na virada do ano",
-      "description": "Inmet emitiu aviso de tempestade com grau de severidade Perigo para áreas gaúchas, mas previsão indica redução das instabilidades no estado...",
-      "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/433663-chuva-pode-superar-200-mm-no-rio-grande-do-sul-ate-esta-4-feira-tempo-deve-melhorar-na-virada-do-ano.html",
-      "source": "Notícias Agrícolas",
-      "sourceCanonical": "Notícias Agrícolas",
-      "sourceDomain": "noticiasagricolas.com.br",
-      "publishedAt": "2026-12-29T18:55:26+00:00",
-      "postedLabel": "2 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
-    },
-    {
       "id": "article_000d483fbe8a",
       "title": "RS tem previsão de temporais e acumulados acima de 60mm nesta terça-feira; veja alertas e áreas de risco",
       "description": "A chuva deve atingir boa parte do Rio Grande do Sul nesta terça-feira (29), com risco de temporais e acumulados que podem superar os 60...",
@@ -129,7 +118,7 @@
       "sourceDomain": "gauchazh.clicrbs.com.br",
       "publishedAt": "2026-12-28T23:22:23+00:00",
       "postedLabel": "hoje",
-      "imageUrl": null,
+      "imageUrl": "https://www.rbsdirect.com.br/filestore/4/3/0/8/6/5/5_353fbde7e781b8d/5568034_2946d92dc09abf7.jpg?w=1200&h=675&a=c&version=1575255600",
       "spectrumScore": 5,
       "bucket": "center"
     },
@@ -146,6 +135,20 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_693a5cebaaff",
+      "title": "Chuva pode superar 200 mm no Rio Grande do Sul até esta 4ª feira; tempo deve melhorar na virada do ano",
+      "description": "Inmet emitiu aviso de tempestade com grau de severidade Perigo para áreas gaúchas, mas previsão indica redução das instabilidades no estado...",
+      "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/433663-chuva-pode-superar-200-mm-no-rio-grande-do-sul-ate-esta-4-feira-tempo-deve-melhorar-na-virada-do-ano.html",
+      "source": "Notícias Agrícolas",
+      "sourceCanonical": "Notícias Agrícolas",
+      "sourceDomain": "noticiasagricolas.com.br",
+      "publishedAt": "2026-12-29T18:55:26+00:00",
+      "postedLabel": "3 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
     },
     {
       "id": "article_ab7cd2a5e90b",
@@ -170,35 +173,21 @@
       "sourceCanonical": "Jovem Pan",
       "sourceDomain": "jovempan.com.br",
       "publishedAt": "2026-12-29T19:37:07+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 9,
       "bucket": "right"
     },
     {
-      "id": "article_ab778e85aed6",
-      "title": "Ciclone extratropical gera alerta extremo de ventos de 130 km/h e de temporais severos",
-      "description": "a formação de um ciclone extratropical chama a atenção nos próximos dias por trazer elevado risco para transtornos aos estados do Sul do...",
-      "url": "https://www.meteored.com.br/noticias/previsao/ciclone-extratropical-gera-alerta-extremo-de-ventos-de-130-km-h-e-de-temporais-severos.html",
+      "id": "article_cebb2abd3532",
+      "title": "Ciclone extratropical se forma nas próximas horas: risco elevado de temporais severos; confira a atualização da previsão",
+      "description": "Atualização da previsão mantém a forma do ciclone extratropical e o avanço da frente fria pelo Sul do Brasil. O risco de temporais severos...",
+      "url": "https://www.meteored.com.br/noticias/previsao/ciclone-extratropical-se-forma-nas-proximas-horas-risco-elevado-de-temporais-severos-confira-a-atualizacao-da-previsao.html",
       "source": "tempo.com",
       "sourceCanonical": "tempo.com",
       "sourceDomain": "meteored.com.br",
-      "publishedAt": "2026-12-28T13:53:14+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_d948e93fc32a",
-      "title": "Tapejara está na área de risco meteorológico",
-      "description": "A Defesa Civil do RS alerta para a ocorrência de temporais em diferentes regiões do Estado entre segunda-feira (28) e quarta-feira (30), com...",
-      "url": "https://www.radiotapejara.com.br/noticia/101652/tapejara-esta-na-area-de-risco-meteorologico",
-      "source": "Rádio Tapejara FM",
-      "sourceCanonical": "Rádio Tapejara FM",
-      "sourceDomain": "radiotapejara.com.br",
-      "publishedAt": "2026-12-29T12:01:02+00:00",
-      "postedLabel": "hoje",
+      "publishedAt": "2026-12-29T20:56:35+00:00",
+      "postedLabel": "uma hora atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -218,14 +207,14 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_4c9e58ce5e8c",
-      "title": "Porto Alegre entra em alerta para chuva intensa e rajadas que podem passar de 80 km/h",
-      "description": "Previsão indica 30 mm de chuva nesta terça (29) e outros 20 mm na quarta (30) em Porto Alegre, com risco de granizo, alagamentos e queda de...",
-      "url": "https://agorars.com/agora-no-tempo/porto-alegre-alerta-chuva-intensa-rajadas-vento/",
-      "source": "Agora RS",
-      "sourceCanonical": "Agora RS",
-      "sourceDomain": "agorars.com",
-      "publishedAt": "2026-12-29T14:49:59+00:00",
+      "id": "article_d948e93fc32a",
+      "title": "Tapejara está na área de risco meteorológico",
+      "description": "A Defesa Civil do RS alerta para a ocorrência de temporais em diferentes regiões do Estado entre segunda-feira (28) e quarta-feira (30), com...",
+      "url": "https://www.radiotapejara.com.br/noticia/101652/tapejara-esta-na-area-de-risco-meteorologico",
+      "source": "Rádio Tapejara FM",
+      "sourceCanonical": "Rádio Tapejara FM",
+      "sourceDomain": "radiotapejara.com.br",
+      "publishedAt": "2026-12-29T12:01:02+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
@@ -240,7 +229,7 @@
       "sourceCanonical": "Jornal Repercussão",
       "sourceDomain": "jornalrepercussao.com.br",
       "publishedAt": "2026-12-29T19:13:18+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -274,15 +263,29 @@
       "bucket": "center"
     },
     {
-      "id": "article_42553025ec53",
-      "title": "Notícias - Rio Grande do Sul - Novos episódios de chuva e temporais devem marcar os últimos dias de 2026 no RS",
-      "description": "Na última semana de 2026, os gaúchos de diferentes áreas do Estado devem enfrentar novos episódios de chuva frequente, pancadas intensas e...",
-      "url": "https://farrapo.com.br/noticias-detalhe/9/rio-grande-do-sul/38350/novos-episodios-de-chuva-e-temporais-devem-marcar-os-ultimos-dias-de-2026-no-rs.html",
-      "source": "PORTAL FARRAPO",
-      "sourceCanonical": "PORTAL FARRAPO",
-      "sourceDomain": "farrapo.com.br",
-      "publishedAt": "2026-12-28T12:27:03+00:00",
-      "postedLabel": "ontem",
+      "id": "article_4c9e58ce5e8c",
+      "title": "Porto Alegre entra em alerta para chuva intensa e rajadas que podem passar de 80 km/h",
+      "description": "Previsão indica 30 mm de chuva nesta terça (29) e outros 20 mm na quarta (30) em Porto Alegre, com risco de granizo, alagamentos e queda de...",
+      "url": "https://agorars.com/agora-no-tempo/porto-alegre-alerta-chuva-intensa-rajadas-vento/",
+      "source": "Agora RS",
+      "sourceCanonical": "Agora RS",
+      "sourceDomain": "agorars.com",
+      "publishedAt": "2026-12-29T14:49:59+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_bcf356fcd82b",
+      "title": "Ciclone extratropical coloca 3 estados do Sul em alerta antes do Ano-Novo, com temporais severos e ventos de até 130 km/h",
+      "description": "Ciclone extratropical deve provocar temporais severos no Sul nesta quarta-feira (30), com chuva intensa e ventos de até 130 km/h no RS.",
+      "url": "https://ndmais.com.br/tempo/ciclone-extratropical-temporais-ventos-sul-30-dezembro/",
+      "source": "ND Mais",
+      "sourceCanonical": "ND Mais",
+      "sourceDomain": "ndmais.com.br",
+      "publishedAt": "2026-12-29T18:13:00+00:00",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
