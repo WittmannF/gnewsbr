@@ -3,23 +3,26 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2oxcWRMU0VoSENzUXRGUmNXOEhTZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2oxcWRMU0VoSENzUXRGUmNXOEhTZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3",
-    "topic-5"
+    "home",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3",
+      "home",
+      "topstories",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 2,
-      "topic-5": 2
+      "home": 4,
+      "topstories": 4,
+      "topic-5": 3
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 2,
-    "bestSeedRank": 2,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
+    "bestSeedRank": 3,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Inmet emite alerta vermelho de onda de calor no Brasil",
   "summary": "Temperaturas devem ficar 5 graus acima da média por mais de cinco dias trazendo riscos para a saúde da população; mais de 2 mil municípios...",
@@ -27,15 +30,15 @@
   "topicKeywords": [
     "calor",
     "alerta",
-    "onda",
     "extremo",
-    "cidades",
-    "até"
+    "onda",
+    "até",
+    "inmet"
   ],
   "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/alerta-calor.png?w=1200&h=630&crop=1",
   "publishedAt": "2026-12-26T19:43:48+00:00",
-  "updatedAt": "2026-12-29T07:20:45.420430+00:00",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-29T08:22:35.562350+00:00",
+  "sourceCount": 20,
   "articleCount": 20,
   "articles": [
     {
@@ -49,20 +52,6 @@
       "publishedAt": "2026-12-28T17:27:42+00:00",
       "postedLabel": "hoje",
       "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/alerta-calor.png?w=1200&h=630&crop=1",
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_db21ff26ee53",
-      "title": "Onda de calor: Inmet emite novo aviso vermelho de grande perigo para 15 estados e o DF",
-      "description": "Aviso de grande perigo abrange 2.387 municípios e vale até o fim de quarta-feira (30). O calor intenso deve persistir em boa parte do país...",
-      "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/28/onda-de-calor-inmet-novo-aviso-vermelho-de-grande-perigo.ghtml",
-      "source": "G1",
-      "sourceCanonical": "G1",
-      "sourceDomain": "g1.globo.com",
-      "publishedAt": "2026-12-28T13:55:16+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": "https://s2-g1.glbimg.com/_Yk7w0JcEVlXkuVtZUzm22dHf4Y=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/J/4qNPApRTqR07jSaTRhlw/imagem-cortada.jpg",
       "spectrumScore": 5,
       "bucket": "center"
     },
@@ -81,30 +70,30 @@
       "bucket": "centerLeft"
     },
     {
-      "id": "article_fe3188989fed",
-      "title": "Dias de calor extremo no Brasil passam de 7 para 52 por ano, aponta estudo",
-      "description": "Levantamento do Inpe mostra elevação das temperaturas máximas, mudanças nos regimes de chuva e períodos de estiagem mais prolongados em...",
-      "url": "https://www.cnnbrasil.com.br/nacional/brasil/dias-de-calor-extremo-no-brasil-passam-de-7-para-52-por-ano-aponta-estudo/",
-      "source": "CNN Brasil",
-      "sourceCanonical": "CNN Brasil",
-      "sourceDomain": "cnnbrasil.com.br",
-      "publishedAt": "2026-12-28T20:47:14+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/estudo-calor.png?w=1200&h=630&crop=1",
-      "spectrumScore": 5,
+      "id": "article_6cd0a22ec74d",
+      "title": "Saúde prevê calor extremo em dez municípios e severo em mais de 720",
+      "description": "Diante da onda de calor e temperaturas elevadas decorrentes do El Niño, o ministro da Saúde, Alexandre Padilha, afirmou na segunda-feira...",
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/29/saude-preve-calor-extremo-em-dez-municipios-e-severo-em-mais-de-720.ghtml",
+      "source": "Valor Econômico",
+      "sourceCanonical": "Valor Econômico",
+      "sourceDomain": "valor.globo.com",
+      "publishedAt": "2026-12-29T08:09:53+00:00",
+      "postedLabel": "12 minutos atrás",
+      "imageUrl": "https://s2-valor.glbimg.com/aA6tbsTqkmyUHSo29s52GZfRQlM=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/Q/g/9peyPJSzSgxGiVE8f4qQ/foto29bra-201-calor-a4.jpg",
+      "spectrumScore": 6,
       "bucket": "center"
     },
     {
-      "id": "article_5bc21caa1f7e",
-      "title": "País terá 953 municípios em alerta para excesso de calor nesta semana",
-      "description": "Até o fim do ano, 953 municípios brasileiros devem estar em alerta para o excesso de calor. Segundo o Ministério da Saúde, 751 municípios...",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana",
+      "id": "article_b3649096efc4",
+      "title": "Inmet faz novos alertas: calor intenso, tempestade e baixa umidade",
+      "description": "Onda calor de grande perigo continuará a afetar dez estados e o Distrito Federal até terça-feira.",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade",
       "source": "Agência Brasil",
       "sourceCanonical": "Agência Brasil",
       "sourceDomain": "agenciabrasil.ebc.com.br",
-      "publishedAt": "2026-12-28T18:54:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
+      "publishedAt": "2026-12-27T15:37:00+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": "https://imagens.ebc.com.br/80sDjc4qlPuzjgMqfpgBJAUD0jE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017618_0.jpg?itok=0ANTkHQB",
       "spectrumScore": 5,
       "bucket": "center"
     },
@@ -123,20 +112,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_03e30c3b77ce",
-      "title": "Defesa Civil de SP alerta que onda de calor seguirá por todo o estado, com temperaturas de até 42° e previsão de temporais",
-      "description": "Frente fria deve favorecer temporais entre domingo (27) e segunda-feira (28), com raios, rajadas de vento de até 75 km/h e possibilidade de...",
-      "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-alerta-que-onda-de-calor-seguira-por-todo-estado-com-temperaturas-de-ate-42-e-previsao-de-temporais/",
-      "source": "agenciasp.sp.gov.br",
-      "sourceCanonical": "agenciasp.sp.gov.br",
-      "sourceDomain": "agenciasp.sp.gov.br",
-      "publishedAt": "2026-12-26T19:43:48+00:00",
-      "postedLabel": "2 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_91671103a708",
       "title": "Em MS, ter 15 ondas de calor por ano passou de inédito a rotina",
       "description": "Estudo revela que as ondas de calor em Mato Grosso do Sul se tornaram mais frequentes, longas e intensas nas últimas décadas.",
@@ -146,6 +121,20 @@
       "sourceDomain": "campograndenews.com.br",
       "publishedAt": "2026-12-28T13:55:00+00:00",
       "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_03e30c3b77ce",
+      "title": "Defesa Civil de SP alerta que onda de calor seguirá por todo o estado, com temperaturas de até 42° e previsão de temporais",
+      "description": "Frente fria deve favorecer temporais entre domingo (27) e segunda-feira (28), com raios, rajadas de vento de até 75 km/h e possibilidade de...",
+      "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-alerta-que-onda-de-calor-seguira-por-todo-estado-com-temperaturas-de-ate-42-e-previsao-de-temporais/",
+      "source": "agenciasp.sp.gov.br",
+      "sourceCanonical": "agenciasp.sp.gov.br",
+      "sourceDomain": "agenciasp.sp.gov.br",
+      "publishedAt": "2026-12-26T19:43:48+00:00",
+      "postedLabel": "2 dias atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -179,57 +168,29 @@
       "bucket": "centerRight"
     },
     {
-      "id": "article_6cf03f96ea5c",
-      "title": "Ministério da Saúde prevê calor extremo em dez cidades no Réveillon",
-      "description": "O Ministério da Saúde alerta para calor extremo em dez cidades brasileiras na véspera do Ano Novo. Nove cidades do Piauí e uma do Tocantins...",
-      "url": "https://exame.com/brasil/ministerio-da-saude-preve-calor-extremo-em-dez-cidades-no-reveillon/",
-      "source": "Exame",
-      "sourceCanonical": "Exame Notícias",
-      "sourceDomain": "exame.com",
-      "publishedAt": "2026-12-28T18:24:30+00:00",
+      "id": "article_dfe1b609390d",
+      "title": "Calor deve pôr quase mil cidades brasileiras em alerta na virada do ano",
+      "description": "Projeção do Ministério da Saúde aponta que 953 municípios estarão sob risco até o fim do ano, dez deles em nível extremo.",
+      "url": "https://www.cartacapital.com.br/saude/calor-deve-por-quase-mil-cidades-brasileiras-em-alerta-na-virada-do-ano/",
+      "source": "CartaCapital",
+      "sourceCanonical": "CartaCapital",
+      "sourceDomain": "cartacapital.com.br",
+      "publishedAt": "2026-12-28T19:01:00+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
+      "spectrumScore": 2,
+      "bucket": "left"
     },
     {
-      "id": "article_2edb06d39c22",
-      "title": "Onda de calor persiste e 5 Estados terão alertas para baixa umidade e tempestades",
-      "description": "O Instituto Nacional de Meteorologia (Inmet) prevê grande perigo pela onda de calor intenso neste último domingo do ano, 27.",
-      "url": "https://www.infomoney.com.br/brasil/onda-de-calor-persiste-e-5-estados-terao-alertas-para-baixa-umidade-e-tempestades/",
+      "id": "article_f94bbacae8a4",
+      "title": "Quando acaba a onda de calor? Temperaturas devem seguir elevadas até 2027",
+      "description": "Inmet prorrogou alerta de grande perigo até terça-feira (29); frente fria deve trazer alívio temporário em parte do país.",
+      "url": "https://www.infomoney.com.br/brasil/quando-acaba-a-onda-de-calor-temperaturas-devem-seguir-elevadas-ate-2027/",
       "source": "InfoMoney",
       "sourceCanonical": "InfoMoney",
       "sourceDomain": "infomoney.com.br",
-      "publishedAt": "2026-12-27T14:35:24+00:00",
+      "publishedAt": "2026-12-27T19:34:25+00:00",
       "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
-    },
-    {
-      "id": "article_1458687931dc",
-      "title": "Calor extremo no Brasil: por que as temperaturas estão tão altas neste fim de ano?",
-      "description": "Onda de calor provoca recordes e pode manter os termômetros até 7°C acima da média na virada do ano.",
-      "url": "https://veja.abril.com.br/agenda-verde/calor-extremo-no-brasil-por-que-as-temperaturas-estao-tao-altas-neste-fim-de-ano/",
-      "source": "VEJA",
-      "sourceCanonical": "VEJA",
-      "sourceDomain": "veja.abril.com.br",
-      "publishedAt": "2026-12-28T16:46:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
-    },
-    {
-      "id": "article_b8de6615d3b8",
-      "title": "Calor intenso deve colocar 953 cidades em alerta na virada do ano",
-      "description": "Ministério da Saúde prevê aumento de 97% no número de municípios em alerta até 31 de dezembro e reforça orientações para proteger a...",
-      "url": "https://sbtnews.sbt.com.br/noticia/brasil/calor-intenso-deve-colocar-953-cidades-em-alerta-na-virada-do-ano",
-      "source": "SBT News",
-      "sourceCanonical": "SBT",
-      "sourceDomain": "sbtnews.sbt.com.br",
-      "publishedAt": "2026-12-28T20:55:47+00:00",
-      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
@@ -263,6 +224,34 @@
       "bucket": "center"
     },
     {
+      "id": "article_6cf03f96ea5c",
+      "title": "Ministério da Saúde prevê calor extremo em dez cidades no Réveillon",
+      "description": "O Ministério da Saúde alerta para calor extremo em dez cidades brasileiras na véspera do Ano Novo. Nove cidades do Piauí e uma do Tocantins...",
+      "url": "https://exame.com/brasil/ministerio-da-saude-preve-calor-extremo-em-dez-cidades-no-reveillon/",
+      "source": "Exame",
+      "sourceCanonical": "Exame Notícias",
+      "sourceDomain": "exame.com",
+      "publishedAt": "2026-12-28T18:24:30+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 6,
+      "bucket": "center"
+    },
+    {
+      "id": "article_1458687931dc",
+      "title": "Calor extremo no Brasil: por que as temperaturas estão tão altas neste fim de ano?",
+      "description": "Onda de calor provoca recordes e pode manter os termômetros até 7°C acima da média na virada do ano.",
+      "url": "https://veja.abril.com.br/agenda-verde/calor-extremo-no-brasil-por-que-as-temperaturas-estao-tao-altas-neste-fim-de-ano/",
+      "source": "VEJA",
+      "sourceCanonical": "VEJA",
+      "sourceDomain": "veja.abril.com.br",
+      "publishedAt": "2026-12-28T16:46:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
       "id": "article_4b9fecb46f99",
       "title": "Onda de calor: temperatura no estado de SP atingiu 43,3ºC, diz Defesa Civil",
       "description": "Temperatura foi aferida em Juquiá, no Vale do Ribeira, na véspera de Natal (24/12), segundo levantamento realizado no estado de SP.",
@@ -291,6 +280,20 @@
       "bucket": "unknown"
     },
     {
+      "id": "article_0af6420d13a4",
+      "title": "Inmet emite alerta vermelho de onda de calor em 15 estados",
+      "description": "Aviso de \"grande perigo\" começa quarta (30) e atinge 2.387 municípios, incluindo SP, RJ e DF; órgão também alerta para baixa umidade do ar...",
+      "url": "https://sbtnews.sbt.com.br/noticia/brasil/inmet-emite-alerta-vermelho-de-onda-de-calor-em-15-estados",
+      "source": "SBT News",
+      "sourceCanonical": "SBT",
+      "sourceDomain": "sbtnews.sbt.com.br",
+      "publishedAt": "2026-12-28T18:17:42+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 6,
+      "bucket": "center"
+    },
+    {
       "id": "article_a17334da0e34",
       "title": "Grande ABC integra lista de 2.387 cidades com novo alerta vermelho do Inmet",
       "description": "O alerta vermelho é acionado quando as temperaturas superam a média climatológica em pelo menos 5°C por um período superior a cinco dias...",
@@ -305,33 +308,33 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_dfe1b609390d",
-      "title": "Calor deve pôr quase mil cidades brasileiras em alerta na virada do ano",
-      "description": "Projeção do Ministério da Saúde aponta que 953 municípios estarão sob risco até o fim do ano, dez deles em nível extremo.",
-      "url": "https://www.cartacapital.com.br/saude/calor-deve-por-quase-mil-cidades-brasileiras-em-alerta-na-virada-do-ano/",
-      "source": "CartaCapital",
-      "sourceCanonical": "CartaCapital",
-      "sourceDomain": "cartacapital.com.br",
-      "publishedAt": "2026-12-28T19:01:00+00:00",
+      "id": "article_9b6c67d7eb1f",
+      "title": "Calor extremo ameaça a saúde durante festas de Ano Novo no Paraná",
+      "description": "Com temperaturas que podem superar os 38°C na região Norte do Paraná, o Ministério da Saúde reforçou o alerta para os riscos do calor...",
+      "url": "https://www.bonde.com.br/bondenews/parana/calor-extremo-ameaca-a-saude-durante-festas-de-ano-novo-no-parana",
+      "source": "Bonde",
+      "sourceCanonical": "Bonde",
+      "sourceDomain": "bonde.com.br",
+      "publishedAt": "2026-12-28T19:12:00+00:00",
       "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
+      "spectrumScore": null,
+      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 2,
     "max": 7,
-    "average": 5.47,
-    "knownCount": 15,
-    "unknownCount": 5,
+    "average": 5.57,
+    "knownCount": 14,
+    "unknownCount": 6,
     "buckets": {
       "left": 1,
       "centerLeft": 1,
-      "center": 9,
+      "center": 8,
       "centerRight": 4,
       "right": 0,
-      "unknown": 5
+      "unknown": 6
     }
   },
   "scores": {
@@ -343,6 +346,7 @@
   "flags": [
     "Alta cobertura",
     "Ampla diversidade editorial",
+    "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ],
   "aiSummary": "O Inmet emitiu alerta vermelho de grande perigo para uma onda de calor que deve elevar as temperaturas 5 graus acima da média por mais de cinco dias em mais de dois mil municípios. Um estudo aponta que Mato Grosso do Sul passou de ondas de calor inéditas para 15 eventos por ano.",
