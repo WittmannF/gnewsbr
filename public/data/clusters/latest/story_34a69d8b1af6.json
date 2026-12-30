@@ -3,22 +3,28 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pnMTkzSkVoR0p3S3B2ZWViUFF5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pnMTkzSkVoR0p3S3B2ZWViUFF5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-5"
+    "home",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-5": 1
+      "home": 2,
+      "topstories": 2,
+      "topic-5": 2
     },
-    "firstSeenSeedPage": "topic-5",
-    "firstSeenRank": 1,
-    "bestSeedRank": 1,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 2,
+    "bestSeedRank": 2,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
-  "title": "Notícias sobre EUA • Cuba",
+  "title": "Ataque militar dos EUA contra Cuba",
   "summary": "Embaixador Michael Waltz exige eleições livres, libertação de presos políticos e mudanças nos órgãos de segurança. Leia no Poder360.",
   "topic": "Cuba · Eua",
   "topicKeywords": [
@@ -27,12 +33,12 @@
     "ataque",
     "trump",
     "onu",
-    "havana"
+    "não"
   ],
   "imageUrl": "https://static.poder360.com.br/uploads/2026/12/eua-embaixador-onu-29dez2026-1200x675.jpg",
   "publishedAt": "2026-12-28T11:34:00+00:00",
-  "updatedAt": "2026-12-30T10:25:28.232467+00:00",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-30T11:16:44.914119+00:00",
+  "sourceCount": 15,
   "articleCount": 20,
   "articles": [
     {
@@ -58,7 +64,7 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-12-30T08:00:00+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": "https://s2-g1.glbimg.com/raw9jOrQaudIHvxxWURU8W5bsjc=/3264x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/I/BsIAHgQsu6kqaEpZ2RGw/cubanosfogemdailha.jpg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -72,7 +78,7 @@
       "sourceCanonical": "UOL Notícias",
       "sourceDomain": "noticias.uol.com.br",
       "publishedAt": "2026-12-30T09:15:14+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -86,24 +92,66 @@
       "sourceCanonical": "CNN Brasil",
       "sourceDomain": "cnnbrasil.com.br",
       "publishedAt": "2026-12-30T05:07:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/2026-09-09T234458Z_1_LYNXMPEM8823T_RTROPTP_4_USA-TRUMP-MIGRATION-VISAS.jpg?w=1200&h=630&crop=1",
       "spectrumScore": 5,
       "bucket": "center"
     },
     {
-      "id": "article_4ca7892fa4f5",
-      "title": "Apelo do Papa: Cuba e EUA dialoguem pelo bem do povo cubano",
-      "description": "Ao final da Audiência Geral desta quarta-feira, Leão XIV manifestou profunda preocupação com a situação em Cuba e pediu às autoridades dos...",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-apelo-cuba-eua-audiencia-geral-30-dezembro.html",
-      "source": "Vatican News",
-      "sourceCanonical": "Vatican News",
-      "sourceDomain": "vaticannews.va",
-      "publishedAt": "2026-12-30T09:53:27+00:00",
-      "postedLabel": "31 minutos atrás",
+      "id": "article_d7d8ac2a9ed6",
+      "title": "Ataque a Cuba municia guinada ideológica no Itamaraty e retórica de Lula de olho no Nobel da Paz",
+      "description": "O ataque militar do governo de Donald Trump contra Cuba nesta segunda-feira, 28, caiu como um presente para o discurso político do PT e do...",
+      "url": "https://www.estadao.com.br/politica/coluna-do-estadao/ataque-a-cuba-reforca-guinada-ideologica-no-itamaraty-e-retorica-de-lula-de-olho-no-nobel-da-paz/",
+      "source": "Estadão",
+      "sourceCanonical": "Estadão",
+      "sourceDomain": "estadao.com.br",
+      "publishedAt": "2026-12-29T08:30:00+00:00",
+      "postedLabel": "ontem",
       "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
+      "id": "article_4a3cb1f9d623",
+      "title": "'Se quiserem, EUA entram, mas não sei se saem de Cuba', diz Fernando Morais",
+      "description": "O escritor Fernando Morais, 80, já perdeu as contas de quantas vezes viajou a Cuba —estima que tenham sido mais de 60, considerando que,...",
+      "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/eua-entram-em-cuba-mas-nao-sei-se-conseguem-sair-diz-fernando-morais.htm",
+      "source": "UOL Notícias",
+      "sourceCanonical": "UOL Notícias",
+      "sourceDomain": "noticias.uol.com.br",
+      "publishedAt": "2026-12-29T13:30:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_bf1806ac2110",
+      "title": "Cônsul de Cuba desmente Trump e alerta: ‘Podem entrar, mas talvez não saiam’",
+      "description": "Cônsul de Cuba no Brasil desmente Trump sobre negociações com Havana e alerta para as consequências de uma invasão americana.",
+      "url": "https://iclnoticias.com.br/consul-cuba-desmente-trump-alerta-eua-invasao/",
+      "source": "ICL Notícias",
+      "sourceCanonical": "ICL Notícias",
+      "sourceDomain": "iclnoticias.com.br",
+      "publishedAt": "2026-12-29T02:16:25+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": 2,
+      "bucket": "left"
+    },
+    {
+      "id": "article_d977d751a131",
+      "title": "Militante do MST conta como está Havana após ataque dos EUA",
+      "description": "Eró Silva conversou com a Agência Brasil menos de 24 horas depois do ataque dos Estados Unidos ao país caribenho.",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/militante-do-mst-conta-como-esta-havana-apos-ataque-dos-eua",
+      "source": "Agência Brasil",
+      "sourceCanonical": "Agência Brasil",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "publishedAt": "2026-12-29T11:49:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_abc7a2b6c494",
@@ -162,57 +210,29 @@
       "bucket": "centerLeft"
     },
     {
-      "id": "article_4a3cb1f9d623",
-      "title": "'Se quiserem, EUA entram, mas não sei se saem de Cuba', diz Fernando Morais",
-      "description": "O escritor Fernando Morais, 80, já perdeu as contas de quantas vezes viajou a Cuba —estima que tenham sido mais de 60, considerando que,...",
-      "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/eua-entram-em-cuba-mas-nao-sei-se-conseguem-sair-diz-fernando-morais.htm",
-      "source": "UOL Notícias",
-      "sourceCanonical": "UOL Notícias",
-      "sourceDomain": "noticias.uol.com.br",
-      "publishedAt": "2026-12-29T13:30:00+00:00",
-      "postedLabel": "hoje",
+      "id": "article_c7b0eec78440",
+      "title": "Papa Leão XIV pede diálogo entre EUA e Cuba: 'É mais urgente do que nunca'",
+      "description": "Em primeira manifestação do Vaticano após ofensiva americana, Leão XIV defendeu o respeito à soberania de Cuba e disse acompanhar a situação...",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/papa-leao-xiv-eua-cuba.ghtml",
+      "source": "G1",
+      "sourceCanonical": "G1",
+      "sourceDomain": "g1.globo.com",
+      "publishedAt": "2026-12-30T10:24:53+00:00",
+      "postedLabel": "uma hora atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
     },
     {
-      "id": "article_d977d751a131",
-      "title": "Militante do MST conta como está Havana após ataque dos EUA",
-      "description": "Eró Silva conversou com a Agência Brasil menos de 24 horas depois do ataque dos Estados Unidos ao país caribenho.",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/militante-do-mst-conta-como-esta-havana-apos-ataque-dos-eua",
-      "source": "Agência Brasil",
-      "sourceCanonical": "Agência Brasil",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "publishedAt": "2026-12-29T11:49:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_829453b4b6ce",
-      "title": "\"Ataque a Cuba será um bumerangue para Trump\", diz ex-embaixador do Brasil em Havana",
-      "description": "Ao NeoFeed, Cesário Melantonio Neto diz que ação militar dos EUA em Havana ocorre no momento de enfraquecimento político de Trump. O...",
-      "url": "https://neofeed.com.br/economia/ataque-a-cuba-sera-um-bumerangue-para-trump-diz-ex-embaixador-do-brasil-em-havana/",
-      "source": "NeoFeed",
-      "sourceCanonical": "NeoFeed",
-      "sourceDomain": "neofeed.com.br",
-      "publishedAt": "2026-12-29T15:15:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_3849b8624ef0",
-      "title": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba após ataque americano",
-      "description": "O Papa Leão XIV expressou sua preocupação sobre o recente ataque dos Estados Unidos a Cuba em declarações a peregrinos no Vaticano nesta...",
-      "url": "https://www.gazetadopovo.com.br/mundo/papa-leao-xiv-pede-dialogo-urgente-entre-eua-e-cuba-apos-ataque-americano/",
+      "id": "article_698f28b76098",
+      "title": "Lula telefona para ditador cubano e governistas pressionam Congresso dos EUA",
+      "description": "O presidente Luiz Inácio Lula da Silva telefonou para o ditador cubano Miguel Díaz-Canel na terça-feira (29) para manifestar solidariedade...",
+      "url": "https://www.gazetadopovo.com.br/cafe-com-a-gazeta/lula-telefona-para-ditador-cubano-e-governistas-pressionam-congresso-dos-eua/",
       "source": "Gazeta do Povo",
       "sourceCanonical": "Gazeta do Povo",
       "sourceDomain": "gazetadopovo.com.br",
-      "publishedAt": "2026-12-30T10:07:00+00:00",
-      "postedLabel": "18 minutos atrás",
+      "publishedAt": "2026-12-30T08:48:00+00:00",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 8,
       "bucket": "centerRight"
@@ -246,18 +266,18 @@
       "bucket": "center"
     },
     {
-      "id": "article_d7d8ac2a9ed6",
-      "title": "Ataque a Cuba municia guinada ideológica no Itamaraty e retórica de Lula de olho no Nobel da Paz",
-      "description": "O ataque militar do governo de Donald Trump contra Cuba nesta segunda-feira, 28, caiu como um presente para o discurso político do PT e do...",
-      "url": "https://www.estadao.com.br/politica/coluna-do-estadao/ataque-a-cuba-reforca-guinada-ideologica-no-itamaraty-e-retorica-de-lula-de-olho-no-nobel-da-paz/",
-      "source": "Estadão",
-      "sourceCanonical": "Estadão",
-      "sourceDomain": "estadao.com.br",
-      "publishedAt": "2026-12-29T08:30:00+00:00",
-      "postedLabel": "ontem",
+      "id": "article_829453b4b6ce",
+      "title": "\"Ataque a Cuba será um bumerangue para Trump\", diz ex-embaixador do Brasil em Havana",
+      "description": "Ao NeoFeed, Cesário Melantonio Neto diz que ação militar dos EUA em Havana ocorre no momento de enfraquecimento político de Trump. O...",
+      "url": "https://neofeed.com.br/economia/ataque-a-cuba-sera-um-bumerangue-para-trump-diz-ex-embaixador-do-brasil-em-havana/",
+      "source": "NeoFeed",
+      "sourceCanonical": "NeoFeed",
+      "sourceDomain": "neofeed.com.br",
+      "publishedAt": "2026-12-29T15:15:00+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_bee7081dcf1c",
@@ -272,20 +292,6 @@
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
-    },
-    {
-      "id": "article_a76a79c8643e",
-      "title": "O que Lula falou para o presidente de Cuba em telefonema após o ataque dos EUA",
-      "description": "Em conversa com o líder cubano, petista voltou a criticar a atuação do Conselho de Segurança da ONU.",
-      "url": "https://veja.abril.com.br/mundo/o-que-lula-falou-para-o-presidente-de-cuba-em-telefonema-apos-o-ataque-dos-eua/",
-      "source": "VEJA",
-      "sourceCanonical": "VEJA",
-      "sourceDomain": "veja.abril.com.br",
-      "publishedAt": "2026-12-30T00:00:05+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
     },
     {
       "id": "article_be53bdfe1bbe",
@@ -319,16 +325,16 @@
   "spectrum": {
     "min": 2,
     "max": 8,
-    "average": 4.83,
-    "knownCount": 18,
-    "unknownCount": 2,
+    "average": 4.58,
+    "knownCount": 19,
+    "unknownCount": 1,
     "buckets": {
-      "left": 3,
+      "left": 4,
       "centerLeft": 2,
-      "center": 10,
-      "centerRight": 3,
+      "center": 11,
+      "centerRight": 2,
       "right": 0,
-      "unknown": 2
+      "unknown": 1
     }
   },
   "scores": {

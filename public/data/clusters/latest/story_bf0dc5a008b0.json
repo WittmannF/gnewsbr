@@ -12,12 +12,12 @@
       "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 24,
-      "topic-5": 34
+      "topic-3": 36,
+      "topic-5": 42
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 24,
-    "bestSeedRank": 24,
+    "firstSeenRank": 36,
+    "bestSeedRank": 36,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -33,8 +33,8 @@
     "caso"
   ],
   "imageUrl": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png",
-  "publishedAt": "2026-12-23T03:00:00+00:00",
-  "updatedAt": "2026-12-30T10:19:40.170829+00:00",
+  "publishedAt": "2026-12-22T20:28:00+00:00",
+  "updatedAt": "2026-12-30T11:19:41.443221+00:00",
   "sourceCount": 19,
   "articleCount": 20,
   "articles": [
@@ -75,7 +75,7 @@
       "sourceCanonical": "Valor Econômico",
       "sourceDomain": "valor.globo.com",
       "publishedAt": "2026-12-30T08:00:01+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png",
       "spectrumScore": 6,
       "bucket": "center"
@@ -117,7 +117,7 @@
       "sourceCanonical": "Gazeta do Povo",
       "sourceDomain": "gazetadopovo.com.br",
       "publishedAt": "2026-12-27T11:00:00+00:00",
-      "postedLabel": "2 dias atrás",
+      "postedLabel": "3 dias atrás",
       "imageUrl": "https://media.gazetadopovo.com.br/2020/09/09153721/stf-fachada-marcello-casal-jr-abr-3.jpg",
       "spectrumScore": 8,
       "bucket": "centerRight"
@@ -145,7 +145,7 @@
       "sourceCanonical": "Valor Investe",
       "sourceDomain": "valorinveste.globo.com",
       "publishedAt": "2026-12-30T08:00:01+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -249,20 +249,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_288e644339d5",
-      "title": "“Essa demora é prejudicial ao tribunal”, afirma Fachin sobre indicação para o STF",
-      "description": "Edson Fachin afirma que a demora na indicação do substituto de Barroso prejudica o STF e pode gerar acúmulo de processos para o novo...",
-      "url": "https://98fmnatal.com.br/manchete/fachin-demora-indicacao-novo-ministro-prejudica-stf/430609/",
-      "source": "Portal 98 FM Natal",
-      "sourceCanonical": "Portal 98 FM Natal",
-      "sourceDomain": "98fmnatal.com.br",
-      "publishedAt": "2026-12-27T23:08:00+00:00",
-      "postedLabel": "2 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_55b07722a050",
       "title": "Retrospectiva 2026 no STF: o Supremo entre a crise de credibilidade e o protagonismo político",
       "description": "A crise ganhou uma dimensão ainda mais preocupante quando as divergências deixaram de ser apenas externas e passaram a envolver os próprios...",
@@ -317,31 +303,46 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_3ab7e52ea047",
+      "title": "‘Interesse próprio, político e corrupção’: Max Telesca traça panorama sobre a crise no Judiciário",
+      "description": "Ao fazer um balanço sobre a atuação do Poder Judiciário brasileiro e, em especial, do Supremo Tribunal Federal (STF), a discussão central...",
+      "url": "https://www.brasildefato.com.br/2026/12/22/interesse-proprio-politico-e-corrupcao-max-telesca-traca-panorama-sobre-a-crise-no-judiciario/",
+      "source": "Brasil de Fato",
+      "sourceCanonical": "Brasil de Fato",
+      "sourceDomain": "brasildefato.com.br",
+      "publishedAt": "2026-12-22T20:28:00+00:00",
+      "postedLabel": "7 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": 2,
+      "bucket": "left"
     }
   ],
   "spectrum": {
-    "min": 5,
+    "min": 2,
     "max": 9,
-    "average": 6.67,
-    "knownCount": 9,
-    "unknownCount": 11,
+    "average": 6.2,
+    "knownCount": 10,
+    "unknownCount": 10,
     "buckets": {
-      "left": 0,
+      "left": 1,
       "centerLeft": 0,
       "center": 4,
       "centerRight": 4,
       "right": 1,
-      "unknown": 11
+      "unknown": 10
     }
   },
   "scores": {
-    "coverageDiversity": 60,
-    "spectrumBalance": 68,
-    "headlineDivergence": 82,
+    "coverageDiversity": 80,
+    "spectrumBalance": 100,
+    "headlineDivergence": 91,
     "confidence": 95
   },
   "flags": [
     "Alta cobertura",
+    "Ampla diversidade editorial",
     "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ],
