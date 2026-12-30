@@ -3,23 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lGdmNYaEVoSHNRRGtIRENBYU95Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lGdmNYaEVoSHNRRGtIRENBYU95Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-3",
-    "topic-5"
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
+      "home": 4,
+      "topstories": 4,
       "topic-3": 1,
-      "topic-5": 5
+      "topic-5": 4
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 1,
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
     "bestSeedRank": 1,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Governo Lula pede aplicação da Lei da Reciprocidade contra a Europa",
   "summary": "Medida brasileira é resposta às restrições do bloco às exportações de carne de aves e mel. Leia no Poder360.",
@@ -29,12 +35,12 @@
     "lei",
     "união",
     "europeia",
-    "inicia",
-    "processo"
+    "lula",
+    "inicia"
   ],
   "imageUrl": "https://static.poder360.com.br/uploads/2026/12/fachada-itamaraty-29dez26-1200x675.jpg",
   "publishedAt": "2026-12-28T11:15:56+00:00",
-  "updatedAt": "2026-12-30T01:19:23.163486+00:00",
+  "updatedAt": "2026-12-30T02:22:51.052969+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -47,7 +53,7 @@
       "sourceCanonical": "Poder360",
       "sourceDomain": "poder360.com.br",
       "publishedAt": "2026-12-29T21:48:14+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": "https://static.poder360.com.br/uploads/2026/12/fachada-itamaraty-29dez26-1200x675.jpg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -67,32 +73,46 @@
       "bucket": "center"
     },
     {
-      "id": "article_42edddb3d3da",
-      "title": "Brasil aciona Lei da Reciprocidade contra União Europeia",
-      "description": "O governo brasileiro informou, nesta terça-feira (29), que acionou mecanismos previstos na Lei da Reciprocidade Econômica para adoção de...",
-      "url": "https://economia.ig.com.br/2026-12-29/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia.html",
-      "source": "iG Economia",
-      "sourceCanonical": "iG Economia",
-      "sourceDomain": "economia.ig.com.br",
-      "publishedAt": "2026-12-30T00:48:00+00:00",
-      "postedLabel": "31 minutos atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
+      "id": "article_bfe0450870cc",
+      "title": "Governo Lula aciona Lei da Reciprocidade contra restrições da União Europeia à carne brasileira",
+      "description": "Governo contesta decisão do bloco de retirar o Brasil da lista de exportadores autorizados de carne, aves e mel.",
+      "url": "https://www.gazetadopovo.com.br/economia/governo-lula-aciona-lei-da-reciprocidade-contra-restricoes-da-uniao-europeia-a-carne-brasileira/",
+      "source": "Gazeta do Povo",
+      "sourceCanonical": "Gazeta do Povo",
+      "sourceDomain": "gazetadopovo.com.br",
+      "publishedAt": "2026-12-30T02:06:00+00:00",
+      "postedLabel": "16 minutos atrás",
+      "imageUrl": "https://media.gazetadopovo.com.br/2026/11/27175937/carne-brasileira-franca-criticas-1.jpg",
+      "spectrumScore": 8,
+      "bucket": "centerRight"
     },
     {
-      "id": "article_57d960d64a0b",
-      "title": "Brasil vai acionar lei de reciprocidade contra UE por restrição a carne de aves",
-      "description": "Governo alega falta de transparência e previsibilidade, bem como o tratamento discriminatório por parte dos europeus.",
-      "url": "https://globorural.globo.com/pecuaria/aves/noticia/2026/12/brasil-vai-acionar-lei-de-reciprocidade-contra-ue-por-restricao-a-carne-de-aves-e-mel.ghtml",
-      "source": "Globo Rural",
-      "sourceCanonical": "Globo Rural",
-      "sourceDomain": "globorural.globo.com",
-      "publishedAt": "2026-12-29T20:29:39+00:00",
-      "postedLabel": "4 horas atrás",
+      "id": "article_42fdb679657b",
+      "title": "Brasil aciona Lei da Reciprocidade contra União Europeia",
+      "description": "O governo brasileiro informou, nesta terça-feira (29), que acionou mecanismos previstos na Lei da Reciprocidade Econômica para adoção de...",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+      "source": "Agência Brasil",
+      "sourceCanonical": "Agência Brasil",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "publishedAt": "2026-12-29T22:58:00+00:00",
+      "postedLabel": "3 horas atrás",
+      "imageUrl": "https://imagens.ebc.com.br/uI1bK2NMQFwUKbfTJLsSjiQkw1w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2019-03-06t091520z_360526764_rc1ad7fa4d00_rtrmadp_3_britain-eu-commission.jpg?itok=aV_bYQNe",
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_64cbc4a9b218",
+      "title": "Governo Lula inicia processo para retaliar União Europeia após veto ao frango e ao mel",
+      "description": "O governo do presidente Luiz Inácio Lula da Silva (PT) deu o primeiro passo para aplicar a Lei de Reciprocidade Econômica contra a União...",
+      "url": "https://exame.com/brasil/governo-lula-inicia-processo-para-retaliar-uniao-europeia-apos-veto-ao-frango-e-ao-mel/",
+      "source": "Exame",
+      "sourceCanonical": "Exame Notícias",
+      "sourceDomain": "exame.com",
+      "publishedAt": "2026-12-29T20:04:24+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
+      "spectrumScore": 6,
+      "bucket": "center"
     },
     {
       "id": "article_c2f9699d2dbc",
@@ -103,10 +123,24 @@
       "sourceCanonical": "CNN Brasil",
       "sourceDomain": "cnnbrasil.com.br",
       "publishedAt": "2026-12-29T20:37:58+00:00",
-      "postedLabel": "4 horas atrás",
-      "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/ChatGPT-Image-27-de-mai.-de-2026-08_52_12.png?w=1200&h=630&crop=1",
+      "postedLabel": "5 horas atrás",
+      "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_57d960d64a0b",
+      "title": "Brasil vai acionar lei de reciprocidade contra UE por restrição a carne de aves",
+      "description": "Governo alega falta de transparência e previsibilidade, bem como o tratamento discriminatório por parte dos europeus.",
+      "url": "https://globorural.globo.com/pecuaria/aves/noticia/2026/12/brasil-vai-acionar-lei-de-reciprocidade-contra-ue-por-restricao-a-carne-de-aves-e-mel.ghtml",
+      "source": "Globo Rural",
+      "sourceCanonical": "Globo Rural",
+      "sourceDomain": "globorural.globo.com",
+      "publishedAt": "2026-12-29T20:29:39+00:00",
+      "postedLabel": "5 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_1a53265a83d6",
@@ -117,24 +151,10 @@
       "sourceCanonical": "Governo Federal",
       "sourceDomain": "gov.br",
       "publishedAt": "2026-12-29T19:34:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_9dcdfee85bee",
-      "title": "Brasil inicia processo de reciprocidade contra UE por embargo a carnes e mel",
-      "description": "O Ministério das Relações Exteriores e o Ministério da Agricultura e Pecuária apresentaram na segunda-feira um pedido conjunto para iniciar...",
-      "url": "https://www.infomoney.com.br/economia/brasil-inicia-procedimentos-para-acionar-a-lei-de-reciprocidade-contra-a-ue/",
-      "source": "InfoMoney",
-      "sourceCanonical": "InfoMoney",
-      "sourceDomain": "infomoney.com.br",
-      "publishedAt": "2026-12-29T21:20:27+00:00",
-      "postedLabel": "3 horas atrás",
-      "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2025/02/2025-02-03T130208Z_1_LYNXMPEL120H8_RTROPTP_4_BRAZIL-SOY.jpg",
-      "spectrumScore": 6,
-      "bucket": "center"
     },
     {
       "id": "article_efb1dd6fef00",
@@ -145,24 +165,24 @@
       "sourceCanonical": "Estadão",
       "sourceDomain": "estadao.com.br",
       "publishedAt": "2026-12-29T20:24:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
     },
     {
-      "id": "article_59d892b5acc7",
-      "title": "Governo pede aplicação da Lei de Reciprocidade contra União Europeia",
-      "description": "Os ministérios das Relações Exteriores e da Agricultura pediram a abertura do procedimento para aplicar contramedidas provisórias à União...",
-      "url": "https://veja.abril.com.br/brasil/governo-pede-aplicacao-da-lei-de-reciprocidade-contra-uniao-europeia/",
-      "source": "VEJA",
-      "sourceCanonical": "VEJA",
-      "sourceDomain": "veja.abril.com.br",
-      "publishedAt": "2026-12-29T20:02:40+00:00",
+      "id": "article_9dcdfee85bee",
+      "title": "Brasil inicia processo de reciprocidade contra UE por embargo a carnes e mel",
+      "description": "O Ministério das Relações Exteriores e o Ministério da Agricultura e Pecuária apresentaram na segunda-feira um pedido conjunto para iniciar...",
+      "url": "https://www.infomoney.com.br/economia/brasil-inicia-procedimentos-para-acionar-a-lei-de-reciprocidade-contra-a-ue/",
+      "source": "InfoMoney",
+      "sourceCanonical": "InfoMoney",
+      "sourceDomain": "infomoney.com.br",
+      "publishedAt": "2026-12-29T21:20:27+00:00",
       "postedLabel": "5 horas atrás",
       "imageUrl": null,
-      "spectrumScore": 7,
-      "bucket": "centerRight"
+      "spectrumScore": 6,
+      "bucket": "center"
     },
     {
       "id": "article_d6c4a853d305",
@@ -173,7 +193,7 @@
       "sourceCanonical": "GZH",
       "sourceDomain": "gauchazh.clicrbs.com.br",
       "publishedAt": "2026-12-29T20:26:51+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -193,18 +213,18 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_64cbc4a9b218",
-      "title": "Governo Lula inicia processo para retaliar União Europeia após veto ao frango e ao mel",
-      "description": "O governo do presidente Luiz Inácio Lula da Silva (PT) deu o primeiro passo para aplicar a Lei de Reciprocidade Econômica contra a União...",
-      "url": "https://exame.com/brasil/governo-lula-inicia-processo-para-retaliar-uniao-europeia-apos-veto-ao-frango-e-ao-mel/",
-      "source": "Exame",
-      "sourceCanonical": "Exame Notícias",
-      "sourceDomain": "exame.com",
-      "publishedAt": "2026-12-29T20:04:24+00:00",
-      "postedLabel": "5 horas atrás",
+      "id": "article_59d892b5acc7",
+      "title": "Governo pede aplicação da Lei de Reciprocidade contra União Europeia",
+      "description": "Os ministérios das Relações Exteriores e da Agricultura pediram a abertura do procedimento para aplicar contramedidas provisórias à União...",
+      "url": "https://veja.abril.com.br/brasil/governo-pede-aplicacao-da-lei-de-reciprocidade-contra-uniao-europeia/",
+      "source": "VEJA",
+      "sourceCanonical": "VEJA",
+      "sourceDomain": "veja.abril.com.br",
+      "publishedAt": "2026-12-29T20:02:40+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
+      "spectrumScore": 7,
+      "bucket": "centerRight"
     },
     {
       "id": "article_5c6f64d7eba3",
@@ -215,7 +235,7 @@
       "sourceCanonical": "Jovem Pan",
       "sourceDomain": "jovempan.com.br",
       "publishedAt": "2026-12-29T20:57:54+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": 9,
       "bucket": "right"
@@ -229,24 +249,10 @@
       "sourceCanonical": "Metrópoles",
       "sourceDomain": "metropoles.com",
       "publishedAt": "2026-12-29T22:04:00+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
-    },
-    {
-      "id": "article_14c3a7b5ef7b",
-      "title": "Brasil busca adotar medidas recíprocas contra UE por veto às suas carnes",
-      "description": "O Brasil acionou nesta terça-feira (29) um mecanismo para impor medidas recíprocas à União Europeia em resposta ao veto \"injustificado\" à...",
-      "url": "https://www.folhape.com.br/economia/brasil-busca-adotar-medidas-reciprocas-contra-ue-por-veto-as-suas/532155/",
-      "source": "Folha de Pernambuco",
-      "sourceCanonical": "Folha de Pernambuco",
-      "sourceDomain": "folhape.com.br",
-      "publishedAt": "2026-12-29T22:58:00+00:00",
-      "postedLabel": "2 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
     },
     {
       "id": "article_9a8c13946f8e",
@@ -257,24 +263,24 @@
       "sourceCanonical": "Notícias Agrícolas",
       "sourceDomain": "noticiasagricolas.com.br",
       "publishedAt": "2026-12-29T20:00:41+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
     },
     {
-      "id": "article_4135811fd961",
-      "title": "Brasil aciona Lei da Reciprocidade contra União Europeia",
-      "description": "O Brasil acionou nesta terça-feira (29) a Lei da Reciprocidade Econômica para aplicar contramedidas provisórias contra a União Europeia.",
-      "url": "https://www.tribunapr.com.br/noticias/economia/brasil-adota-contramedidas-contra-uniao-europeia-por-restricoes-comerciais/",
-      "source": "Tribuna do Paraná",
-      "sourceCanonical": "Tribuna do Paraná",
-      "sourceDomain": "tribunapr.com.br",
-      "publishedAt": "2026-12-29T23:07:00+00:00",
-      "postedLabel": "2 horas atrás",
+      "id": "article_14c3a7b5ef7b",
+      "title": "Brasil busca adotar medidas recíprocas contra UE por veto às suas carnes",
+      "description": "O Brasil acionou nesta terça-feira (29) um mecanismo para impor medidas recíprocas à União Europeia em resposta ao veto \"injustificado\" à...",
+      "url": "https://www.folhape.com.br/economia/brasil-busca-adotar-medidas-reciprocas-contra-ue-por-veto-as-suas/532155/",
+      "source": "Folha de Pernambuco",
+      "sourceCanonical": "Folha de Pernambuco",
+      "sourceDomain": "folhape.com.br",
+      "publishedAt": "2026-12-29T22:58:00+00:00",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
     },
     {
       "id": "article_3ee4380c71c5",
@@ -285,7 +291,7 @@
       "sourceCanonical": "Brasil de Fato",
       "sourceDomain": "brasildefato.com.br",
       "publishedAt": "2026-12-30T00:02:00+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
@@ -299,39 +305,39 @@
       "sourceCanonical": "SBT",
       "sourceDomain": "sbtnews.sbt.com.br",
       "publishedAt": "2026-12-29T20:20:08+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 6,
       "bucket": "center"
     },
     {
-      "id": "article_f4641d310078",
-      "title": "Brasil prepara possível retaliação comercial à União Europeia por restrições ao agro",
-      "description": "Brasil aciona Lei de Reciprocidade Econômica para avaliar resposta às barreiras da União Europeia contra exportações de frango e mel.",
-      "url": "https://istoe.com.br/brasil-retaliacao-uniao-europeia-restricoes-frango-mel",
-      "source": "ISTOÉ Independente",
-      "sourceCanonical": "ISTOÉ Independente",
-      "sourceDomain": "istoe.com.br",
-      "publishedAt": "2026-12-29T23:21:02+00:00",
-      "postedLabel": "uma hora atrás",
+      "id": "article_aa8dceaa9a63",
+      "title": "Brasil decide acionar Lei de Reciprocidade contra a UE por suspensões de carnes e mel",
+      "description": "Medida foi aplaudida por ABPA e Abiec; bloco europeu manteve restrições mesmo após auditoria ter atestado qualidade sanitária brasileira.",
+      "url": "https://www.canalrural.com.br/pecuaria/brasil-decide-acionar-lei-de-reciprocidade-contra-a-ue-por-suspensoes-de-carnes-e-mel/",
+      "source": "Canal Rural",
+      "sourceCanonical": "Canal Rural",
+      "sourceDomain": "canalrural.com.br",
+      "publishedAt": "2026-12-29T21:40:14+00:00",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
+      "spectrumScore": 6,
+      "bucket": "center"
     }
   ],
   "spectrum": {
     "min": 2,
     "max": 9,
-    "average": 5.64,
-    "knownCount": 14,
-    "unknownCount": 6,
+    "average": 5.76,
+    "knownCount": 17,
+    "unknownCount": 3,
     "buckets": {
       "left": 1,
       "centerLeft": 1,
-      "center": 8,
-      "centerRight": 3,
+      "center": 10,
+      "centerRight": 4,
       "right": 1,
-      "unknown": 6
+      "unknown": 3
     }
   },
   "scores": {
@@ -343,7 +349,6 @@
   "flags": [
     "Alta cobertura",
     "Ampla diversidade editorial",
-    "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ],
   "aiSummary": "O governo brasileiro iniciou processo para aplicar a Lei de Reciprocidade contra a União Europeia, em resposta às restrições do bloco às exportações de carne de aves e mel. A medida contesta a manutenção injustificada das barreiras e solicita a adoção de contramedidas provisórias.",
@@ -367,6 +372,18 @@
     {
       "source": "SBT News",
       "url": "https://sbtnews.sbt.com.br/noticia/economia/brasil-inicia-processo-para-acionar-lei-de-reciprocidade-contra-ue"
+    }
+  ],
+  "aiDetails": [
+    {
+      "text": "Em votação realizada em 9 de dezembro, a proposta da Comissão Europeia para autorizar a retomada das importações de carne de aves e mel não obteve maioria qualificada; seis países se abstiveram.",
+      "source": "Exame",
+      "url": "https://exame.com/brasil/governo-lula-inicia-processo-para-retaliar-uniao-europeia-apos-veto-ao-frango-e-ao-mel/"
+    },
+    {
+      "text": "A ABIEC, em conjunto com a CNA e certificadoras, desenvolveu protocolo privado aprovado pelo Ministério da Agricultura, com adesão de 100% das indústrias exportadoras.",
+      "source": "Globo Rural",
+      "url": "https://globorural.globo.com/pecuaria/aves/noticia/2026/12/brasil-vai-acionar-lei-de-reciprocidade-contra-ue-por-restricao-a-carne-de-aves-e-mel.ghtml"
     }
   ]
 }
