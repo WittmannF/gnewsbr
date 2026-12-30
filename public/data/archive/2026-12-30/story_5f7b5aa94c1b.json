@@ -3,20 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pJMzRmWUVoRUNPOWlWOFFWZkV5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pJMzRmWUVoRUNPOWlWOFFWZkV5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "home",
+    "topic-3",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "home",
+      "topstories",
+      "topic-3",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 7
+      "home": 4,
+      "topstories": 4,
+      "topic-3": 5,
+      "topic-5": 3
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 7,
-    "bestSeedRank": 7,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
+    "bestSeedRank": 3,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "GDF define calendário de 2027 de feriados e pontos facultativos",
   "summary": "Datas foram estabelecidas em decreto assinado pela governadora Celina Leão.",
@@ -25,13 +34,13 @@
     "posse",
     "lula",
     "presidencial",
+    "brasília",
     "pontos",
-    "facultativos",
-    "brasília"
+    "facultativos"
   ],
   "imageUrl": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/02/675x450/1_02122026mf53-68351637.jpg",
   "publishedAt": "2026-12-27T21:09:20+00:00",
-  "updatedAt": "2026-12-30T14:20:15.076574+00:00",
+  "updatedAt": "2026-12-30T15:18:10.998901+00:00",
   "sourceCount": 19,
   "articleCount": 20,
   "articles": [
@@ -43,8 +52,8 @@
       "source": "Correio Braziliense",
       "sourceCanonical": "Correio Braziliense",
       "sourceDomain": "correiobraziliense.com.br",
-      "publishedAt": "2026-12-30T11:21:19+00:00",
-      "postedLabel": "2 horas atrás",
+      "publishedAt": "2026-12-30T11:17:00+00:00",
+      "postedLabel": "4 horas atrás",
       "imageUrl": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/02/675x450/1_02122026mf53-68351637.jpg",
       "spectrumScore": 4,
       "bucket": "centerLeft"
@@ -72,10 +81,38 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-12-30T11:22:39+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": "https://s2-g1.glbimg.com/T18Qxuc6Ngd_Pr2ynfCNGQjdZ9U=/1500x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/r/frQ8nbRNGz0Y8i9YBoVA/14778.jpg",
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_f6a900e1adf6",
+      "title": "Entenda por que a posse presidencial mudou de data",
+      "description": "Mudança aprovada pelo Congresso em 2021 busca facilitar a participação de autoridades nacionais e estrangeiras nas cerimônias.",
+      "url": "https://www.camara.leg.br/noticias/1332473-entenda-por-que-a-posse-presidencial-mudou-de-data",
+      "source": "Portal da Câmara dos Deputados",
+      "sourceCanonical": "Portal da Câmara dos Deputados",
+      "sourceDomain": "camara.leg.br",
+      "publishedAt": "2026-12-29T20:56:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_3f86e5b3b326",
+      "title": "Com público mais próximo, Congresso empossa Lula na terça, 5 de janeiro",
+      "description": "Luiz Inácio Lula da Silva e Geraldo Alckmin tomarão posse para mais um mandato como presidente e vice-presidente da República,...",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/com-publico-mais-proximo-congresso-empossa-lula-na-terca-5-de-janeiro",
+      "source": "Senado",
+      "sourceCanonical": "Senado",
+      "sourceDomain": "www12.senado.leg.br",
+      "publishedAt": "2026-12-30T12:06:55+00:00",
+      "postedLabel": "3 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_19dfb17b10f3",
@@ -92,34 +129,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_dea43fc9787a",
-      "title": "Posse presidencial em 5 de janeiro concretiza mudança aprovada em 2021",
-      "description": "Reeleito neste ano, o presidente Luiz Inácio Lula da Silva tomará posse em 5 de janeiro, ao lado do vice-presidente Geraldo Alckmin. Já os...",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/posse-presidencial-em-5-de-janeiro-concretiza-mudanca-aprovada-em-2021",
-      "source": "Senado",
-      "sourceCanonical": "Senado",
-      "sourceDomain": "www12.senado.leg.br",
-      "publishedAt": "2026-12-29T12:27:52+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_da7198d9018a",
-      "title": "Lula assume seu quarto mandato em 5 de janeiro com festa na Esplanada dos Ministérios",
-      "description": "Foram confirmadas as presenças de 26 autoridades internacionais, incluindo chefes de Estado e de governo.",
-      "url": "https://www.camara.leg.br/noticias/1332451-lula-assume-seu-quarto-mandato-em-5-de-janeiro-com-festa-na-esplanada-dos-ministerios",
-      "source": "Portal da Câmara dos Deputados",
-      "sourceCanonical": "Portal da Câmara dos Deputados",
-      "sourceDomain": "camara.leg.br",
-      "publishedAt": "2026-12-29T18:37:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_195932576460",
       "title": "Preparativos para posse começam com roda de choro",
       "description": "Nota da coluna Eixo Capital, por Ana Dubeux, publicada na edição impressa do Correio Braziliense de 29 de dezembro de 2026.",
@@ -134,20 +143,6 @@
       "bucket": "centerLeft"
     },
     {
-      "id": "article_b68cde4ecdc2",
-      "title": "Posse: PM fará 3 linhas de revistas e proibirá drones, lasers e máscaras",
-      "description": "A segurança para a posse do presidente Luiz Inácio Lula da Silva (PT), em 5 de janeiro, contará com pelo menos três linhas de revista na...",
-      "url": "https://www.metropoles.com/distrito-federal/posse-pm-fara-3-linhas-de-revistas-e-proibira-drones-lasers-e-mascaras",
-      "source": "Metrópoles",
-      "sourceCanonical": "Metrópoles",
-      "sourceDomain": "metropoles.com",
-      "publishedAt": "2026-12-29T05:32:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_d03a6340f310",
       "title": "Alojamento na posse de Lula: quem pode usar e como cadastrar a caravana",
       "description": "O governo do Distrito Federal (GDF) e o Partido dos Trabalhadores (PT) montaram uma rede gratuita de alojamentos em Brasília para receber...",
@@ -156,21 +151,21 @@
       "sourceCanonical": "Band",
       "sourceDomain": "band.com.br",
       "publishedAt": "2026-12-30T11:00:00+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
     },
     {
-      "id": "article_e8447ae17f6f",
-      "title": "Entenda por que a posse presidencial mudou de data",
-      "description": "Mudança aprovada pelo Congresso em 2021 busca facilitar a participação de autoridades nacionais e estrangeiras nas cerimônias.",
-      "url": "https://www.correiodopovo.com.br/not%C3%ADcias/pol%C3%ADtica/entenda-por-que-a-posse-presidencial-mudou-de-data-1.1776756",
-      "source": "Correio do Povo",
-      "sourceCanonical": "Correio do Povo",
-      "sourceDomain": "correiodopovo.com.br",
-      "publishedAt": "2026-12-30T11:50:19+00:00",
-      "postedLabel": "2 horas atrás",
+      "id": "article_372a2d75d38e",
+      "title": "DF terá nove feriados prolongados em 2027; confira as datas",
+      "description": "Calendário divulgado pelo GDF nesta quarta-feira (30/12) terá períodos de até cinco dias consecutivos de folga para os servidores.",
+      "url": "https://www.metropoles.com/distrito-federal/df-tera-nove-feriados-prolongados-em-2027-confira-as-datas",
+      "source": "Metrópoles",
+      "sourceCanonical": "Metrópoles",
+      "sourceDomain": "metropoles.com",
+      "publishedAt": "2026-12-30T12:03:00+00:00",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -188,6 +183,20 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_8a35e36c052d",
+      "title": "Segurança da posse terá 3 linhas de revista, 16 mil câmeras e veto a bikes",
+      "description": "Reunião na tarde desta terça-feira (29/12) cravou os últimos ajustes para o esquema integrado entre as forças de segurança.",
+      "url": "https://www.em.com.br/politica/2026/12/7561148-seguranca-da-posse-tera-3-linhas-de-revista-16-mil-cameras-e-veto-a-bikes.html",
+      "source": "Estado de Minas",
+      "sourceCanonical": "Estado de Minas",
+      "sourceDomain": "em.com.br",
+      "publishedAt": "2026-12-30T01:11:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_dad926fb7451",
@@ -218,20 +227,6 @@
       "bucket": "centerRight"
     },
     {
-      "id": "article_8a35e36c052d",
-      "title": "Segurança da posse terá 3 linhas de revista, 16 mil câmeras e veto a bikes",
-      "description": "Reunião na tarde desta terça-feira (29/12) cravou os últimos ajustes para o esquema integrado entre as forças de segurança.",
-      "url": "https://www.em.com.br/politica/2026/12/7561148-seguranca-da-posse-tera-3-linhas-de-revista-16-mil-cameras-e-veto-a-bikes.html",
-      "source": "Estado de Minas",
-      "sourceCanonical": "Estado de Minas",
-      "sourceDomain": "em.com.br",
-      "publishedAt": "2026-12-30T01:11:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_65c3d851c679",
       "title": "Lula toma posse na próxima semana, com shows, esquema especial e segurança e expectativa de 500 mil pessoas",
       "description": "Organização estima que público pode chegar a 1 milhão de pessoas; programação conta com sessão solene no Congresso Nacional, diplomação de...",
@@ -254,7 +249,7 @@
       "sourceCanonical": "Jornal de Brasília",
       "sourceDomain": "jornaldebrasilia.com.br",
       "publishedAt": "2026-12-30T12:46:32+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
@@ -288,20 +283,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_6dc55675fd8b",
-      "title": "Brasília tem dois pontos facultativos para a posse de Lula em janeiro",
-      "description": "Ministério da Gestão divulga calendário de 2027 com pontos facultativos em 4 e 5 de janeiro, restritos a Brasília, para a posse de. Leia no...",
-      "url": "https://www.esmaelmorais.com.br/brasilia-dois-pontos-facultativos-posse-lula-janeiro/",
-      "source": "Blog do Esmael",
-      "sourceCanonical": "Blog do Esmael",
-      "sourceDomain": "esmaelmorais.com.br",
-      "publishedAt": "2026-12-30T10:11:43+00:00",
-      "postedLabel": "4 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
-    },
-    {
       "id": "article_f2a25a4339b5",
       "title": "Faixa Presidencial: histórias e curiosidades de um símbolo do poder; assista",
       "description": "Conheça a história da faixa presidencial brasileira, criada em 1910, e as curiosidades que marcaram mais de um século de tradição.",
@@ -314,21 +295,49 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_6dc55675fd8b",
+      "title": "Brasília tem dois pontos facultativos para a posse de Lula em janeiro",
+      "description": "Ministério da Gestão divulga calendário de 2027 com pontos facultativos em 4 e 5 de janeiro, restritos a Brasília, para a posse de. Leia no...",
+      "url": "https://www.esmaelmorais.com.br/brasilia-dois-pontos-facultativos-posse-lula-janeiro/",
+      "source": "Blog do Esmael",
+      "sourceCanonical": "Blog do Esmael",
+      "sourceDomain": "esmaelmorais.com.br",
+      "publishedAt": "2026-12-30T10:11:43+00:00",
+      "postedLabel": "5 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 2,
+      "bucket": "left"
+    },
+    {
+      "id": "article_aaa498ec1595",
+      "title": "Com 200 garis nas ruas, GDF prepara Brasília para as posses da governadora e do presidente da República",
+      "description": "Nas pontes de Brasília, nos eixos Sul e Norte e nos arredores do aeroporto, os garis já preparam a capital para as posses da governadora...",
+      "url": "https://agenciabrasilia.df.gov.br/w/com-200-garis-nas-ruas-gdf-prepara-brasilia-para-as-posses-da-governadora-e-do-presidente-da-republica",
+      "source": "Agência Brasília",
+      "sourceCanonical": "Agência Brasília",
+      "sourceDomain": "agenciabrasilia.df.gov.br",
+      "publishedAt": "2026-12-28T13:21:00+00:00",
+      "postedLabel": "2 dias atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     }
   ],
   "spectrum": {
     "min": 2,
     "max": 7,
-    "average": 4.73,
-    "knownCount": 15,
-    "unknownCount": 5,
+    "average": 4.71,
+    "knownCount": 14,
+    "unknownCount": 6,
     "buckets": {
       "left": 1,
       "centerLeft": 3,
-      "center": 10,
+      "center": 9,
       "centerRight": 1,
       "right": 0,
-      "unknown": 5
+      "unknown": 6
     }
   },
   "scores": {
@@ -340,6 +349,7 @@
   "flags": [
     "Alta cobertura",
     "Ampla diversidade editorial",
+    "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ]
 }
