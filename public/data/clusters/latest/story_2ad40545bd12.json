@@ -3,37 +3,40 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2otNmRuaEVoRkE5bkdoSHpFek9DZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2otNmRuaEVoRkE5bkdoSHpFek9DZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "topic-3",
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "topic-3",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 66
+      "topic-3": 44,
+      "topic-5": 49
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 66,
-    "bestSeedRank": 66,
+    "firstSeenRank": 44,
+    "bestSeedRank": 44,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
-  "title": "Nomeações do segundo Concurso Público Nacional Unificado saem no DOU",
+  "title": "Governo publica nomeação de 350 aprovados em concurso",
   "summary": "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) publicou nesta terça-feira (29/12), no Diário Oficial da União, a nomeação...",
-  "topic": "Mgi · Aprovados",
+  "topic": "Aprovados · Mgi",
   "topicKeywords": [
-    "mgi",
     "aprovados",
+    "mgi",
     "nomeia",
+    "nomeação",
     "concurso",
-    "ministério",
-    "gestão"
+    "cpnu"
   ],
   "imageUrl": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png",
   "publishedAt": "2026-12-29T12:59:59+00:00",
-  "updatedAt": "2026-12-30T11:21:26.520823+00:00",
-  "sourceCount": 4,
-  "articleCount": 5,
+  "updatedAt": "2026-12-30T13:20:18.737870+00:00",
+  "sourceCount": 5,
+  "articleCount": 6,
   "articles": [
     {
       "id": "article_57f03d237f9b",
@@ -44,7 +47,7 @@
       "sourceCanonical": "Governo Federal",
       "sourceDomain": "gov.br",
       "publishedAt": "2026-12-29T12:59:59+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": "https://www.gov.br/gestao/logo.png",
       "spectrumScore": null,
       "bucket": "unknown"
@@ -58,10 +61,24 @@
       "sourceCanonical": "Valor Econômico",
       "sourceDomain": "valor.globo.com",
       "publishedAt": "2026-12-30T08:00:00+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png",
       "spectrumScore": 6,
       "bucket": "center"
+    },
+    {
+      "id": "article_435f9e5180ca",
+      "title": "Diário Oficial traz nomeação de 350 aprovados no CPNU 2",
+      "description": "As nomeações do CPNU 2 contemplam 151 Analistas Técnicos Executivos, 117 de Desenvolvimento Socioeconômico e 82 de Justiça e Defesa com...",
+      "url": "https://www.abcdoabc.com.br/diario-oficial-nomeacao-350-aprovados-cpnu-2/",
+      "source": "Portal ABC do ABC",
+      "sourceCanonical": "Portal ABC do ABC",
+      "sourceDomain": "abcdoabc.com.br",
+      "publishedAt": "2026-12-30T12:36:02+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://cdn-imgs.s3.sa-east-1.amazonaws.com/wp-content/uploads/2026/12/cpnu.webp",
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_5e30bf01a2e1",
@@ -73,7 +90,7 @@
       "sourceDomain": "tvsimbrasil.com.br",
       "publishedAt": "2026-12-29T16:31:52+00:00",
       "postedLabel": "hoje",
-      "imageUrl": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2F26ecd741-b640-4bbc-9088-6396a93e195a.webp&w=1200&q=75",
+      "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
     },
@@ -111,21 +128,21 @@
     "max": 6,
     "average": 6,
     "knownCount": 2,
-    "unknownCount": 3,
+    "unknownCount": 4,
     "buckets": {
       "left": 0,
       "centerLeft": 0,
       "center": 2,
       "centerRight": 0,
       "right": 0,
-      "unknown": 3
+      "unknown": 4
     }
   },
   "scores": {
     "coverageDiversity": 20,
     "spectrumBalance": 8,
     "headlineDivergence": 70,
-    "confidence": 61
+    "confidence": 63
   },
   "flags": [
     "Muitas fontes não classificadas",
