@@ -3,36 +3,42 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lROVpiaUVoR1ZXeXJQcmlZX0RDZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lROVpiaUVoR1ZXeXJQcmlZX0RDZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-5"
+    "home",
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-5": 11
+      "home": 4,
+      "topstories": 4,
+      "topic-5": 15
     },
-    "firstSeenSeedPage": "topic-5",
-    "firstSeenRank": 11,
-    "bestSeedRank": 11,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
+    "bestSeedRank": 4,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Notícias sobre Kim Jong-un • EUA • Cuba",
   "summary": "O líder da Coreia do Norte, Kim Jong Un, condenou o ataque dos Estados Unidos a Cuba e anunciou que duas unidades estratégicas de mísseis...",
-  "topic": "Kim · Cuba",
+  "topic": "Kim · Eua",
   "topicKeywords": [
     "kim",
-    "cuba",
     "eua",
+    "cuba",
     "jong",
     "ataque",
     "trump"
   ],
   "imageUrl": "https://s2-g1.glbimg.com/FFkOTjP-H-wUxEyBpD6o2kgzBh0=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/J/zLV9D2QsO9DsCXpg49AQ/fotos-g1-1920-x-1080-px-63-.png",
   "publishedAt": "2026-12-26T05:24:39+00:00",
-  "updatedAt": "2026-12-30T16:25:22.272759+00:00",
-  "sourceCount": 20,
+  "updatedAt": "2026-12-30T17:16:57.892185+00:00",
+  "sourceCount": 19,
   "articleCount": 20,
   "articles": [
     {
@@ -64,30 +70,16 @@
       "bucket": "center"
     },
     {
-      "id": "article_a253312fcede",
-      "title": "Ditador da Coreia do Norte condena ataques a Cuba e promete ampliar arsenal nuclear",
-      "description": "Kim Jong-un usou a operação em Havana para justificar o fortalecimento nuclear norte-coreano.",
-      "url": "https://noticias.r7.com/internacional/ditador-da-coreia-do-norte-condena-ataques-a-cuba-e-promete-ampliar-arsenal-nuclear-30122026/",
-      "source": "R7",
-      "sourceCanonical": "R7",
-      "sourceDomain": "noticias.r7.com",
-      "publishedAt": "2026-12-30T15:39:34+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/VRBJYLXSFZGJ5A363OERMOZ3R4.JPG?smart=true&auth=101200dad7f9622acd5e596dd49d419186a6f6da39f4ea5902f038984e0520dc&width=1200&height=630",
-      "spectrumScore": 7,
-      "bucket": "centerRight"
-    },
-    {
-      "id": "article_4b5b11694941",
-      "title": "Kim Jong-un critica ataque dos EUA contra Cuba mas elogia relação com Trump",
-      "description": "O presidente da Coreia do Norte, Kim Jong-un, afirmou que o ataque dos EUA contra Cuba cruzou uma \"linha vermelha\"",
-      "url": "https://www.metropoles.com/mundo/kim-jong-un-critica-ataque-dos-eua-contra-cuba-mas-elogia-relacao-com-trump",
-      "source": "Metrópoles",
-      "sourceCanonical": "Metrópoles",
-      "sourceDomain": "metropoles.com",
-      "publishedAt": "2026-12-30T01:17:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": "https://i.metroimg.com/i8Gv4BchyOl_JnRVgmkvh2lGrBtGsk_TwOqV_yyb9F4/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/06/11200928/GettyImages-1159161640.jpg",
+      "id": "article_aec315c6295d",
+      "title": "Kim Jong-un admite que posicionou mísseis balísticos intercontinentais com alcance para atingir os EUA",
+      "description": "A Coreia do Norte posicionou sistemas móveis e subterrâneos de mísseis balísticos intercontinentais (ICBMs) em três locais em 2026,...",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/kim-jong-un-admite-posicionou-misseis-balisticos-intercontinentais.ghtml",
+      "source": "G1",
+      "sourceCanonical": "G1",
+      "sourceDomain": "g1.globo.com",
+      "publishedAt": "2026-12-30T16:58:40+00:00",
+      "postedLabel": "18 minutos atrás",
+      "imageUrl": "https://s2-g1.glbimg.com/IAr5VEq97kfHnONs6LrFA5sN05M=/4056x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/l/AVUymHTnA9kXSx7HQoEA/2026-10-12t230804z-1512920560-rc2x1oa6l3ub-rtrmadp-3-northkorea-military.jpg",
       "spectrumScore": 5,
       "bucket": "center"
     },
@@ -101,6 +93,34 @@
       "sourceDomain": "estadao.com.br",
       "publishedAt": "2026-12-29T23:54:08+00:00",
       "postedLabel": "hoje",
+      "imageUrl": "https://www.estadao.com.br/resizer/v2/XR7CY6OMSJF3PCQIIUZXWYKBKY.jpg?quality=80&auth=a75898090033be7ae3fbc3b0a6699551a45144faaa31d612c15d0112b5e18e5d&width=1200&height=630&smart=true",
+      "spectrumScore": 7,
+      "bucket": "centerRight"
+    },
+    {
+      "id": "article_bf353d69038d",
+      "title": "Kim Jong-un chama ataque dos EUA a Cuba de bárbaro, mas diz ter 'bons sentimentos' por Trump",
+      "description": "Ditador norte-coreano anuncia que duas novas unidades de mísseis entrarão em alerta de combate em janeiro.",
+      "url": "https://www1.folha.uol.com.br/mundo/2026/12/kim-jong-un-chama-ataque-dos-eua-a-cuba-de-barbaro-mas-diz-ter-bons-sentimentos-por-trump.shtml",
+      "source": "Folha de S.Paulo",
+      "sourceCanonical": "Folha de S.Paulo",
+      "sourceDomain": "www1.folha.uol.com.br",
+      "publishedAt": "2026-12-30T12:10:00+00:00",
+      "postedLabel": "5 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
+    },
+    {
+      "id": "article_a253312fcede",
+      "title": "Ditador da Coreia do Norte condena ataques a Cuba e promete ampliar arsenal nuclear",
+      "description": "Kim Jong-un usou a operação em Havana para justificar o fortalecimento nuclear norte-coreano.",
+      "url": "https://noticias.r7.com/internacional/ditador-da-coreia-do-norte-condena-ataques-a-cuba-e-promete-ampliar-arsenal-nuclear-30122026/",
+      "source": "R7",
+      "sourceCanonical": "R7",
+      "sourceDomain": "noticias.r7.com",
+      "publishedAt": "2026-12-30T15:39:34+00:00",
+      "postedLabel": "uma hora atrás",
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
@@ -134,6 +154,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_4b5b11694941",
+      "title": "Kim Jong-un critica ataque dos EUA contra Cuba mas elogia relação com Trump",
+      "description": "O presidente da Coreia do Norte, Kim Jong-un, afirmou que o ataque dos EUA contra Cuba cruzou uma \"linha vermelha\"",
+      "url": "https://www.metropoles.com/mundo/kim-jong-un-critica-ataque-dos-eua-contra-cuba-mas-elogia-relacao-com-trump",
+      "source": "Metrópoles",
+      "sourceCanonical": "Metrópoles",
+      "sourceDomain": "metropoles.com",
+      "publishedAt": "2026-12-30T01:17:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
       "id": "article_4622192cc4d4",
       "title": "A reação de Kim Jong-un ao ataque dos EUA a Cuba: ‘Violação bárbara’",
       "description": "O líder da Coreia do Norte, Kim Jong-un, condenou nesta terça-feira, 29, os ataques militares dos Estados Unidos contra Cuba,...",
@@ -142,7 +176,7 @@
       "sourceCanonical": "VEJA",
       "sourceDomain": "veja.abril.com.br",
       "publishedAt": "2026-12-30T13:58:53+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
@@ -226,21 +260,35 @@
       "sourceCanonical": "Vero Notícias",
       "sourceDomain": "veronoticias.com",
       "publishedAt": "2026-12-30T12:03:16+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
     },
     {
-      "id": "article_055d2be3e099",
-      "title": "Kim condena ataque a Cuba e elogia Trump",
+      "id": "article_f50b0ac754a3",
+      "title": "Kim Jong-un condena ataque dos EUA a Cuba e anuncia expansão de mísseis balísticos",
+      "description": "Kim Jong-un, líder da Coreia do Norte, chamou de \"bárbaro\" o ataque militar dos Estados Unidos a Cuba e anunciou que vai ampliar o arsenal...",
+      "url": "https://www.radio96fmns.com.br/noticia/kim-jong-un-condena-ataque-dos-eua-a-cuba-e-anuncia-expansao-de-misseis-balistic-kf56146",
+      "source": "www.radio96fmns.com.br",
+      "sourceCanonical": "www.radio96fmns.com.br",
+      "sourceDomain": "radio96fmns.com.br",
+      "publishedAt": "2026-12-30T14:25:29+00:00",
+      "postedLabel": "2 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_cbac79656a2b",
+      "title": "Mundo: Kim condena ataque a Cuba e elogia Trump Líder norte-coreano chamou ofensiva dos EUA de bárbara, prometeu consolidar arsenal nuclear e disse ter bons sentimentos por Trump",
       "description": "30 de dezembro de 2026 – O líder da Coreia do Norte, Kim Jong-un, condenou o ataque dos Estados Unidos contra Cuba, realizado na segunda-feira (28),...",
-      "url": "https://portalterradaluz.com.br/noticias/mundo-kim-condena-ataque-a-cuba-e-elogia-trump/",
+      "url": "https://portalterradaluz.com.br/destaques/mundo-kim-condena-ataque-a-cuba-e-elogia-trump/",
       "source": "Portal Terra da Luz",
       "sourceCanonical": "Portal Terra da Luz",
       "sourceDomain": "portalterradaluz.com.br",
       "publishedAt": "2026-12-30T11:04:26+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -260,20 +308,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_f50b0ac754a3",
-      "title": "Kim Jong-un condena ataque dos EUA a Cuba e anuncia expansão de mísseis balísticos",
-      "description": "Kim Jong-un, líder da Coreia do Norte, chamou de \"bárbaro\" o ataque militar dos Estados Unidos a Cuba e anunciou que vai ampliar o arsenal...",
-      "url": "https://www.radio96fmns.com.br/noticia/kim-jong-un-condena-ataque-dos-eua-a-cuba-e-anuncia-expansao-de-misseis-balistic-kf56146",
-      "source": "www.radio96fmns.com.br",
-      "sourceCanonical": "www.radio96fmns.com.br",
-      "sourceDomain": "radio96fmns.com.br",
-      "publishedAt": "2026-12-30T14:25:29+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_631113824464",
       "title": "Líder norte-coreano Kim Jong Un chama ataque dos EUA a Cuba de \"bárbaro\", apesar de ter \"bons sentimentos\" por Trump",
       "description": "Ditador condenou o bombardeio ao porto de Havana e anunciou novas unidades de mísseis estratégicos em \"alerta de combate\".",
@@ -286,49 +320,21 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_b22a7edd889f",
-      "title": "Kim Jong Un afirma bons sentimentos por Trump e impõe condições aos EUA",
-      "description": "Segundo InfoMoney, líder norte-coreano diz ter boas relações com Trump se Washington mudar postura hostil.",
-      "url": "https://www.costasulfm.com.br/index/noticias/id-234165/kim_jong_un_afirma_bons_sentimentos_por_trump_e_impoe_condicoes_aos_eua",
-      "source": "Rádio Costa Sul",
-      "sourceCanonical": "Rádio Costa Sul",
-      "sourceDomain": "costasulfm.com.br",
-      "publishedAt": "2026-12-30T15:13:00+00:00",
-      "postedLabel": "uma hora atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_bf353d69038d",
-      "title": "Kim Jong-un chama ataque dos EUA a Cuba de bárbaro, mas diz ter 'bons sentimentos' por Trump",
-      "description": "Ditador norte-coreano anuncia que duas novas unidades de mísseis entrarão em alerta de combate em janeiro.",
-      "url": "https://www1.folha.uol.com.br/mundo/2026/12/kim-jong-un-chama-ataque-dos-eua-a-cuba-de-barbaro-mas-diz-ter-bons-sentimentos-por-trump.shtml",
-      "source": "Folha de S.Paulo",
-      "sourceCanonical": "Folha de S.Paulo",
-      "sourceDomain": "www1.folha.uol.com.br",
-      "publishedAt": "2026-12-30T12:10:00+00:00",
-      "postedLabel": "4 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
     }
   ],
   "spectrum": {
     "min": 1,
     "max": 7,
-    "average": 5.17,
-    "knownCount": 12,
-    "unknownCount": 8,
+    "average": 5.15,
+    "knownCount": 13,
+    "unknownCount": 7,
     "buckets": {
       "left": 1,
       "centerLeft": 1,
-      "center": 7,
+      "center": 8,
       "centerRight": 3,
       "right": 0,
-      "unknown": 8
+      "unknown": 7
     }
   },
   "scores": {
