@@ -3,23 +3,29 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2owaGZUVUVoRmZfUUYya3g4WjlDZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2owaGZUVUVoRmZfUUYya3g4WjlDZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-3",
-    "topic-5"
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
+      "home": 4,
+      "topstories": 4,
       "topic-3": 20,
-      "topic-5": 4
+      "topic-5": 3
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 20,
-    "bestSeedRank": 4,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
+    "bestSeedRank": 3,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Lula escolhe Jorge Viana para o Ministério do Meio Ambiente",
   "summary": "O presidente Luiz Inácio Lula da Silva (PT) acertou com o ex-senador e ex-presidente da Apex Brasil (Agência Brasileira de Promoção de...",
@@ -34,7 +40,7 @@
   ],
   "imageUrl": "https://static.poder360.com.br/uploads/2024/12/JorgeViana-ApexBrasil-2-scaled.jpg",
   "publishedAt": "2026-12-21T07:45:00+00:00",
-  "updatedAt": "2026-12-30T03:22:12.700419+00:00",
+  "updatedAt": "2026-12-30T04:20:43.767480+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -61,7 +67,7 @@
       "sourceCanonical": "Folha de S.Paulo",
       "sourceDomain": "www1.folha.uol.com.br",
       "publishedAt": "2026-12-29T22:53:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": "https://f.i.uol.com.br/fotografia/2026/12/23/17980704536b2c60b53bbae_1798070453_3x2_rt.jpg",
       "spectrumScore": 4,
       "bucket": "centerLeft"
@@ -103,7 +109,7 @@
       "sourceCanonical": "Brasil 247",
       "sourceDomain": "brasil247.com",
       "publishedAt": "2026-12-29T23:30:22+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": "https://www.brasil247.com/wp-content/uploads/2024/08/20240801120840_7289f51ef5f5e0b5657688e16c509ce3f3a7314daff5951be2f54c619c1b56bb-e1798586956551.jpg?w=1200&quality=88&strip=all",
       "spectrumScore": 1,
       "bucket": "left"
@@ -187,7 +193,7 @@
       "sourceCanonical": "Rede 98",
       "sourceDomain": "rede98.com.br",
       "publishedAt": "2026-12-30T00:16:00+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -219,20 +225,6 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_81867ee18ec8",
-      "title": "Lula escolhe Jorge Viana para Meio Ambiente e entrega Empreendedorismo ao PCdoB",
-      "description": "Lula escolheu Jorge Viana para o Meio Ambiente e reservou o Ministério do Empreendedorismo a Luciana Santos, presidente do PCdoB.",
-      "url": "https://www.diariodocentrodomundo.com.br/lula-escolhe-ex-governador-para-o-meio-ambiente-e-avalia-criar-novo-cargo-para-marina/",
-      "source": "Diário do Centro do Mundo",
-      "sourceCanonical": "Diário do Centro do Mundo",
-      "sourceDomain": "diariodocentrodomundo.com.br",
-      "publishedAt": "2026-12-30T01:02:00+00:00",
-      "postedLabel": "2 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
     },
     {
       "id": "article_4a3fc869301a",
@@ -271,7 +263,7 @@
       "sourceCanonical": "Blog do Esmael",
       "sourceDomain": "esmaelmorais.com.br",
       "publishedAt": "2026-12-29T21:35:47+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
@@ -305,6 +297,20 @@
       "bucket": "centerLeft"
     },
     {
+      "id": "article_81867ee18ec8",
+      "title": "Lula escolhe Jorge Viana para Meio Ambiente e entrega Empreendedorismo ao PCdoB",
+      "description": "Lula escolheu Jorge Viana para o Meio Ambiente e reservou o Ministério do Empreendedorismo a Luciana Santos, presidente do PCdoB.",
+      "url": "https://www.diariodocentrodomundo.com.br/lula-escolhe-ex-governador-para-o-meio-ambiente-e-avalia-criar-novo-cargo-para-marina/",
+      "source": "Diário do Centro do Mundo",
+      "sourceCanonical": "Diário do Centro do Mundo",
+      "sourceDomain": "diariodocentrodomundo.com.br",
+      "publishedAt": "2026-12-30T01:02:00+00:00",
+      "postedLabel": "3 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": 2,
+      "bucket": "left"
+    },
+    {
       "id": "article_1399117b3668",
       "title": "Imprensa nacional aponta Jorge Viana para o Ministério do Meio Ambiente",
       "description": "A imprensa nacional voltou a apontar o acreano Jorge Viana como o nome do presidente Lula para o Ministério do Meio Ambiente no quarto...",
@@ -313,7 +319,7 @@
       "sourceCanonical": "O Palaciano",
       "sourceDomain": "opalaciano.com.br",
       "publishedAt": "2026-12-29T22:36:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
