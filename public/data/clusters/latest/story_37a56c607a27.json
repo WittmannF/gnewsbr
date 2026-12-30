@@ -3,38 +3,44 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lNc19EZUVoR1hWaDktMVp6MWl5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lNc19EZUVoR1hWaDktMVp6MWl5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
+    "home",
     "topic-3",
-    "topic-5"
+    "topic-5",
+    "topstories"
   ],
   "discovery": {
     "seedPages": [
+      "home",
+      "topstories",
       "topic-3",
       "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 3,
-      "topic-5": 3
+      "home": 4,
+      "topstories": 4,
+      "topic-3": 4,
+      "topic-5": 4
     },
-    "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 3,
-    "bestSeedRank": 3,
-    "isHomeTop": false,
-    "isTopStoriesTop": false
+    "firstSeenSeedPage": "home",
+    "firstSeenRank": 4,
+    "bestSeedRank": 4,
+    "isHomeTop": true,
+    "isTopStoriesTop": true
   },
   "title": "Onda de calor provoca falta de energia no Rio de Janeiro",
   "summary": "Light Rio de Janeiro admite falta de investimentos para enfrentar o calor extremo e recebe vaias de moradores após sugerir economia de...",
-  "topic": "Rio · Luz",
+  "topic": "Rio · Calor",
   "topicKeywords": [
     "rio",
-    "luz",
     "calor",
+    "luz",
     "energia",
     "mil",
     "light"
   ],
   "imageUrl": "https://s2-g1.glbimg.com/ZX5mc_4k5K2ywS9knS6rcJHHc6s=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/2/TR4wu4S0mwktEr3eqxUQ/reuniao-prefeitura-xcode-mix-206-frame-466.jpeg",
-  "publishedAt": "2026-12-27T15:14:00+00:00",
-  "updatedAt": "2026-12-29T22:17:39.815911+00:00",
+  "publishedAt": "2026-12-28T19:59:00+00:00",
+  "updatedAt": "2026-12-30T00:35:38.907485+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -47,24 +53,38 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2026-12-29T20:09:28+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": "https://s2-g1.glbimg.com/ZX5mc_4k5K2ywS9knS6rcJHHc6s=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/2/TR4wu4S0mwktEr3eqxUQ/reuniao-prefeitura-xcode-mix-206-frame-466.jpeg",
       "spectrumScore": 5,
       "bucket": "center"
     },
     {
-      "id": "article_0d065b7a5868",
-      "title": "Cariocas sofrem com falta de luz e água em meio a onda de calor",
-      "description": "Pelo segundo verão seguido, Leme e parte de Copacabana ficam às escuras no período de festas.",
-      "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/cariocas-sofrem-com-falta-de-luz-e-agua-em-meio-a-onda-de-calor.shtml",
-      "source": "Folha de S.Paulo",
-      "sourceCanonical": "Folha de S.Paulo",
-      "sourceDomain": "www1.folha.uol.com.br",
-      "publishedAt": "2026-12-28T20:22:00+00:00",
-      "postedLabel": "ontem",
-      "imageUrl": "https://f.i.uol.com.br/fotografia/2023/08/02/169100962464cac258a4928_1691009624_3x2_rt.jpg",
-      "spectrumScore": 4,
-      "bucket": "centerLeft"
+      "id": "article_07347179221e",
+      "title": "Em meio a uma onda de calor, Rio sofre cortes de energia antes do Réveillon",
+      "description": "Em meio a uma onda de calor extremo, o Rio de Janeiro enfrentava nesta terça-feira (29) cortes de energia que deixavam parte de Copacabana...",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/em-meio-a-uma-onda-de-calor-rio-sofre-cortes-de-energia-antes-do-reveillon.htm",
+      "source": "UOL Notícias",
+      "sourceCanonical": "UOL Notícias",
+      "sourceDomain": "noticias.uol.com.br",
+      "publishedAt": "2026-12-30T00:02:44+00:00",
+      "postedLabel": "32 minutos atrás",
+      "imageUrl": null,
+      "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_9264376d01b5",
+      "title": "Cidade do Rio vive mais um dia sem luz; Light admite falha",
+      "description": "Moradores, turistas, comerciantes, rede de hotéis e restaurantes cobram responsabilização da concessionária e o restabelecimento do...",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor",
+      "source": "Agência Brasil",
+      "sourceCanonical": "Agência Brasil",
+      "sourceDomain": "agenciabrasil.ebc.com.br",
+      "publishedAt": "2026-12-29T22:18:00+00:00",
+      "postedLabel": "2 horas atrás",
+      "imageUrl": "https://imagens.ebc.com.br/1pOvK0bK8MglU_W-BN8uu_Wq7ws=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/29/_rbr8048.jpg?itok=3AK6nGqp",
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_5564bc277966",
@@ -75,7 +95,7 @@
       "sourceCanonical": "Estadão",
       "sourceDomain": "estadao.com.br",
       "publishedAt": "2026-12-29T20:09:00+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": "https://www.estadao.com.br/resizer/v2/PDGDZQZKFVDW5LOWOCDWC7OPJM.jpg?quality=80&auth=1c7ae19d6b6bc977fd317459f43729db696ac8e5668143e0bb1bdda607251a55&width=1200&height=630&smart=true",
       "spectrumScore": 7,
       "bucket": "centerRight"
@@ -90,7 +110,7 @@
       "sourceDomain": "cnnbrasil.com.br",
       "publishedAt": "2026-12-29T01:49:17+00:00",
       "postedLabel": "hoje",
-      "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/1-WhatsApp-Image-2026-12-28-at-20.59.13.jpeg?w=1200&h=630&crop=1",
+      "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
     },
@@ -103,7 +123,7 @@
       "sourceCanonical": "R7",
       "sourceDomain": "record.r7.com",
       "publishedAt": "2026-12-29T17:08:26+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 7,
       "bucket": "centerRight"
@@ -151,6 +171,20 @@
       "bucket": "center"
     },
     {
+      "id": "article_f0cdaa800520",
+      "title": "Natal de calor, apagões e torneiras secas: deputado estadual Márcio Gualberto faz 65 questionamentos e cobra respostas em 24 horas",
+      "description": "Em meio à onda de calor extremo e aos episódios de falta de água e luz no Rio de Janeiro, o deputado estadual Márcio Gualberto (PL) elaborou...",
+      "url": "https://temporealrj.com/falta-agua-luz-marcio-gualberto-faz-65-perguntas/",
+      "source": "Tempo Real",
+      "sourceCanonical": "Tempo Real",
+      "sourceDomain": "temporealrj.com",
+      "publishedAt": "2026-12-29T17:22:09+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
       "id": "article_389dd898f8ef",
       "title": "Apagão atinge ruas de Copacabana após fogo e fumaça em bueiros",
       "description": "Falta de energia afetou moradores, turistas e parte do comércio; equipes da Light trabalhavam para restabelecer o serviço até o início da...",
@@ -193,20 +227,6 @@
       "bucket": "right"
     },
     {
-      "id": "article_f8c1f6426904",
-      "title": "Lotados para o Réveillon, hotéis sem luz no Rio correm para alugar gerador",
-      "description": "A falta de energia em Copacabana, no Leme e em outros bairros da Zona Sul do Rio deixou pelo menos 10 hotéis sem luz e sem elevador no fim...",
-      "url": "https://www.em.com.br/nacional/2026/12/7560786-lotados-para-o-reveillon-hoteis-sem-luz-no-rio-correm-para-alugar-gerador.html",
-      "source": "Estado de Minas",
-      "sourceCanonical": "Estado de Minas",
-      "sourceDomain": "em.com.br",
-      "publishedAt": "2026-12-29T14:22:00+00:00",
-      "postedLabel": "hoje",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
       "id": "article_8b84ea07586e",
       "title": "Falta de energia afeta 38,5 mil clientes no Rio em meio à onda de calor; mais de mil estão há dois dias sem luz",
       "description": "A cidade do Rio de Janeiro (RJ) tinha 38.548 clientes sem energia elétrica por volta das 10h desta terça-feira (29), em meio à onda de calor...",
@@ -221,18 +241,18 @@
       "bucket": "left"
     },
     {
-      "id": "article_55b3a7f2b98b",
-      "title": "Comissão de Defesa do Consumidor da Câmara do Rio cobra explicações da Light após apagões que deixaram mais de 44 mil sem luz",
-      "description": "Comissão de Defesa do Consumidor da Câmara do Rio cobra explicações da Light sobre o apagão que afeta 38 mil cariocas neste final de ano.",
-      "url": "https://temporealrj.com/comissao-consumidor-camara-rio-cobra-light-apagoes/",
-      "source": "Tempo Real",
-      "sourceCanonical": "Tempo Real",
-      "sourceDomain": "temporealrj.com",
-      "publishedAt": "2026-12-29T18:00:59+00:00",
-      "postedLabel": "4 horas atrás",
+      "id": "article_f8c1f6426904",
+      "title": "Lotados para o Réveillon, hotéis sem luz no Rio correm para alugar gerador",
+      "description": "A falta de energia em Copacabana, no Leme e em outros bairros da Zona Sul do Rio deixou pelo menos 10 hotéis sem luz e sem elevador no fim...",
+      "url": "https://www.em.com.br/nacional/2026/12/7560786-lotados-para-o-reveillon-hoteis-sem-luz-no-rio-correm-para-alugar-gerador.html",
+      "source": "Estado de Minas",
+      "sourceCanonical": "Estado de Minas",
+      "sourceDomain": "em.com.br",
+      "publishedAt": "2026-12-29T14:22:00+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
+      "spectrumScore": 5,
+      "bucket": "center"
     },
     {
       "id": "article_4a192dd66ffd",
@@ -243,38 +263,10 @@
       "sourceCanonical": "Metrópoles",
       "sourceDomain": "metropoles.com",
       "publishedAt": "2026-12-29T16:18:00+00:00",
-      "postedLabel": "5 horas atrás",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": 5,
       "bucket": "center"
-    },
-    {
-      "id": "article_0862843e8283",
-      "title": "Milhares de cariocas sofrem quinto dia de calor extremo sem energia",
-      "description": "Milhares de pessoas atravessam os dias de calor extremo no Rio de Janeiro sem energia elétrica em suas casas. Segundo o painel de...",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia",
-      "source": "Agência Brasil",
-      "sourceCanonical": "Agência Brasil",
-      "sourceDomain": "agenciabrasil.ebc.com.br",
-      "publishedAt": "2026-12-27T15:14:00+00:00",
-      "postedLabel": "2 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": 5,
-      "bucket": "center"
-    },
-    {
-      "id": "article_e55cc07182b6",
-      "title": "Apagão no Rio: Vereadora Alana Passos aciona o MP contra a Light",
-      "description": "A vereadora Alana Passos (PL) acionou o Ministério Público do Estado do Rio de Janeiro (MPRJ) nesta segunda-feira (28) para investigar as...",
-      "url": "https://pleno.news/brasil/cidades/apagao-no-rio-vereadora-alana-passos-aciona-o-mp-contra-a-light.html",
-      "source": "Pleno.News",
-      "sourceCanonical": "Pleno.News",
-      "sourceDomain": "pleno.news",
-      "publishedAt": "2026-12-29T18:01:00+00:00",
-      "postedLabel": "4 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": 9,
-      "bucket": "right"
     },
     {
       "id": "article_c2173026a6f9",
@@ -285,10 +277,24 @@
       "sourceCanonical": "O Fluminense",
       "sourceDomain": "ofluminense.com.br",
       "publishedAt": "2026-12-29T20:19:00+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_e55cc07182b6",
+      "title": "Apagão no Rio: Vereadora Alana Passos aciona o MP contra a Light",
+      "description": "A vereadora Alana Passos (PL) acionou o Ministério Público do Estado do Rio de Janeiro (MPRJ) nesta segunda-feira (28) para investigar as...",
+      "url": "https://pleno.news/brasil/cidades/apagao-no-rio-vereadora-alana-passos-aciona-o-mp-contra-a-light.html",
+      "source": "Pleno.News",
+      "sourceCanonical": "Pleno.News",
+      "sourceDomain": "pleno.news",
+      "publishedAt": "2026-12-29T18:01:00+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 9,
+      "bucket": "right"
     },
     {
       "id": "article_c0a62b805896",
@@ -299,51 +305,50 @@
       "sourceCanonical": "SindRio",
       "sourceDomain": "sindrio.com.br",
       "publishedAt": "2026-12-29T21:00:47+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
     },
     {
-      "id": "article_0622744a8e70",
-      "title": "'Motoqueiro Fantasma' circula por rua sem luz em Copacabana com capacete em chamas",
-      "description": "Um motociclista com o capacete em chamas chamou a atenção de moradores de Copacabana na noite desta segunda-feira (28).",
-      "url": "https://diariodorio.com/rio-de-janeiro/2026/12/29/motoqueiro-fantasma-circula-por-rua-sem-luz-em-copacabana-com-capacete-em-chamas.html",
-      "source": "Diário do Rio",
-      "sourceCanonical": "Diário do Rio",
-      "sourceDomain": "diariodorio.com",
-      "publishedAt": "2026-12-29T16:21:51+00:00",
-      "postedLabel": "5 horas atrás",
+      "id": "article_a50bfded82a3",
+      "title": "Rio 40º, cidade maravilha, purgatório da beleza e do caos – Francis Bogossian",
+      "description": "O colapso no fornecimento de energia elétrica e água no Rio expõe a falta de preparo das concessionárias e órgãos fiscalizadores diante das...",
+      "url": "https://www.brasil247.com/blog/rio-40o-cidade-maravilha-purgatorio-da-beleza-e-do-caos/",
+      "source": "Brasil 247",
+      "sourceCanonical": "Brasil 247",
+      "sourceDomain": "brasil247.com",
+      "publishedAt": "2026-12-29T18:00:30+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
+      "spectrumScore": 1,
+      "bucket": "left"
     }
   ],
   "spectrum": {
-    "min": 2,
+    "min": 1,
     "max": 9,
-    "average": 5.64,
-    "knownCount": 14,
-    "unknownCount": 6,
+    "average": 5.4,
+    "knownCount": 15,
+    "unknownCount": 5,
     "buckets": {
-      "left": 1,
-      "centerLeft": 1,
-      "center": 8,
+      "left": 2,
+      "centerLeft": 0,
+      "center": 9,
       "centerRight": 2,
       "right": 2,
-      "unknown": 6
+      "unknown": 5
     }
   },
   "scores": {
-    "coverageDiversity": 100,
+    "coverageDiversity": 80,
     "spectrumBalance": 100,
-    "headlineDivergence": 91,
+    "headlineDivergence": 94,
     "confidence": 95
   },
   "flags": [
     "Alta cobertura",
     "Ampla diversidade editorial",
-    "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ],
   "aiSummary": "A concessionária Light admitiu que não preparou a rede elétrica para enfrentar o calor extremo no Rio de Janeiro, deixando milhares de imóveis sem energia. Moradores de bairros das zonas Norte e Sul fizeram protestos e a empresa mobilizou equipes e geradores após sugerir economia de energia.",
