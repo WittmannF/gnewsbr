@@ -3,18 +3,21 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pkc01UaUVoSDBDUjhyUW1EUE5pZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pkc01UaUVoSDBDUjhyUW1EUE5pZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-8"
+    "topic-8",
+    "topic-9"
   ],
   "discovery": {
     "seedPages": [
-      "topic-8"
+      "topic-8",
+      "topic-9"
     ],
     "seedRanks": {
-      "topic-8": 62
+      "topic-8": 61,
+      "topic-9": 2
     },
     "firstSeenSeedPage": "topic-8",
-    "firstSeenRank": 62,
-    "bestSeedRank": 62,
+    "firstSeenRank": 61,
+    "bestSeedRank": 2,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -25,13 +28,13 @@
     "microsoft",
     "ceo",
     "chefe",
-    "humanidade",
     "melhorar",
-    "nadella"
+    "previsões",
+    "humanidade"
   ],
   "imageUrl": "https://www.infomoney.com.br/wp-content/uploads/2026/04/2026-04-23T162046Z_2061006196_RC2MHDA4GDBK_RTRMADP_3_MICROSOFT-MANAGEMENT-BUYOUTS.jpg",
   "publishedAt": "2026-12-28T04:50:00+00:00",
-  "updatedAt": "2026-12-31T18:36:27.342099+00:00",
+  "updatedAt": "2026-12-31T19:35:38.567719+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -128,7 +131,7 @@
       "sourceCanonical": "NeoFeed",
       "sourceDomain": "neofeed.com.br",
       "publishedAt": "2026-12-31T17:00:00+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -157,6 +160,20 @@
       "sourceDomain": "br.tradingview.com",
       "publishedAt": "2026-12-30T01:54:00+00:00",
       "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_14e305e73298",
+      "title": "15 previsões de IA para 2027 expõem o dilema das big techs",
+      "description": "O líder de IA da Microsoft prevê saltos de 100x em computação, mas pede regulação e cooperação global. O paradoxo revela a tensão central da...",
+      "url": "https://blocktrends.com.br/previsoes-ia-2027-mustafa-suleyman-microsoft-regulacao-big-techs/",
+      "source": "BlockTrends",
+      "sourceCanonical": "BlockTrends",
+      "sourceDomain": "blocktrends.com.br",
+      "publishedAt": "2026-12-31T18:35:42+00:00",
+      "postedLabel": "uma hora atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -254,7 +271,7 @@
       "sourceCanonical": "MaisTecnologia",
       "sourceDomain": "maistecnologia.com",
       "publishedAt": "2026-12-31T16:11:29+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -300,42 +317,28 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
-    },
-    {
-      "id": "article_b38506377272",
-      "title": "CEO da Microsoft questiona se IA realmente beneficia a humanidade",
-      "description": "Satya Nadella, CEO da Microsoft, questionou se a inteligência artificial trará benefícios reais e defendeu foco no impacto para as pessoas.",
-      "url": "https://www.diariodocentrodomundo.com.br/essencial/satya-nadella-questiona-beneficios-ia-humanidade/",
-      "source": "Diário do Centro do Mundo",
-      "sourceCanonical": "Diário do Centro do Mundo",
-      "sourceDomain": "diariodocentrodomundo.com.br",
-      "publishedAt": "2026-12-29T14:57:38+00:00",
-      "postedLabel": "2 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": 2,
-      "bucket": "left"
     }
   ],
   "spectrum": {
-    "min": 2,
+    "min": 5,
     "max": 7,
-    "average": 5.17,
-    "knownCount": 6,
-    "unknownCount": 14,
+    "average": 5.8,
+    "knownCount": 5,
+    "unknownCount": 15,
     "buckets": {
-      "left": 1,
+      "left": 0,
       "centerLeft": 0,
       "center": 4,
       "centerRight": 1,
       "right": 0,
-      "unknown": 14
+      "unknown": 15
     }
   },
   "scores": {
-    "coverageDiversity": 60,
-    "spectrumBalance": 80,
-    "headlineDivergence": 85,
-    "confidence": 93
+    "coverageDiversity": 40,
+    "spectrumBalance": 38,
+    "headlineDivergence": 76,
+    "confidence": 90
   },
   "flags": [
     "Alta cobertura",
