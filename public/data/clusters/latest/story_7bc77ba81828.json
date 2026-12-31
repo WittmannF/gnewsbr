@@ -3,18 +3,21 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lXbVBUZEVoRl9FWWRCS1hiTFNpZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lXbVBUZEVoRl9FWWRCS1hiTFNpZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "topic-3",
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "topic-3",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 64
+      "topic-3": 52,
+      "topic-5": 66
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 64,
-    "bestSeedRank": 64,
+    "firstSeenRank": 52,
+    "bestSeedRank": 52,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -31,9 +34,9 @@
   ],
   "imageUrl": "https://f.i.uol.com.br/fotografia/2026/12/30/17986679436b357ea7f369d_1798667943_3x2_rt.jpg",
   "publishedAt": "2026-12-26T09:00:00+00:00",
-  "updatedAt": "2026-12-31T20:22:41.478335+00:00",
+  "updatedAt": "2026-12-31T21:18:51.231124+00:00",
   "sourceCount": 10,
-  "articleCount": 13,
+  "articleCount": 14,
   "articles": [
     {
       "id": "article_5b6ca06617a5",
@@ -51,7 +54,7 @@
     },
     {
       "id": "article_4655a3ddfb74",
-      "title": "Proposta sobre salário mínimo faz Lindbergh chama auxiliar de Trabuco de “anti-Lula”",
+      "title": "Lindbergh chama Samuel Pessôa de “anti-Lula” e rejeita proposta sobre salário mínimo",
       "description": "Lindbergh Farias chama Samuel Pessôa de “anti-Lula” e rejeita proposta de limitar a 0,5% o aumento real do salário mínimo.",
       "url": "https://www.diariodocentrodomundo.com.br/proposta-sobre-salario-minimo-faz-lindbergh-chama-auxiliar-de-trabuco-de-anti-lula/",
       "source": "Diário do Centro do Mundo",
@@ -132,6 +135,20 @@
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
+    },
+    {
+      "id": "article_f0c57ee6e896",
+      "title": "Lindbergh chama economista de Lula de “anti-Lula” antes da posse",
+      "description": "Deputado rejeitou proposta de Samuel Pessôa para limitar o ganho real do salário mínimo e afirmou que ideia não terá espaço no governo.",
+      "url": "https://oantagonista.com.br/brasil/lindbergh-chama-economista-de-lula-de-anti-lula-antes-da-posse/",
+      "source": "O Antagonista",
+      "sourceCanonical": "O Antagonista",
+      "sourceDomain": "oantagonista.com.br",
+      "publishedAt": "2026-12-31T21:00:00+00:00",
+      "postedLabel": "18 minutos atrás",
+      "imageUrl": null,
+      "spectrumScore": 8,
+      "bucket": "centerRight"
     },
     {
       "id": "article_ef0094d14a08",
@@ -221,14 +238,14 @@
   "spectrum": {
     "min": 2,
     "max": 8,
-    "average": 4.33,
-    "knownCount": 6,
+    "average": 4.86,
+    "knownCount": 7,
     "unknownCount": 7,
     "buckets": {
       "left": 2,
       "centerLeft": 2,
       "center": 1,
-      "centerRight": 1,
+      "centerRight": 2,
       "right": 0,
       "unknown": 7
     }
@@ -237,7 +254,7 @@
     "coverageDiversity": 80,
     "spectrumBalance": 99,
     "headlineDivergence": 88,
-    "confidence": 89
+    "confidence": 94
   },
   "flags": [
     "Alta cobertura",

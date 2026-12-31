@@ -10,11 +10,11 @@
       "topic-2"
     ],
     "seedRanks": {
-      "topic-2": 2
+      "topic-2": 3
     },
     "firstSeenSeedPage": "topic-2",
-    "firstSeenRank": 2,
-    "bestSeedRank": 2,
+    "firstSeenRank": 3,
+    "bestSeedRank": 3,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -25,13 +25,13 @@
     "calor",
     "antidepressivos",
     "remédios",
-    "pode",
     "psiquiátricos",
-    "cuidados"
+    "cuidados",
+    "saúde"
   ],
   "imageUrl": "https://f.i.uol.com.br/fotografia/2026/12/29/17985664396b33f2272cf87_1798566439_3x2_lg.jpg",
   "publishedAt": "2026-08-22T07:00:00+00:00",
-  "updatedAt": "2026-12-31T20:18:19.271344+00:00",
+  "updatedAt": "2026-12-31T21:16:17.833778+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -87,20 +87,6 @@
       "sourceDomain": "saude.abril.com.br",
       "publishedAt": "2026-12-28T20:05:10+00:00",
       "postedLabel": "3 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_5cf82c2a668e",
-      "title": "Mudanças climáticas e saúde mental: quando nem os anciãos indígenas e quilombolas conseguem mais entender a natureza – Jornal GGN",
-      "description": "Quando os sinais da floresta deixam de corresponder ao que sempre significaram, não desaparece apenas uma forma de prever o tempo.",
-      "url": "https://jornalggn.com.br/artigos/mudancas-climaticas-e-saude-mental-quando-nem-os-anciaos-indigenas-e-quilombolas-conseguem-mais-entender-a-natureza/",
-      "source": "Jornal GGN",
-      "sourceCanonical": "Jornal GGN",
-      "sourceDomain": "jornalggn.com.br",
-      "publishedAt": "2026-08-22T07:00:00+00:00",
-      "postedLabel": "4 meses atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -240,10 +226,24 @@
       "sourceCanonical": "O Cafezinho",
       "sourceDomain": "ocafezinho.com",
       "publishedAt": "2026-12-31T15:30:00+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
+    },
+    {
+      "id": "article_5cf82c2a668e",
+      "title": "Mudanças climáticas e saúde mental: quando nem os anciãos indígenas e quilombolas conseguem mais entender a natureza – Jornal GGN",
+      "description": "Quando os sinais da floresta deixam de corresponder ao que sempre significaram, não desaparece apenas uma forma de prever o tempo.",
+      "url": "https://jornalggn.com.br/artigos/mudancas-climaticas-e-saude-mental-quando-nem-os-anciaos-indigenas-e-quilombolas-conseguem-mais-entender-a-natureza/",
+      "source": "Jornal GGN",
+      "sourceCanonical": "Jornal GGN",
+      "sourceDomain": "jornalggn.com.br",
+      "publishedAt": "2026-08-22T07:00:00+00:00",
+      "postedLabel": "4 meses atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_81c67527a35e",
@@ -302,40 +302,40 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_79d2841393b5",
-      "title": "Febre emocional existe? Como o estresse pode subir a temperatura do corpo e quando não é ela",
-      "description": "Febre emocional existe? Veja o que a ciência diz sobre estresse e temperatura do corpo, por que antitérmicos não resolvem e os sinais de...",
-      "url": "https://www.tuasaude.com/news/2026/12/22/febre-emocional-existe-estresse-pode-subir-temperatura-corpo/",
-      "source": "Tua Saúde",
-      "sourceCanonical": "Tua Saúde",
-      "sourceDomain": "tuasaude.com",
-      "publishedAt": "2026-12-22T06:38:56+00:00",
-      "postedLabel": "9 dias atrás",
+      "id": "article_0f8f82a47860",
+      "title": "Calor exige atenção de quem usa medicamentos psiquiátricos",
+      "description": "As altas temperaturas exigem cuidados extras de pessoas que usam medicamentos para depressão, ansiedade, transtorno bipolar e esquizofrenia.",
+      "url": "https://www.diariodocentrodomundo.com.br/essencial/calor-cuidados-medicamentos-psiquiatricos/",
+      "source": "Diário do Centro do Mundo",
+      "sourceCanonical": "Diário do Centro do Mundo",
+      "sourceDomain": "diariodocentrodomundo.com.br",
+      "publishedAt": "2026-12-30T20:39:09+00:00",
+      "postedLabel": "ontem",
       "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
+      "spectrumScore": 2,
+      "bucket": "left"
     }
   ],
   "spectrum": {
     "min": 2,
     "max": 5,
-    "average": 4.33,
-    "knownCount": 6,
-    "unknownCount": 14,
+    "average": 4,
+    "knownCount": 7,
+    "unknownCount": 13,
     "buckets": {
-      "left": 1,
+      "left": 2,
       "centerLeft": 1,
       "center": 4,
       "centerRight": 0,
       "right": 0,
-      "unknown": 14
+      "unknown": 13
     }
   },
   "scores": {
     "coverageDiversity": 60,
     "spectrumBalance": 57,
     "headlineDivergence": 79,
-    "confidence": 93
+    "confidence": 95
   },
   "flags": [
     "Alta cobertura",
