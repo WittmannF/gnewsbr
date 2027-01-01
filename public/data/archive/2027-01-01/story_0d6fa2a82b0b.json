@@ -10,11 +10,11 @@
       "topic-5"
     ],
     "seedRanks": {
-      "topic-5": 30
+      "topic-5": 35
     },
     "firstSeenSeedPage": "topic-5",
-    "firstSeenRank": 30,
-    "bestSeedRank": 30,
+    "firstSeenRank": 35,
+    "bestSeedRank": 35,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -25,13 +25,13 @@
     "ressaca",
     "álcool",
     "aliviar",
-    "sintomas",
     "evitar",
-    "festas"
+    "festas",
+    "sintomas"
   ],
   "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/aa20/live/33abb3a0-0506-11f2-b979-8da7a3a83feb.jpg",
   "publishedAt": "2026-12-23T08:00:00+00:00",
-  "updatedAt": "2027-01-01T22:25:50.473962+00:00",
+  "updatedAt": "2027-01-01T23:22:31.251809+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -72,7 +72,7 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2027-01-01T18:43:08+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": "https://s01.video.glbimg.com/x720/15377196.jpg",
       "spectrumScore": 5,
       "bucket": "center"
@@ -89,6 +89,20 @@
       "postedLabel": "hoje",
       "imageUrl": "https://i.metroimg.com/RQeZvb-UtGIZW_QMIdhGq9VnX08QhAPQ4oKF2uybCPc/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/pexels-andrea-piacquadio.jpg",
       "spectrumScore": 5,
+      "bucket": "center"
+    },
+    {
+      "id": "article_4574ed87693a",
+      "title": "1º de janeiro: 6 erros que podem piorar a ressaca no primeiro dia do ano",
+      "description": "Enquanto alguns celebram a chegada do ano novo com passeios e encontros familiares, outros tentam se recuperar das comemorações da noite...",
+      "url": "https://oglobo.globo.com/saude/noticia/2027/01/01/1o-de-janeiro-6-erros-que-podem-piorar-a-ressaca-no-primeiro-dia-do-ano.ghtml",
+      "source": "O GLOBO",
+      "sourceCanonical": "O Globo",
+      "sourceDomain": "oglobo.globo.com",
+      "publishedAt": "2027-01-01T14:47:58+00:00",
+      "postedLabel": "hoje",
+      "imageUrl": null,
+      "spectrumScore": 6,
       "bucket": "center"
     },
     {
@@ -128,7 +142,7 @@
       "sourceCanonical": "TNH1",
       "sourceDomain": "tnh1.com.br",
       "publishedAt": "2026-12-31T22:30:16+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -142,7 +156,7 @@
       "sourceCanonical": "Portal ABC do ABC",
       "sourceDomain": "abcdoabc.com.br",
       "publishedAt": "2027-01-01T17:35:38+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -204,20 +218,6 @@
       "bucket": "left"
     },
     {
-      "id": "article_07ed20659365",
-      "title": "Ressaca de Ano-Novo: 6 erros que pioram os sintomas",
-      "description": "O dia 1º de janeiro costuma ser marcado por passeios e encontros em família, mas também é quando muita gente tenta se recuperar das...",
-      "url": "https://correiodopovo-al.com.br/noticia/2027/01/01/ressaca-de-ano-novo-6-erros-que-pioram-os-sintomas",
-      "source": "Correio do Povo Penedo",
-      "sourceCanonical": "Correio do Povo Penedo",
-      "sourceDomain": "correiodopovo-al.com.br",
-      "publishedAt": "2027-01-01T18:00:11+00:00",
-      "postedLabel": "4 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_f824789fd083",
       "title": "Ressaca depois das festas? Harvard aponta o que pode ajudar a aliviar os sintomas",
       "description": "Dor de cabeça, enjoo, tontura e sensação de cansaço. Depois de uma noite de exageros, o organismo precisa de tempo para lidar com a ressaca.",
@@ -226,7 +226,7 @@
       "sourceCanonical": "GPS Brasília",
       "sourceDomain": "gpsbrasilia.com.br",
       "publishedAt": "2027-01-01T19:30:56+00:00",
-      "postedLabel": "2 horas atrás",
+      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -268,7 +268,7 @@
       "sourceCanonical": "Revista Ana Maria",
       "sourceDomain": "revistaanamaria.com.br",
       "publishedAt": "2026-12-31T22:50:05+00:00",
-      "postedLabel": "hoje",
+      "postedLabel": "ontem",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -318,23 +318,23 @@
   ],
   "spectrum": {
     "min": 2,
-    "max": 5,
-    "average": 4.29,
-    "knownCount": 7,
-    "unknownCount": 13,
+    "max": 6,
+    "average": 4.5,
+    "knownCount": 8,
+    "unknownCount": 12,
     "buckets": {
       "left": 1,
       "centerLeft": 2,
-      "center": 4,
+      "center": 5,
       "centerRight": 0,
       "right": 0,
-      "unknown": 13
+      "unknown": 12
     }
   },
   "scores": {
     "coverageDiversity": 60,
-    "spectrumBalance": 57,
-    "headlineDivergence": 79,
+    "spectrumBalance": 68,
+    "headlineDivergence": 82,
     "confidence": 95
   },
   "flags": [
