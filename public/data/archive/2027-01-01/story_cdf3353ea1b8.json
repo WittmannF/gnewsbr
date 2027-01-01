@@ -10,11 +10,11 @@
       "topic-8"
     ],
     "seedRanks": {
-      "topic-8": 28
+      "topic-8": 30
     },
     "firstSeenSeedPage": "topic-8",
-    "firstSeenRank": 28,
-    "bestSeedRank": 28,
+    "firstSeenRank": 30,
+    "bestSeedRank": 30,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -31,7 +31,7 @@
   ],
   "imageUrl": "https://s2-valor.glbimg.com/d_da88XAI6yXil-B4y_cL0E5inU=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2024/3/u/9TlxTURKK3fJpv1eUm0g/361507455.jpg",
   "publishedAt": "2026-12-29T20:10:34+00:00",
-  "updatedAt": "2027-01-01T09:35:03.799483+00:00",
+  "updatedAt": "2027-01-01T10:35:00.201190+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -260,20 +260,6 @@
       "bucket": "center"
     },
     {
-      "id": "article_af84cc00a8d6",
-      "title": "Dólar fecha em queda de 0,03%; entenda o que mexeu com a moeda hoje",
-      "description": "Em meio à liquidez mais enxuta devido à proximidade do Ano-Novo, o dólar fechou em queda na contramão do desempenho da moeda no exterior.",
-      "url": "https://www.moneytimes.com.br/dolar-perde-folego-e-fecha-em-queda-de-003-a-r-56778-entenda-o-que-mexeu-com-a-moeda-hoje-davs/",
-      "source": "Money Times",
-      "sourceCanonical": "Money Times",
-      "sourceDomain": "moneytimes.com.br",
-      "publishedAt": "2026-12-29T20:23:00+00:00",
-      "postedLabel": "2 dias atrás",
-      "imageUrl": null,
-      "spectrumScore": 6,
-      "bucket": "center"
-    },
-    {
       "id": "article_382ef9c72281",
       "title": "Dólar hoje: cotação sobe para R$ 5,73 nesta quarta-feira (30)",
       "description": "O dólar comercial fechou a R$ 5,73 nesta quarta-feira (30), com alta de 0,93%. Veja compra, venda e a variação da semana.",
@@ -288,18 +274,18 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_fec88ba78528",
-      "title": "Dólar recua contra o real no encerramento de 2026",
-      "description": "Moeda brasileira lidera ganhos globais na última sessão do ano em meio a disputa cambial e expectativa sobre juros nos Estados Unidos.",
-      "url": "https://www.brasil247.com/economia/dolar-recua-contra-o-real-no-encerramento-de-2026/",
-      "source": "Brasil 247",
-      "sourceCanonical": "Brasil 247",
-      "sourceDomain": "brasil247.com",
-      "publishedAt": "2026-12-30T13:23:38+00:00",
-      "postedLabel": "ontem",
+      "id": "article_af84cc00a8d6",
+      "title": "Dólar fecha em queda de 0,03%; entenda o que mexeu com a moeda hoje",
+      "description": "Em meio à liquidez mais enxuta devido à proximidade do Ano-Novo, o dólar fechou em queda na contramão do desempenho da moeda no exterior.",
+      "url": "https://www.moneytimes.com.br/dolar-perde-folego-e-fecha-em-queda-de-003-a-r-56778-entenda-o-que-mexeu-com-a-moeda-hoje-davs/",
+      "source": "Money Times",
+      "sourceCanonical": "Money Times",
+      "sourceDomain": "moneytimes.com.br",
+      "publishedAt": "2026-12-29T20:23:00+00:00",
+      "postedLabel": "2 dias atrás",
       "imageUrl": null,
-      "spectrumScore": 1,
-      "bucket": "left"
+      "spectrumScore": 6,
+      "bucket": "center"
     },
     {
       "id": "article_834e02a016fe",
@@ -314,32 +300,45 @@
       "imageUrl": null,
       "spectrumScore": 9,
       "bucket": "right"
+    },
+    {
+      "id": "article_681100efd8fc",
+      "title": "Dólar mostra volatilidade com disputa pela Ptax e juros caem com Caged fraco",
+      "description": "Por Fabricio de CastroO dólar alternou altas e baixas na manhã desta quarta-feira, última sessão do ano, em meio à disputa pela formação da...",
+      "url": "https://br.tradingview.com/news/reuters.com,2026:newsml_L1N4850EA:0/",
+      "source": "TradingView",
+      "sourceCanonical": "TradingView",
+      "sourceDomain": "br.tradingview.com",
+      "publishedAt": "2026-12-30T16:34:43+00:00",
+      "postedLabel": "ontem",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
     }
   ],
   "spectrum": {
-    "min": 1,
+    "min": 5,
     "max": 9,
-    "average": 5.64,
-    "knownCount": 14,
-    "unknownCount": 6,
+    "average": 6,
+    "knownCount": 13,
+    "unknownCount": 7,
     "buckets": {
-      "left": 1,
+      "left": 0,
       "centerLeft": 0,
       "center": 10,
       "centerRight": 2,
       "right": 1,
-      "unknown": 6
+      "unknown": 7
     }
   },
   "scores": {
-    "coverageDiversity": 80,
-    "spectrumBalance": 100,
-    "headlineDivergence": 94,
+    "coverageDiversity": 60,
+    "spectrumBalance": 68,
+    "headlineDivergence": 82,
     "confidence": 95
   },
   "flags": [
     "Alta cobertura",
-    "Ampla diversidade editorial",
     "Muitas fontes não classificadas",
     "Manchetes divergentes"
   ]
