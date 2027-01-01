@@ -3,18 +3,21 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2kyMzhqZUVoRzVwUEp6bHZqbk1TZ0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2kyMzhqZUVoRzVwUEp6bHZqbk1TZ0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-3"
+    "topic-3",
+    "topic-5"
   ],
   "discovery": {
     "seedPages": [
-      "topic-3"
+      "topic-3",
+      "topic-5"
     ],
     "seedRanks": {
-      "topic-3": 31
+      "topic-3": 32,
+      "topic-5": 42
     },
     "firstSeenSeedPage": "topic-3",
-    "firstSeenRank": 31,
-    "bestSeedRank": 31,
+    "firstSeenRank": 32,
+    "bestSeedRank": 32,
     "isHomeTop": false,
     "isTopStoriesTop": false
   },
@@ -25,13 +28,13 @@
     "réveillon",
     "vitória",
     "fogos",
-    "confira",
     "vila",
-    "velha"
+    "velha",
+    "virada"
   ],
   "imageUrl": "https://uploads.folhavitoria.com.br/imagens/2026/12/agenda-cultural-janeiro.jpg",
   "publishedAt": "2026-12-27T13:56:35+00:00",
-  "updatedAt": "2027-01-01T16:21:57.862153+00:00",
+  "updatedAt": "2027-01-01T17:18:16.954490+00:00",
   "sourceCount": 20,
   "articleCount": 20,
   "articles": [
@@ -58,10 +61,24 @@
       "sourceCanonical": "G1",
       "sourceDomain": "g1.globo.com",
       "publishedAt": "2027-01-01T12:09:54+00:00",
-      "postedLabel": "4 horas atrás",
+      "postedLabel": "5 horas atrás",
       "imageUrl": "https://s03.video.glbimg.com/x720/15376350.jpg",
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_441d94d47cdb",
+      "title": "Casal registra mensagem de piloto e fogos da virada em voo para Vitória; vídeo",
+      "description": "Avião se aproximava da Grande Vitória à meia-noite; comandante fez uma mensagem especial para celebrar a chegada do Ano-Novo.",
+      "url": "https://www.agazeta.com.br/es/cotidiano/casal-registra-mensagem-de-piloto-e-fogos-da-virada-em-voo-para-vitoria-video-0127",
+      "source": "A Gazeta",
+      "sourceCanonical": "A Gazeta",
+      "sourceDomain": "agazeta.com.br",
+      "publishedAt": "2027-01-01T15:58:00+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://netdeal.com.br/api/images/proxy?quality=100&width=1200&src=https://www.netdeal.com.br/api/images/producao.spayce.com.br/1798816645396_thumb_fotos_8.jpg",
+      "spectrumScore": null,
+      "bucket": "unknown"
     },
     {
       "id": "article_ab26d528a5d7",
@@ -73,20 +90,6 @@
       "sourceDomain": "ceturb.es.gov.br",
       "publishedAt": "2026-12-29T18:03:00+00:00",
       "postedLabel": "2 dias atrás",
-      "imageUrl": "https://ceturb.es.gov.br/media/img_5605.JPG?width=600&height=600&rmode=max&format=jpg&quality=50&token=Fe0z35999SLFYHH%2FLxLespAhYtvj94S7diOlyLoMh6U%3D",
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
-      "id": "article_cc51dc159953",
-      "title": "Confira imagens da queima de fogos em Vitória, Vila Velha e Serra",
-      "description": "Espetáculos tiveram durações diferentes nos municípios, com balsas no mar e estruturas montadas em praias.",
-      "url": "https://www.agazeta.com.br/es/cotidiano/confira-imagens-da-queima-de-fogos-em-vitoria-vila-velha-e-serra-video-0127",
-      "source": "A Gazeta",
-      "sourceCanonical": "A Gazeta",
-      "sourceDomain": "agazeta.com.br",
-      "publishedAt": "2027-01-01T13:06:00+00:00",
-      "postedLabel": "3 horas atrás",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
@@ -120,20 +123,6 @@
       "bucket": "unknown"
     },
     {
-      "id": "article_d48d5bce915e",
-      "title": "Entre música, fogos e emoção, Vitória dá as boas-vindas a 2027",
-      "description": "Centenas de milhares de pessoas escolheram a capital capixaba para celebrar os primeiros instantes do novo ano, com atrações capixabas e...",
-      "url": "https://www.vitoria.es.gov.br/noticia/entre-musica-fogos-e-emocao-vitoria-da-as-boas-vindas-a-2027-58099",
-      "source": "Prefeitura de Vitória",
-      "sourceCanonical": "Prefeitura de Vitória",
-      "sourceDomain": "vitoria.es.gov.br",
-      "publishedAt": "2027-01-01T13:00:00+00:00",
-      "postedLabel": "3 horas atrás",
-      "imageUrl": null,
-      "spectrumScore": null,
-      "bucket": "unknown"
-    },
-    {
       "id": "article_525ef5e0610c",
       "title": "Vitória tem 14 minutos de fogos em festa de Réveillon na praia de Camburi",
       "description": "Ao todo, capital capixaba teve 17 balsas de fogos de artifício; operação de limpeza da praia mobilizou 400 funcionários e dez caminhões.",
@@ -142,21 +131,35 @@
       "sourceCanonical": "CNN Brasil",
       "sourceDomain": "cnnbrasil.com.br",
       "publishedAt": "2027-01-01T13:05:22+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/Fogos-em-Vitoria-Praia-de-Camburi-ReproducaoInstagram-@vitoriaonline.png?w=572&h=581&crop=1",
       "spectrumScore": 5,
       "bucket": "center"
     },
     {
-      "id": "article_439e2f290010",
-      "title": "Réveillon 2027 — Vitória, Espírito Santo",
-      "description": "Réveillon 2027 — Vitória, Espírito Santo No quinto dia da viagem, em 30 de dezembro de 2026, o grupo que partiu de Santa Bárbara continuou...",
-      "url": "https://sbnoticias.com.br/revista/Reveillon-2027-Vitoria-Espirito-Santo/3013",
+      "id": "article_d48d5bce915e",
+      "title": "Entre música, fogos e emoção, Vitória dá as boas-vindas a 2027",
+      "description": "Centenas de milhares de pessoas escolheram a capital capixaba para celebrar os primeiros instantes do novo ano, com atrações capixabas e...",
+      "url": "https://www.vitoria.es.gov.br/noticia/entre-musica-fogos-e-emocao-vitoria-da-as-boas-vindas-a-2027-58099",
+      "source": "Prefeitura de Vitória",
+      "sourceCanonical": "Prefeitura de Vitória",
+      "sourceDomain": "vitoria.es.gov.br",
+      "publishedAt": "2027-01-01T13:00:00+00:00",
+      "postedLabel": "4 horas atrás",
+      "imageUrl": null,
+      "spectrumScore": null,
+      "bucket": "unknown"
+    },
+    {
+      "id": "article_09db0ebab9a4",
+      "title": "Réveillon 2027: Vitória e Vila Velha",
+      "description": "Réveillon 2027: Vitória e Vila Velha No sexto dia da viagem (31/12/2026), o grupo vindo de Santa Bárbara realizou um city tour por Vila...",
+      "url": "https://sbnoticias.com.br/revista/Reveillon-2027-Vitoria-e-Vila-Velha/3015",
       "source": "SB Notícias",
       "sourceCanonical": "SB Notícias",
       "sourceDomain": "sbnoticias.com.br",
-      "publishedAt": "2026-12-31T03:00:00+00:00",
-      "postedLabel": "ontem",
+      "publishedAt": "2027-01-01T03:00:00+00:00",
+      "postedLabel": "hoje",
       "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
