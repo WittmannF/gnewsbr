@@ -3,20 +3,17 @@
   "storyId": "CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pNX0pibEVoR1VqWGs2OTBTaDB5Z0FQAQ",
   "storyUrl": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pNX0pibEVoR1VqWGs2OTBTaDB5Z0FQAQ?ceid=BR:pt-419&oc=3&hl=pt-BR&gl=BR",
   "seedPages": [
-    "topic-5",
     "topic-7"
   ],
   "discovery": {
     "seedPages": [
-      "topic-5",
       "topic-7"
     ],
     "seedRanks": {
-      "topic-5": 48,
       "topic-7": 23
     },
-    "firstSeenSeedPage": "topic-5",
-    "firstSeenRank": 48,
+    "firstSeenSeedPage": "topic-7",
+    "firstSeenRank": 23,
     "bestSeedRank": 23,
     "isHomeTop": false,
     "isTopStoriesTop": false
@@ -27,16 +24,16 @@
   "topicKeywords": [
     "pickaxe",
     "montanha",
-    "bunker",
-    "irã",
     "nuclear",
-    "trump"
+    "trump",
+    "instalação",
+    "bunker"
   ],
   "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTopNews/tagreuters.com2026binary_LYNXMPEMBS1HN-BASEIMAGE.jpg?w=800&h=533&crop=1",
   "publishedAt": "2027-01-01T23:47:19+00:00",
-  "updatedAt": "2027-01-02T03:28:32.615630+00:00",
-  "sourceCount": 4,
-  "articleCount": 4,
+  "updatedAt": "2027-01-02T04:34:35.589988+00:00",
+  "sourceCount": 5,
+  "articleCount": 5,
   "articles": [
     {
       "id": "article_defef48ca2aa",
@@ -47,10 +44,24 @@
       "sourceCanonical": "CNN Brasil",
       "sourceDomain": "cnnbrasil.com.br",
       "publishedAt": "2027-01-02T02:24:06+00:00",
-      "postedLabel": "uma hora atrás",
+      "postedLabel": "2 horas atrás",
       "imageUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTopNews/tagreuters.com2026binary_LYNXMPEMBS1HN-BASEIMAGE.jpg?w=800&h=533&crop=1",
       "spectrumScore": 5,
       "bucket": "center"
+    },
+    {
+      "id": "article_712c2b0da6e4",
+      "title": "O que é a 'Montanha da Picareta', instalação nuclear iraniana que Trump ameaça atacar",
+      "description": "Complexo está em construção desde 2020, e há suspeitas de que possa abrigar fábrica de centrífugas para enriquecimento de urânio.",
+      "url": "https://www1.folha.uol.com.br/mundo/2027/01/o-que-e-a-montanha-da-picareta-instalacao-nuclear-iraniana-que-trump-ameaca-atacar.shtml",
+      "source": "Folha de S.Paulo",
+      "sourceCanonical": "Folha de S.Paulo",
+      "sourceDomain": "www1.folha.uol.com.br",
+      "publishedAt": "2027-01-02T03:40:00+00:00",
+      "postedLabel": "uma hora atrás",
+      "imageUrl": "https://f.i.uol.com.br/fotografia/2027/01/01/17988581136b386581aaa1b_1798858113_3x2_rt.jpg",
+      "spectrumScore": 4,
+      "bucket": "centerLeft"
     },
     {
       "id": "article_6fa0428be686",
@@ -61,7 +72,7 @@
       "sourceCanonical": "CartaCapital",
       "sourceDomain": "cartacapital.com.br",
       "publishedAt": "2027-01-02T00:26:00+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": null,
       "spectrumScore": 2,
       "bucket": "left"
@@ -75,7 +86,7 @@
       "sourceCanonical": "Vietnam.vn",
       "sourceDomain": "vietnam.vn",
       "publishedAt": "2027-01-01T23:47:19+00:00",
-      "postedLabel": "3 horas atrás",
+      "postedLabel": "4 horas atrás",
       "imageUrl": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/01/02/1798845217153_iran-jpg.webp",
       "spectrumScore": null,
       "bucket": "unknown"
@@ -89,8 +100,8 @@
       "sourceCanonical": "Fato Paulista",
       "sourceDomain": "fatopaulista.com.br",
       "publishedAt": "2027-01-02T00:38:30+00:00",
-      "postedLabel": "2 horas atrás",
-      "imageUrl": "https://fatopaulista.com.br/wp-content/uploads/2027/01/montanha-pickaxe-o-bunker-nuclear-iraniano-que-desafia-a-1798850291573.jpg",
+      "postedLabel": "3 horas atrás",
+      "imageUrl": null,
       "spectrumScore": null,
       "bucket": "unknown"
     }
@@ -98,12 +109,12 @@
   "spectrum": {
     "min": 2,
     "max": 5,
-    "average": 3.5,
-    "knownCount": 2,
+    "average": 3.67,
+    "knownCount": 3,
     "unknownCount": 2,
     "buckets": {
       "left": 1,
-      "centerLeft": 0,
+      "centerLeft": 1,
       "center": 1,
       "centerRight": 0,
       "right": 0,
@@ -111,10 +122,10 @@
     }
   },
   "scores": {
-    "coverageDiversity": 40,
-    "spectrumBalance": 49,
+    "coverageDiversity": 60,
+    "spectrumBalance": 57,
     "headlineDivergence": 79,
-    "confidence": 59
+    "confidence": 64
   },
   "flags": [
     "Manchetes divergentes"
